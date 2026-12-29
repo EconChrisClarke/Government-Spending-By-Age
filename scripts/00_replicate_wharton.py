@@ -40,18 +40,19 @@ grand=next(v for k,v in sub.items() if k=='Total outlays'); rows.append((grand-u
 out.append(show('C. Actual FY2025 outlays, Census population',rows,CPOP))
 no=[(a,s) for (a,s),k in zip(rows,list(ACT)+['x']) if k!='Education 502']+[(S('502'),(0,0,0,1))]
 out.append(show('D. C with higher education (502) unassigned',no,CPOP))
-own={(r['program'],r['fiscal_year']):[float(r[k]) for k in ('under26','age26_64','age65plus')]+[0] for f in ('ssa_age_shares.csv','health_age_shares.csv','snap_tanf_age_shares.csv','veterans_income_age_shares.csv','retirement_va_health_age_shares.csv') for r in csv.DictReader(open(P/f))}
-SWAP={'Social Security':'social_security','Income Security 609: SSI':'ssi','Medicare':'medicare','Health 551: Medicaid':'medicaid','Income Security 605 proxy: SNAP':'snap','Income Security 609: TANF':'tanf','Veterans 701':'veterans_income','Income Security 602':'federal_retirement','Veterans 703':'va_health'}
+own={(r['program'],r['fiscal_year']):[float(r[k]) for k in ('under26','age26_64','age65plus')]+[0] for f in ('ssa_age_shares.csv','health_age_shares.csv','snap_tanf_age_shares.csv','veterans_income_age_shares.csv','retirement_va_health_age_shares.csv','housing_age_shares.csv') for r in csv.DictReader(open(P/f))}
+SWAP={'Social Security':'social_security','Income Security 609: SSI':'ssi','Medicare':'medicare','Health 551: Medicaid':'medicaid','Income Security 605 proxy: SNAP':'snap','Income Security 609: TANF':'tanf','Veterans 701':'veterans_income','Income Security 602':'federal_retirement','Veterans 703':'va_health','Income Security 604':'housing'}
 def swap(which): return [(a,own[SWAP[k],'2025'] if k in which else s) for (a,s),k in zip(rows,list(ACT)+['x'])]
 out.append(show('E. C with SSA shares for Social Security',swap(['Social Security']),CPOP))
 out.append(show('F. E with CMS shares for Medicare',swap(['Social Security','Medicare']),CPOP))
 H4=['Social Security','Medicare','Health 551: Medicaid']
 out.append(show('G. F with CMS shares for Medicaid',swap(H4),CPOP))
 out.append(show('H. G with USDA ages for SNAP',swap(H4+['Income Security 605 proxy: SNAP']),CPOP))
-I=[k for k in SWAP if k not in ('Income Security 602','Veterans 703')]
+I=[k for k in SWAP if k not in ('Income Security 602','Veterans 703','Income Security 604')]
 out.append(show('I. H with VA and HHS ages',swap(I),CPOP))
 out.append(show('J. I with actual ages for federal retirement',swap(I+['Income Security 602']),CPOP))
-out.append(show('K. J with VA health dollars by age (project series)',swap(list(SWAP)),CPOP))   # used in this project's own series
+out.append(show('K. J with VA health dollars by age',swap(I+['Income Security 602','Veterans 703']),CPOP))
+out.append(show('L. K with housing split among all residents (project series)',swap(list(SWAP)),CPOP))   # used in this project's own series
 with open(P/'wharton_replication.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['version','under_26_bn','age_26_64_bn','age_65_plus_bn','all_ages_bn','pc_under_26','pc_26_64','pc_65_plus','ratio_65_to_under_26']); w.writerows(out)
 with open(P/'wharton_vs_actual_fy2025.csv','w',newline='') as f:

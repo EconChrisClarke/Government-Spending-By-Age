@@ -23,6 +23,8 @@
 | 2026-12-29 | Veterans' income benefits and TANF: use VA, SSA and HHS counts for each year. | Proposed by Claude |
 | 2026-12-29 | Federal retirement: use actual ages for military and civil service retirees instead of 90/9/1. | Christopher Clarke |
 | 2026-12-29 | State and local pensions: use CPS ages, the same way as federal retirement. Replaces the earlier 90/9/1 decision. | Christopher Clarke |
+| 2026-12-29 | Housing assistance: split each home's benefit evenly among everyone living there, as for SNAP, not by the householder's age. | Christopher Clarke |
+| 2026-12-29 | Housing assistance: count every home equally, because no source gives subsidy dollars by family size for every year. | Proposed by Claude |
 | 2026-12-29 | Veterans' health care: use the share of dollars, not enrollees. Follows the SNAP decision. | Proposed by Claude |
 
 ## Open

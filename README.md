@@ -38,6 +38,7 @@ python3 scripts/09_health_age_shares.py
 python3 scripts/10_snap_tanf_age_shares.py
 python3 scripts/11_veterans_income_age_shares.py
 python3 scripts/12_federal_retirement_va_health_age_shares.py
+python3 scripts/13_housing_age_shares.py
 python3 scripts/00_replicate_wharton.py
 python3 scripts/04_state_local_k12.py
 python3 scripts/05_higher_ed.py

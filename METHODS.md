@@ -22,7 +22,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,405 | $7,221 | $41,472 |
+| 1. Federal outlays, no tax breaks | $4,515 | $7,145 | $41,483 |
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
@@ -69,9 +69,10 @@ Per-person figures divide by everyone in the age group, not by program participa
 | H. G with exact ages for SNAP | $4,442 | $7,062 | $41,820 | 9.4 |
 | I. H with VA and HHS ages for SSI, veterans' income and TANF | $4,433 | $7,051 | $41,867 | 9.4 |
 | J. I with actual ages for federal retirement | $4,421 | $7,298 | $41,244 | 9.3 |
-| K. J with VA health dollars by age (this project's series) | $4,405 | $7,221 | $41,472 | 9.4 |
+| K. J with VA health dollars by age | $4,405 | $7,221 | $41,472 | 9.4 |
+| L. K with housing aid split among all residents (this project's series) | $4,514 | $7,146 | $41,482 | 9.2 |
 
-A to D use Wharton's own FY2025 age shares. K is the starting point for measures 2 and 3.
+A to D use Wharton's own FY2025 age shares. L is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 
@@ -238,6 +239,45 @@ Dollars per person, under 26 / 26-64 / 65 and older:
 | 2010 | 204.8 | $19 / $115 / $4,553 | $5 / $528 / $2,964 |
 | 2024 | 412.9 | $38 / $221 / $5,917 | $9 / $603 / $4,946 |
 
+## Housing assistance by year (subfunction 604)
+
+`scripts/13_housing_age_shares.py`
+
+Each home's benefit is split evenly among everyone who lives there, children included, as for SNAP. Wharton gives the whole benefit to the age of the householder.
+
+Source: CPS, which has asked since 1980 whether a home is public housing or has its rent reduced by a government payment. Every home counts equally.
+
+| CPS surveys | Under 26 | 26-64 | 65 and older |
+|---|---|---|---|
+| 1980-1983 | 38.9% | 30.2% | 30.9% |
+| 1984-1987 | 37.6% | 30.9% | 31.5% |
+| 1989, 1992, 1995 | 36.8% | 33.1% | 30.0% |
+| 1998, 2001, 2004 | 35.5% | 38.8% | 25.7% |
+| 2007, 2010 | 31.8% | 42.7% | 25.5% |
+| 2011-2014 | 31.0% | 44.4% | 24.6% |
+| 2015-2018 | 26.9% | 46.1% | 27.0% |
+| 2019-2022 | 23.5% | 46.2% | 30.4% |
+| 2023-2026 | 22.8% | 43.8% | 33.4% |
+| Wharton, by householder | 7.5% | 60.0% | 32.5% |
+
+1977-1981 use the first row.
+
+Dollars per person, under 26 / 26-64 / 65 and older:
+
+| | Outlays, $ billions | Wharton's shares | This project |
+|---|---|---|---|
+| 1977 | 3.0 | $2 / $18 / $40 | $12 / $9 / $38 |
+| 1990 | 15.9 | $13 / $77 / $165 | $62 / $42 / $155 |
+| 2000 | 28.9 | $21 / $121 / $268 | $100 / $77 / $216 |
+| 2010 | 58.7 | $40 / $220 / $471 | $169 / $159 / $365 |
+| 2025 | 78.0 | $54 / $278 / $392 | $164 / $203 / $403 |
+
+**Weakness 1: every home counts equally.** Larger families probably get larger subsidies, so the share for people under 26 is probably too low. The CPS file carries two Census estimates of each home's subsidy, saved in the `census_value` column. An older one (FHOUSSUB, not capped) gives people under 26 about 4 to 6 points more, 1992-2014. A newer one (SPM_CAPHOUSESUB) gives them 33.4% instead of 22.8% for 2023-2026, but it is capped at a poverty-measure housing need, and the cap applies to most of these homes (57% in a Census test, Working Paper 2016-01, p. 11). Neither covers every year, and they are not comparable with each other, so neither is used. Using the newer one would move 2025 by about +$76 / -$20 / -$75 per person.
+
+**Weakness 2: homes are self-reported.** Census could match 65% of the households reporting this aid to HUD records (2,260 of 3,506; Working Paper 2016-01). Some of the rest get state, local or other federal aid; others may be misreporting.
+
+**Check.** HUD's own count of householders aged 65 and older was 32.5% in 2021, the figure Wharton uses. The CPS gives 29.2% in the 2021 survey and 32.5% in the 2022 survey.
+
 ## Veterans' health care by year (subfunction 703)
 
 | FY2025 | Under 26 | 26-64 | 65+ |
@@ -272,6 +312,7 @@ The 2000 share divides a study's cost estimate by OMB outlays, so it is approxim
 | SNAP recipients and benefits by age | USDA Characteristics reports and household records; HHS Welfare Indicators | 1980-2024 |
 | TANF/AFDC recipients | HHS Welfare Indicators, Table 7 | 1975-2024 |
 | Veterans' benefits by age | VA Annual Benefits Reports and county files; SSA Supplement Table 9.F1 | 1977-2025 |
+| Housing aid by age | CPS Annual Social and Economic Supplement | 1980-2026 surveys |
 | Federal, state and local retirement by age | DoD Statistical Reports; CPS Annual Social and Economic Supplement; Social Security Bulletin | 1977-2025 |
 | Veterans' health spending by age | Health Care Financing Review; AJMC; VHA Directive 1140.11 | 1977-2019 |
 | Population by single year of age | Census intercensal and Vintage 2025 estimates | 1977-2025 |
@@ -338,6 +379,7 @@ Effect on people under 26, using Wharton's 502 age shares: $883 per person with 
 ## Known problems
 
 - **Student loans.** Higher education outlays were $518.1 billion in 2022, -$152.6 billion in 2023, $161.0 billion in 2024 and -$35.0 billion in 2025. Unresolved.
+- **Housing assistance in 1985.** OMB shows $25.3 billion, against $11.3 billion in 1984 and $12.4 billion in 1986. This looks like a one-time accounting entry, but the cause has not been confirmed. Unresolved.
 - **SSA data were read in a browser.** The tables in `data/raw/ssa/` come from SSA's web pages, because ssa.gov refuses scripted downloads from the environment used to build this repo. Each row carries its page address.
 - **State and local level break at 2022.** The July 2026 revision raised 2022 K-12 from $832.7 to $859.0 billion, close to the school finance survey ($856.1 billion). Earlier years have no such revision.
 - **Census cautions** that public-use item-code totals (2022-2024) are inputs to its published tables and are not reviewed as a time series.
