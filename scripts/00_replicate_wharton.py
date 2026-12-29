@@ -40,6 +40,10 @@ grand=next(v for k,v in sub.items() if k=='Total outlays'); rows.append((grand-u
 out.append(show('C. Actual FY2025 outlays, Census population',rows,CPOP))
 no=[(a,s) for (a,s),k in zip(rows,list(ACT)+['x']) if k!='Education 502']+[(S('502'),(0,0,0,1))]
 out.append(show('D. C with higher education (502) unassigned',no,CPOP))
+ssa=next(r for r in csv.DictReader(open(P/'ssa_age_shares.csv')) if r['program']=='social_security' and r['fiscal_year']=='2025')
+ssa=[float(ssa[k]) for k in ('under26','age26_64','age65plus')]+[0]
+own=[(a,ssa if k=='Social Security' else s) for (a,s),k in zip(rows,list(ACT)+['x'])]
+out.append(show('E. C with SSA shares for Social Security',own,CPOP))   # the version used in this project's own series
 with open(P/'wharton_replication.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['version','under_26_bn','age_26_64_bn','age_65_plus_bn','all_ages_bn','pc_under_26','pc_26_64','pc_65_plus','ratio_65_to_under_26']); w.writerows(out)
 with open(P/'wharton_vs_actual_fy2025.csv','w',newline='') as f:

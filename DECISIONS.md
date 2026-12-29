@@ -15,10 +15,10 @@
 | 2026-12-29 | Count only the public subsidy to higher education. | Christopher Clarke |
 | 2026-12-29 | Use Census population in every year. | Christopher Clarke |
 | 2026-12-29 | Make no student loan adjustment until the full series can be examined. | Christopher Clarke |
+| 2026-12-29 | Social Security: use SSA's own age shares every year. Use Wharton's only when replicating its published numbers. | Christopher Clarke |
 
 ## Open
 
 1. Retirement tax breaks: which age group? Three versions are shown.
-2. Higher education: use SHEEO state and local support instead of Census?
+2. Higher education: SHEEO looks acceptable. Still to settle: remove its research, agriculture, hospital and medical line?
 3. Student loan accounting, after the series is complete.
-4. Social Security: Wharton's FY2025 shares cannot be rebuilt from SSA tables. Use the SSA tables in every year of the series, and keep Wharton's shares only in the replication?

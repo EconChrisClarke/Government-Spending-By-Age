@@ -22,8 +22,8 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,036 | $7,264 | $41,975 |
-| 2. Plus all non-retirement tax breaks | $2,484 | $1,302 | $1,733 |
+| 1. Federal outlays, no tax breaks | $3,990 | $7,128 | $42,410 |
+| 2. Plus all non-retirement tax breaks | $2,483 | $1,298 | $1,745 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to seniors only | $0 | $0 | $5,947 |
@@ -63,8 +63,9 @@ Per-person figures divide by everyone in the age group, not by program participa
 | B. A with Census mid-2025 population | $4,124 | $7,250 | $41,918 | 10.2 |
 | C. Actual FY2025 outlays, Census population | $4,036 | $7,264 | $41,975 | 10.4 |
 | D. C with higher education left unassigned | $4,258 | $7,328 | $41,977 | 9.9 |
+| E. C with SSA's Social Security shares (this project's series) | $3,990 | $7,128 | $42,411 | 10.6 |
 
-C and D use Wharton's own FY2025 age shares.
+A to D use Wharton's own FY2025 age shares. E uses SSA's shares for Social Security and is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 
@@ -116,7 +117,38 @@ Subtracting charges therefore does not isolate the public subsidy, because spend
 
 Census measures what public colleges spend, whoever pays. SHEEO measures what state and local governments provide. NCES Digest 2025 Table 333.10, built from the colleges' own finance reports, is an independent check and lands near SHEEO. The roughly $122 billion gap is spending paid for by other money. In the same NCES table, public institutions received about $72 billion in federal grants and appropriations, $19 billion in local and private grants, $13 billion in gifts and $38 billion in investment income. These explain the gap but do not reconcile it line by line. The federal part would be counted twice if Census figures were added to measure 1.
 
-Proposed: use SHEEO for higher education. It has no data for 1977-1979.
+### How the NCES figure is built
+
+Table 333.10, public institutions, 2023-24. Column numbers count the year as column 1. The row is saved in `data/raw/higher_ed/nces_d25_table_333_10_2023_24.csv`.
+
+| Column | Billions |
+|---|---|
+| 5. State operating grants and contracts | $13.475 |
+| 12. State appropriations | $96.617 |
+| 13. Local appropriations | $17.797 |
+| 15. State nonoperating grants | $8.438 |
+| 16. Local nonoperating grants | $0.633 |
+| **State and local** | **$136.960** |
+| 4 + 11 + 14. Federal ($45.456 + $2.475 + $24.070) | $72.000 |
+
+Column 6 ($19.3 billion) mixes local government with private money, so it is left out. Column 20, capital appropriations ($9.8 billion, not split by level of government), is left out because SHEEO excludes capital spending.
+
+### Where SHEEO's numbers come from
+
+SHEEO does not use NCES data as its source. State higher education agencies fill in SHEEO's own annual survey, largely from state appropriations. SHEEO cross-checks against Census, NCES and other sources. FY1980-2000 comes from Kent Halstead's "State Profiles" study, which SHEEO took over in 2001. The Census Bureau's college figures, by contrast, do come partly from the NCES survey (IPEDS).
+
+| SHEEO FY2024, excluding federal stimulus | Billions |
+|---|---|
+| Public college operations | $110.6 |
+| Public student aid | $12.2 |
+| Research, agriculture, hospitals, medical schools | $13.5 |
+| Private colleges and their students | $3.1 |
+| Other (medical student aid, out-of-state aid, noncredit) | $0.5 |
+| **Total** | **$140.0** |
+
+Three parts of the total overlap with other Census functions: hospitals (Census code 36), agricultural extension (code 59), and student and private college aid (code 19).
+
+Proposed: SHEEO total less the research, agriculture, hospital and medical line ($126.5 billion in FY2024), and drop Census code 19. That line is reported for every year since 1980, but its components only since 2001, so removing the whole line is the only consistent choice. The cost is that $6.0 billion for medical schools and $3.1 billion for research are left out too. There is no data for 1977-1979.
 
 ## Known problems
 

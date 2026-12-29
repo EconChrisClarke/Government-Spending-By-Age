@@ -41,8 +41,9 @@ def dfa(col):                                        # average of the four quart
     q=[r for r in csv.DictReader(open(R/'data/raw/fed_dfa/dfa-age-levels-detail.csv')) if r['Date'] in('2024:Q4','2025:Q1','2025:Q2','2025:Q3')]
     g={k:sum(float(r[col]) for r in q if r['Category']==k) for k in('ageunder40','age40to54','age55to69','age70plus')}
     return norm((g['ageunder40']*8/22, g['ageunder40']*14/22+g['age40to54']+g['age55to69']*10/15, g['age55to69']*5/15+g['age70plus']))
+SSA=next(tuple(float(r[k]) for k in('under26','age26_64','age65plus')) for r in csv.DictReader(open(P/'ssa_age_shares.csv')) if r['program']=='social_security' and r['fiscal_year']=='2025')
 SH={'children':(1,0,0),'workers':(0,1,0),'seniors':(0,0,1),'eitc':(.97,.03,0),'college':norm(wh('Education 502')),'ptc':norm(wh('Health 551: refundable')),
-    'private_insurance':norm(priv),'social_security':norm(wh('Social Security')),'vet_disability':norm(wh('Veterans 701')),'vet_education':norm(wh('Veterans 702'))}
+    'private_insurance':norm(priv),'social_security':SSA,'vet_disability':norm(wh('Veterans 701')),'vet_education':norm(wh('Veterans 702'))}
 VERS={'a. Current account holder':{'retirement_dc':dfa('DC pension entitlements'),'retirement_db':dfa('DB pension entitlements')},
       'b. All to working age':{'retirement_dc':(0,1,0),'retirement_db':(0,1,0)},
       'c. All to seniors':{'retirement_dc':(0,0,1),'retirement_db':(0,0,1)}}
@@ -54,7 +55,7 @@ for n,c,i in items:
     if r: used.add(r[0]['match']); amt-= PTC_OUTLAY if r[0]['rule']=='ptc' else 0
     lines.append((n,amt,r[0]['rule'] if r else 'all_ages'))
 assert len(used)==len(rules),set(x['match'] for x in rules)-used
-base=next(r for r in csv.DictReader(open(P/'wharton_replication.csv')) if r['version'].startswith('C.'))
+base=next(r for r in csv.DictReader(open(P/'wharton_replication.csv')) if r['version'].startswith('E.'))
 pop={r['year']:r for r in csv.DictReader(open(P/'population.csv'))}['2025']; pop=[int(pop[k]) for k in('under_26','age_26_64','age_65_plus')]
 B=[float(base[k]) for k in('under_26_bn','age_26_64_bn','age_65_plus_bn')]
 out=[['Method 1: federal outlays only',*B,0,*[round(B[k]*1e9/pop[k]) for k in range(3)]]]
