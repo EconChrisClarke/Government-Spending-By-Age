@@ -1,0 +1,24 @@
+program,wharton_scaled_musd,omb_actual_musd,difference_musd
+"Education 501: Elementary, secondary, and vocational education",24425,68364,43939
+Education 502: Higher education,37326,-35005,-72331
+Education 504: Training and employment,1781,5434,3653
+Education 505: Other labor services,555,2282,1727
+Health 551: Medicaid,663317,668139,4822
+Health 551: CHIP,20974,23122,2148
+Health 551: refundable premium tax credits and cost-sharing reductions,118368,129260,10892
+Medicare,996719,996718,-1
+Income Security 602: Federal employee retirement and disability,188252,190234,1982
+Income Security 603: Unemployment compensation,40050,41771,1721
+Income Security 604: Housing assistance,73248,77989,4741
+Income Security 605 proxy: SNAP,111960,106336,-5624
+Income Security 605 proxy: Child nutrition and special milk,34330,33375,-955
+Income Security 605 proxy: WIC and commodity supplemental feeding,7611,7960,349
+Income Security 609: SSI,56918,60999,4081
+Income Security 609: TANF and family support,24168,23242,-926
+Income Security 609: Child care assistance,20783,14811,-5972
+Income Security 609: Foster care and adoption assistance,10604,9987,-617
+Income Security 609: Aging services programs,2920,3015,95
+Social Security,1580686,1580673,-13
+Veterans 701: Income security for veterans,186836,200631,13795
+"Veterans 702: Education, training, and rehabilitation",15699,16379,680
+Veterans 703: Hospital and medical care,160464,148835,-11629
