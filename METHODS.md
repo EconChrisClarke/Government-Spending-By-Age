@@ -128,10 +128,17 @@ Checks on 65+ shares:
 | Medicaid, FY2025 | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
 | Wharton | 21.8% | 53.8% | 24.4% |
-| CMS, updated with MACPAC | 28.0% | 50.4% | 21.6% |
+| Health accounts by age, updated with MACPAC | 28.0% | 50.4% | 21.6% |
 | Change in federal spending per person | +$382 | -$137 | -$287 |
 
-Wharton splits by reason for eligibility and gives 8% of the disability group's spending to people under 26 and 10% to people 65 and older. Its workbook calls that split provisional and "inferential". CMS measures spending by actual age, so disabled children count as children. In CMS's 2020 data, ages 0-18 alone account for 19.5%. The rest of the under-26 share depends on the 7/26 rule, so it is less certain.
+Both start from 2020 data published by the Centers for Medicare & Medicaid Services (CMS), the federal agency that runs Medicare and oversees Medicaid.
+
+- **Wharton** uses CMS's 2023 Medicaid and CHIP Beneficiary Profile (slide 17), which groups people by why they qualify: children 0-20, 15.7%; adults 21-64, 29.8%; 65 and older, 21.6%; people with disabilities of any age, 32.8%. The profile gives no ages for the disability group, so Wharton assumes 8% under 26, 82% ages 26-64 and 10% 65 and older. It calls that split "inferential". Applying its rules to these figures gives 21.7 / 53.3 / 24.9, close to its published 21.8 / 53.8 / 24.4 but not exact.
+- **This project** uses CMS's National Health Expenditures by Age and Sex, which groups everyone by actual age, so no assumption about disability is needed. It is also available for many years.
+
+In the age data, ages 0-18 account for 19.5% of 2020 spending. That is 3.8 points more than the profile's 15.7% for children 0-20 without disabilities. The gap suggests that children with disabilities alone account for more than Wharton's 8% of the disability group. The two publications define spending slightly differently, so this is indicative.
+
+The weak point of the age data is that ages 19-44 are one group. The 7/26 rule supplies 8.5 of the 28.0 points for people under 26.
 
 ## Sources
 

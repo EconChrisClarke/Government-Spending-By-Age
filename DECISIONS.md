@@ -24,4 +24,4 @@
 1. Retirement tax breaks: which age group? Three versions are shown.
 2. Higher education: confirm or reverse the provisional treatment of research, agriculture, hospitals and medical schools.
 3. Student loan accounting, after the series is complete.
-4. Medicaid: confirm CMS spending by actual age instead of Wharton's eligibility-based split. It adds $382 per person under 26 in FY2025 and lowers the ratio from 10.6 to 9.6.
+4. Medicaid: confirm spending by actual age (CMS health accounts) instead of Wharton's eligibility-based split (also from CMS). It adds $382 per person under 26 in FY2025 and lowers the ratio from 10.6 to 9.6.
