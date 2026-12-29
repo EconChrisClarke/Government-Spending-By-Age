@@ -21,7 +21,7 @@
 | 2026-12-29 | Medicaid: use spending by actual age. Keep Wharton's eligibility-based split only in the replication. | Christopher Clarke |
 | 2026-12-29 | SNAP: use exact ages and the share of dollars, not people. USDA's "elderly" starts at 60. | Christopher Clarke |
 | 2026-12-29 | Veterans' income benefits and TANF: use VA, SSA and HHS counts for each year. | Proposed by Claude |
-| 2026-12-29 | Federal retirement: use actual ages for military and civil service retirees instead of 90/9/1. Provisional. | Proposed by Claude |
+| 2026-12-29 | Federal retirement: use actual ages for military and civil service retirees instead of 90/9/1. | Christopher Clarke |
 | 2026-12-29 | Veterans' health care: use the share of dollars, not enrollees. Follows the SNAP decision. | Proposed by Claude |
 
 ## Open
@@ -29,5 +29,4 @@
 1. Retirement tax breaks: which age group? Three versions are shown.
 2. Higher education: confirm or reverse the provisional treatment of research, agriculture, hospitals and medical schools.
 3. Student loan accounting, after the series is complete.
-4. Federal retirement: confirm actual ages (69% to people 65 and older) instead of Wharton's 90%.
-5. State and local pensions: keep 90/9/1, or use the CPS (75% to people 65 and older)?
+4. State and local pensions: keep 90/9/1, or use the CPS (75% to people 65 and older)?
