@@ -1,0 +1,8 @@
+year,item,value,source
+1977,military_retirees_65plus_estimated,0.138,"Estimate. March 1989 CPS military pensioners aged 76+ (income year 1988, 44 respondents), divided by survival of the whole population over 11 years, over 1,155,353 retirees in 1977 (DoD FY2010 report, p. 17)"
+1979,civil_service_annuitants_65plus,0.57,"Dalrymple, Grad and Wilson, Social Security Bulletin 46(2), 1983, Table 1, p. 41 (65-69 21%, 70-79 26%, 80+ 10%); employee annuitants, people"
+1996,civil_service_annuitants_65plus,0.7316,"Social Security Bulletin 60(3), 1997, Table 1, p. 34: 1,217,299 of 1,663,964 employee annuitants, people"
+1977,va_health_spending_65plus,0.2131,"Fisher, Health Care Financing Review 1(4), 1980, Table C: $929 million of $4,360 million"
+1978,va_health_spending_65plus,0.2130,"Fisher, Health Care Financing Review 1(4), 1980, Table C: $1,053 million of $4,943 million"
+2000,va_health_spending_65plus_billions,8.5,"American Journal of Managed Care, December 2004, pp. 909-916: VA spending on patients 65+"
+2019,va_health_spending_65plus,0.59,"VHA Directive 1140.11, Uniform Geriatrics and Extended Care Services: 59% of VA expenditures, 48% of enrollees"

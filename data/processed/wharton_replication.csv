@@ -7,4 +7,6 @@ E. C with SSA shares for Social Security,434.4,1199.7,2740.4,2636.6,3990,7128,42
 F. E with CMS shares for Medicare,434.6,1210.5,2729.5,2636.6,3992,7192,42241,10.58
 G. F with CMS shares for Medicaid,476.2,1187.4,2710.9,2636.6,4374,7055,41954,9.59
 H. G with USDA ages for SNAP,483.6,1188.6,2702.3,2636.6,4442,7062,41820,9.41
-I. H with VA and HHS ages (project series),482.5,1186.7,2705.3,2636.6,4433,7051,41867,9.45
+I. H with VA and HHS ages,482.5,1186.7,2705.3,2636.6,4433,7051,41867,9.45
+J. I with actual ages for federal retirement,481.1,1228.4,2665.1,2636.6,4419,7299,41244,9.33
+K. J with VA health dollars by age (project series),479.4,1215.4,2679.8,2636.6,4403,7221,41472,9.42

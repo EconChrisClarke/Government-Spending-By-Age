@@ -22,7 +22,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,432 | $7,051 | $41,867 |
+| 1. Federal outlays, no tax breaks | $4,404 | $7,222 | $41,472 |
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
@@ -67,9 +67,11 @@ Per-person figures divide by everyone in the age group, not by program participa
 | F. E with CMS and MedPAC shares for Medicare | $3,992 | $7,192 | $42,241 | 10.6 |
 | G. F with CMS and MACPAC shares for Medicaid | $4,374 | $7,055 | $41,954 | 9.6 |
 | H. G with exact ages for SNAP | $4,442 | $7,062 | $41,820 | 9.4 |
-| I. H with VA and HHS ages for SSI, veterans' income and TANF (this project's series) | $4,433 | $7,051 | $41,867 | 9.4 |
+| I. H with VA and HHS ages for SSI, veterans' income and TANF | $4,433 | $7,051 | $41,867 | 9.4 |
+| J. I with actual ages for federal retirement | $4,419 | $7,299 | $41,244 | 9.3 |
+| K. J with VA health dollars by age (this project's series) | $4,403 | $7,221 | $41,472 | 9.4 |
 
-A to D use Wharton's own FY2025 age shares. I is the starting point for measures 2 and 3.
+A to D use Wharton's own FY2025 age shares. K is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 
@@ -171,6 +173,63 @@ The weak point of the age data is that ages 19-44 are one group. The 7/26 rule s
 
 FY2025: 38.9% to people 65 and older, against 37.4% in Wharton. The share was 34.7% in 1977, peaked near 54% in 1990 as World War II veterans aged, and fell to 39% by 2010.
 
+## Federal retirement by year (subfunction 602)
+
+`scripts/12_federal_retirement_va_health_age_shares.py`
+
+| FY2025 | Under 26 | 26-64 | 65+ |
+|---|---|---|---|
+| Wharton | 1.0% | 9.0% | 90.0% |
+| Actual ages | 0.2% | 30.9% | 68.8% |
+| Change in federal spending per person | -$14 | +$248 | -$623 |
+
+Wharton calls its split provisional and cites no table of payments by age. The row combines two systems, weighted here by OMB outlays (FY2025: civil service $110.1 billion, military $80.5 billion).
+
+**Military.** Many people retire from the military in their 40s, and pay starts at once.
+
+| Share going to people 65 and older | | Source |
+|---|---|---|
+| 1977 | 14% | Estimate from the March 1989 CPS: military pensioners aged 76 and older, divided by survival over 11 years. Only 44 respondents. |
+| 1988-1994 | 34% | CPS, share of dollars |
+| 1997-2003 | 44% | CPS, share of dollars |
+| 2010 | 46.7% | DoD Statistical Report, pp. 25-26, share of pay |
+| 2014 | 49.5% | DoD Statistical Report, pp. 26-27, share of pay |
+| 2018 | 50.5% | DoD Statistical Report, pp. 24-25, share of pay |
+| 2022 | 52.7% | DoD Statistical Report, share of retirees |
+
+**Civil service.** OPM does not appear to publish annuitants by age.
+
+| Share going to people 65 and older | | Source |
+|---|---|---|
+| 1979 | 57% | Social Security Bulletin 46(2), Table 1, share of annuitants |
+| 1988-1994 | 69% | CPS, share of dollars |
+| 1997-2003 | 69% | CPS, share of dollars |
+| 2006-2009 | 65% | CPS, share of dollars |
+| 2018-2021 | 74% | CPS, share of dollars |
+| 2022-2025 | 81% | CPS, share of dollars |
+
+CPS is the Census Bureau's Current Population Survey, which asks for each pension's source and amount. Respondents under-report total federal pensions, so only the age shares are used. About 900 to 1,150 civil service pensioners are sampled each year. Checks: for military pensions the CPS gives 45% for 2006-2009 and 48% for 2018-2021, against 46.7% and 50.5% from DoD. For civil service, the Social Security Bulletin counts 73% of employee annuitants as 65 or older in 1996, against 69% of dollars in the CPS for 1997-2003.
+
+**State and local pensions** are still set to 90/9/1, following the decision to match Wharton's federal row. The CPS shows 75% of state and local pension dollars going to people 65 and older in 2022-2025, 24% to ages 26-64 and 0.3% to people under 26.
+
+## Veterans' health care by year (subfunction 703)
+
+| FY2025 | Under 26 | 26-64 | 65+ |
+|---|---|---|---|
+| Wharton (share of enrollees) | 6.0% | 44.9% | 49.1% |
+| Share of dollars | 4.9% | 36.1% | 59.0% |
+| Change in federal spending per person | -$16 | -$78 | +$228 |
+
+Wharton notes that its enrollee shares likely understate retirees because older enrollees use more care. VHA Directive 1140.11 confirms it: in FY2019 people 65 and older were 48% of enrollees and 59% of VA expenditures.
+
+| Share going to people 65 and older | | Source |
+|---|---|---|
+| 1977, 1978 | 21.3% | Fisher, Health Care Financing Review 1(4), 1980, Table C |
+| 2000 | 43.6% | $8.5 billion (American Journal of Managed Care, December 2004) over $19.5 billion of OMB outlays |
+| 2019 | 59% | VHA Directive 1140.11 |
+
+The 2000 share divides a study's cost estimate by OMB outlays, so it is approximate. Under 26 uses Wharton's split of the under-65 share, which assumes spending is even across ages 18-44 and is probably too high.
+
 ## Sources
 
 | Data | Source | Years |
@@ -187,6 +246,8 @@ FY2025: 38.9% to people 65 and older, against 37.4% in Wharton. The share was 34
 | SNAP recipients and benefits by age | USDA Characteristics reports and household records; HHS Welfare Indicators | 1980-2024 |
 | TANF/AFDC recipients | HHS Welfare Indicators, Table 7 | 1975-2024 |
 | Veterans' benefits by age | VA Annual Benefits Reports and county files; SSA Supplement Table 9.F1 | 1977-2025 |
+| Federal retirement by age | DoD Statistical Reports; CPS Annual Social and Economic Supplement; Social Security Bulletin | 1977-2025 |
+| Veterans' health spending by age | Health Care Financing Review; AJMC; VHA Directive 1140.11 | 1977-2019 |
 | Population by single year of age | Census intercensal and Vintage 2025 estimates | 1977-2025 |
 
 ## Subtracting intergovernmental grants

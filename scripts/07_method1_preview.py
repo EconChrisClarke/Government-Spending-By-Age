@@ -1,5 +1,6 @@
 """PREVIEW ONLY. Federal outlays per person by age, FY1977-2025. Dollars and population are actual for each year.
-Social Security, SSI, Medicare, Medicaid, SNAP, TANF and veterans' income benefits use their own shares for each year (scripts 08 to 11). Every other
+Social Security, SSI, Medicare, Medicaid, SNAP, TANF, veterans' income and health benefits and federal retirement
+use their own shares for each year (scripts 08 to 12). Every other
 program still uses Wharton's FY2025 shares, which must be replaced with each year's own before anything here is used. Its purpose is to test the pipeline and to size the student loan effect."""
 import csv, warnings
 from pathlib import Path
@@ -16,8 +17,8 @@ M=[('Education 501',S('501')),('Education 502',S('502')),('Education 504',S('504
  ('Income Security 604',S('604')),('Income Security 605 proxy: SNAP',L('SNAP')),('Income Security 605 proxy: Child',L('Child nutrition')),('Income Security 605 proxy: WIC',L('Supplemental feeding')),
  ('Income Security 609: SSI',L('Supplemental security')),('Income Security 609: TANF',L('Family support')),('Income Security 609: Child care',L('Child care assistance')),
  ('Income Security 609: Foster',L('Payments to States--Foster')),('Income Security 609: Aging',L('Aging services')),('Social Security',S('651')),('Veterans 701',S('701')),('Veterans 702',S('702')),('Veterans 703',S('703'))]
-OWN={(r['program'],r['fiscal_year']):[float(r[k]) for k in('under26','age26_64','age65plus')] for f in('ssa_age_shares.csv','health_age_shares.csv','snap_tanf_age_shares.csv','veterans_income_age_shares.csv') for r in csv.DictReader(open(P/f))}
-SWAP={'Social Security':'social_security','Income Security 609: SSI':'ssi','Medicare':'medicare','Health 551: Medicaid':'medicaid','Income Security 605 proxy: SNAP':'snap','Income Security 609: TANF':'tanf','Veterans 701':'veterans_income'}
+OWN={(r['program'],r['fiscal_year']):[float(r[k]) for k in('under26','age26_64','age65plus')] for f in('ssa_age_shares.csv','health_age_shares.csv','snap_tanf_age_shares.csv','veterans_income_age_shares.csv','retirement_va_health_age_shares.csv') for r in csv.DictReader(open(P/f))}
+SWAP={'Social Security':'social_security','Income Security 609: SSI':'ssi','Medicare':'medicare','Health 551: Medicaid':'medicaid','Income Security 605 proxy: SNAP':'snap','Income Security 609: TANF':'tanf','Veterans 701':'veterans_income','Income Security 602':'federal_retirement','Veterans 703':'va_health'}
 share=lambda k,y: OWN[SWAP[k],y] if k in SWAP else wh(k)
 pop={r['year']:r for r in csv.DictReader(open(P/'population.csv'))}
 with open(P/'PREVIEW_method1.csv','w',newline='') as f:
