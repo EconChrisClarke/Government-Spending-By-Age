@@ -22,8 +22,8 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,374 | $7,055 | $41,953 |
-| 2. Plus all non-retirement tax breaks | $2,483 | $1,298 | $1,745 |
+| 1. Federal outlays, no tax breaks | $4,432 | $7,051 | $41,867 |
+| 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to seniors only | $0 | $0 | $5,947 |
@@ -65,9 +65,11 @@ Per-person figures divide by everyone in the age group, not by program participa
 | D. C with higher education left unassigned | $4,258 | $7,328 | $41,977 | 9.9 |
 | E. C with SSA shares for Social Security | $3,990 | $7,128 | $42,411 | 10.6 |
 | F. E with CMS and MedPAC shares for Medicare | $3,992 | $7,192 | $42,241 | 10.6 |
-| G. F with CMS and MACPAC shares for Medicaid (this project's series) | $4,374 | $7,055 | $41,954 | 9.6 |
+| G. F with CMS and MACPAC shares for Medicaid | $4,374 | $7,055 | $41,954 | 9.6 |
+| H. G with exact ages for SNAP | $4,442 | $7,062 | $41,820 | 9.4 |
+| I. H with VA and HHS ages for SSI, veterans' income and TANF (this project's series) | $4,433 | $7,051 | $41,867 | 9.4 |
 
-A to D use Wharton's own FY2025 age shares. G is the starting point for measures 2 and 3.
+A to D use Wharton's own FY2025 age shares. I is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 
@@ -140,6 +142,35 @@ In the age data, ages 0-18 account for 19.5% of 2020 spending. That is 3.8 point
 
 The weak point of the age data is that ages 19-44 are one group. The 7/26 rule supplies 8.5 of the 28.0 points for people under 26.
 
+## SNAP and TANF age shares by year
+
+`scripts/10_snap_tanf_age_shares.py`
+
+**Wharton's SNAP row counts ages 60 and older as 65 and older.** It uses USDA's figures of 39% children and 20% elderly for FY2023. USDA defines elderly as 60 or older. It also counts adults 18-25 as working age.
+
+| SNAP, FY2023 | Under 26 | 26-64 | 65+ |
+|---|---|---|---|
+| Wharton (share of participants) | 39.0% | 41.0% | 20.0% |
+| USDA household records (share of benefits, exact ages) | 46.4% | 42.0% | 11.6% |
+
+- **1998-2024:** benefit dollars for children, adults 18-59 and people 60 and older, from USDA's yearly Characteristics reports. FY2004 and FY2021 are filled in with a straight line.
+- **1980, 1985-1997:** recipients from HHS's Welfare Indicators report, Table 8, times 1998 benefits per person. 1977-1979 use 1980.
+- **Moving to ages 26 and 65:** USDA's public household records for FY2020, 2022, 2023 and 2024 give exact ages. A resident aged 18-25 receives 0.84 times as much as one aged 26-59, and one aged 60-64 receives 1.37 times as much as one aged 65 or older. Those ratios are applied to each year's Census population. The result is within 1 percentage point of the exact records in all four years. For earlier years the ratios are an assumption.
+- `scripts/tabulate_snap_records.py` reproduces USDA's published FY2023 and FY2024 age tables from the records.
+
+**TANF** (AFDC before 1997): child recipients go to under 26 and adults to 26-64, as in Wharton. Recipients come from HHS, Table 7, for 1975, 1980 and 1985-2024. These include separate state programs, so the FY2023 child share is 71%, against Wharton's 75% for federal cash aid only.
+
+## Veterans' income benefits by year (subfunction 701)
+
+`scripts/11_veterans_income_age_shares.py`. Four parts, weighted by OMB outlays: disability compensation, payments to survivors, veterans' pensions and survivors' pensions.
+
+- **Compensation, 1999-2025:** VA Annual Benefits Reports give dollars for ages 55-74 and 75 and older. The number of recipients aged 65 and older (SSA Table 9.F1 through 2016, VA county files for 2019, 2020 and 2024) shows how much of the 55-74 group is 65 or older. FY2025 uses the FY2024 split.
+- **Compensation, 1977-1998:** the share of recipients who are 65 or older. In 1999 the recipient share (38.8%) and the dollar share (38.4%) are nearly the same.
+- **Survivors and pensions:** VA dollars by age, and SSA counts for pensions through 2016. Before 1999 (survivors) and 2005 (survivors' pensions) the earliest split is held.
+- **Under 26 is zero,** as in Wharton. VA's youngest reported group is 34 and under, so veterans under 26 cannot be separated.
+
+FY2025: 38.9% to people 65 and older, against 37.4% in Wharton. The share was 34.7% in 1977, peaked near 54% in 1990 as World War II veterans aged, and fell to 39% by 2010.
+
 ## Sources
 
 | Data | Source | Years |
@@ -153,6 +184,9 @@ The weak point of the age data is that ages 19-44 are one group. The 7/26 rule s
 | State and local pension payments, 2023 on | Census Annual Survey of Public Pensions | 2023-2025 |
 | Social Security and SSI benefits by age | SSA Annual Statistical Supplement, 2003-2025 editions | 1975-2024 (December) |
 | Medicare and Medicaid spending by age | HCFA, CMS, MedPAC, MACPAC (see above) | 1977-2024 |
+| SNAP recipients and benefits by age | USDA Characteristics reports and household records; HHS Welfare Indicators | 1980-2024 |
+| TANF/AFDC recipients | HHS Welfare Indicators, Table 7 | 1975-2024 |
+| Veterans' benefits by age | VA Annual Benefits Reports and county files; SSA Supplement Table 9.F1 | 1977-2025 |
 | Population by single year of age | Census intercensal and Vintage 2025 estimates | 1977-2025 |
 
 ## Subtracting intergovernmental grants

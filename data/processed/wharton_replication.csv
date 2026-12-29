@@ -5,4 +5,6 @@ B. A with Census mid-2025 population,448.9,1220.2,2708.6,2632.2,4124,7250,41918,
 D. C with higher education (502) unassigned,463.5,1233.4,2712.4,2601.8,4258,7328,41977,9.86
 E. C with SSA shares for Social Security,434.4,1199.7,2740.4,2636.6,3990,7128,42411,10.63
 F. E with CMS shares for Medicare,434.6,1210.5,2729.5,2636.6,3992,7192,42241,10.58
-G. F with CMS shares for Medicaid (project series),476.2,1187.4,2710.9,2636.6,4374,7055,41954,9.59
+G. F with CMS shares for Medicaid,476.2,1187.4,2710.9,2636.6,4374,7055,41954,9.59
+H. G with USDA ages for SNAP,483.6,1188.6,2702.3,2636.6,4442,7062,41820,9.41
+I. H with VA and HHS ages (project series),482.5,1186.7,2705.3,2636.6,4433,7051,41867,9.45

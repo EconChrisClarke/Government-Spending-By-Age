@@ -5,8 +5,9 @@ import csv, zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; RAW=ROOT/'data/raw/population'
 n=lambda s:int(str(s).replace(',','').strip())
-P={}
+P={}; ONE={}
 def put(y,ages,total):
+    ONE[y]=ages
     assert sum(ages.values())==total or abs(sum(ages.values())-total)<=60,(y,sum(ages.values()),total)
     g=lambda a,b:sum(v for k,v in ages.items() if a<=k<=b)
     P[y]=dict(year=y,under_26=g(0,25),age_26_64=g(26,64),age_65_plus=g(65,200),total=total)
@@ -48,4 +49,6 @@ for f,ys in (('nc-est2020int-agesex-res.csv',range(2010,2020)),('nc-est2025-ages
 assert sorted(P)==list(range(1977,2026))
 with open(ROOT/'data/processed/population.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(P[1977])); w.writeheader(); [w.writerow(P[y]) for y in sorted(P)]
+with open(ROOT/'data/processed/population_single_age.csv','w',newline='') as f:
+    w=csv.writer(f); w.writerow(['year','age','people']); [w.writerow([y,a,ONE[y][a]]) for y in sorted(ONE) for a in sorted(ONE[y])]
 for y in (1977,1979,1980,1989,1990,1999,2000,2009,2010,2019,2020,2024,2025): print(P[y])
