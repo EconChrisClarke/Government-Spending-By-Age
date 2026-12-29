@@ -67,7 +67,7 @@ Per-person figures divide by everyone in the age group, not by program participa
 | F. E with CMS and MedPAC shares for Medicare | $3,992 | $7,192 | $42,241 | 10.6 |
 | G. F with CMS and MACPAC shares for Medicaid (this project's series) | $4,374 | $7,055 | $41,954 | 9.6 |
 
-A to D use Wharton's own FY2025 age shares. G is the starting point for measures 2 and 3. The Medicaid step is provisional (see DECISIONS.md).
+A to D use Wharton's own FY2025 age shares. G is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 

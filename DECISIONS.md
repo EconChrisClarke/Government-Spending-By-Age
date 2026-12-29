@@ -18,10 +18,10 @@
 | 2026-12-29 | Social Security: use SSA's own age shares every year. Use Wharton's only when replicating its published numbers. | Christopher Clarke |
 | 2026-12-29 | Higher education: assign SHEEO support to age groups without its research, agriculture, hospital and medical line, because Wharton leaves the matching federal rows in "all ages". Provisional. | Proposed by Claude |
 | 2026-12-29 | Medicare and Medicaid: use the federal health accounts by age for each year, extended with MedPAC and MACPAC. Provisional. | Proposed by Claude |
+| 2026-12-29 | Medicaid: use spending by actual age. Keep Wharton's eligibility-based split only in the replication. | Christopher Clarke |
 
 ## Open
 
 1. Retirement tax breaks: which age group? Three versions are shown.
 2. Higher education: confirm or reverse the provisional treatment of research, agriculture, hospitals and medical schools.
 3. Student loan accounting, after the series is complete.
-4. Medicaid: confirm spending by actual age (CMS health accounts) instead of Wharton's eligibility-based split (also from CMS). It adds $382 per person under 26 in FY2025 and lowers the ratio from 10.6 to 9.6.
