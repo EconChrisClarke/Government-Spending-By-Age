@@ -4,3 +4,5 @@ B. A with Census mid-2025 population,448.9,1220.2,2708.6,2632.2,4124,7250,41918,
 "C. Actual FY2025 outlays, Census population",439.4,1222.6,2712.3,2636.8,4036,7264,41975,10.4
 D. C with higher education (502) unassigned,463.5,1233.4,2712.4,2601.8,4258,7328,41977,9.86
 E. C with SSA shares for Social Security,434.4,1199.7,2740.4,2636.6,3990,7128,42411,10.63
+F. E with CMS shares for Medicare,434.6,1210.5,2729.5,2636.6,3992,7192,42241,10.58
+G. F with CMS shares for Medicaid (project series),476.2,1187.4,2710.9,2636.6,4374,7055,41954,9.59

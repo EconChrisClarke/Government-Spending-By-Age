@@ -22,7 +22,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $3,990 | $7,128 | $42,410 |
+| 1. Federal outlays, no tax breaks | $4,374 | $7,055 | $41,953 |
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,298 | $1,745 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
@@ -63,9 +63,11 @@ Per-person figures divide by everyone in the age group, not by program participa
 | B. A with Census mid-2025 population | $4,124 | $7,250 | $41,918 | 10.2 |
 | C. Actual FY2025 outlays, Census population | $4,036 | $7,264 | $41,975 | 10.4 |
 | D. C with higher education left unassigned | $4,258 | $7,328 | $41,977 | 9.9 |
-| E. C with SSA's Social Security shares (this project's series) | $3,990 | $7,128 | $42,411 | 10.6 |
+| E. C with SSA shares for Social Security | $3,990 | $7,128 | $42,411 | 10.6 |
+| F. E with CMS and MedPAC shares for Medicare | $3,992 | $7,192 | $42,241 | 10.6 |
+| G. F with CMS and MACPAC shares for Medicaid (this project's series) | $4,374 | $7,055 | $41,954 | 9.6 |
 
-A to D use Wharton's own FY2025 age shares. E uses SSA's shares for Social Security and is the starting point for measures 2 and 3.
+A to D use Wharton's own FY2025 age shares. G is the starting point for measures 2 and 3. The Medicaid step is provisional (see DECISIONS.md).
 
 ## Social Security and SSI age shares by year
 
@@ -80,7 +82,56 @@ A to D use Wharton's own FY2025 age shares. E uses SSA's shares for Social Secur
 | SSA tables | 1.89% | 12.23% | 85.88% |
 | Change in federal spending per person | -$46 | -$136 | +$435 |
 
-Survivor and spouse beneficiaries under 26 who are not children are counted as 26-64. SSA tables do not separate them for every year, and the number is tiny. The December 2003 adult table also counts children and students, who are subtracted.
+Survivor and spouse beneficiaries under 26 who are not children are counted as 26-64. SSA tables do not separate them for every year, and the number is tiny.
+
+**What the adult table counts changes over time.** Table 5.A16 includes disabled adult children through December 2007, and December 2003 includes every child. The script adjusts for both.
+
+**Before December 2002** SSA's website has no table of benefit dollars by age, so shares are built from Table 5.A4 (dollars by benefit type), for December 1975, 1980 and every year from 1985.
+
+- Retired workers: split by their actual ages each year (Table 5.B5).
+- Children: under 26, except disabled adult children (Table 5.F4).
+- Disabled workers, spouses, widows and widowers: December 2002 age split.
+- SSI: recipients by age each year (Table 7.A9) times December 2002 average payments.
+- Years between benchmarks: a straight line.
+
+Check: for December 2002 this method gives 75.71% to people 65 and older. The direct tables give 75.68%.
+
+## Medicare and Medicaid age shares by year
+
+`scripts/09_health_age_shares.py`. All benchmark sources are the federal government's own health accounts, by age and payer.
+
+| Years | Source |
+|---|---|
+| 1977 | Waldo et al., "Health expenditures by age group, 1977 and 1987", Health Care Financing Review 10(4), Table 2 |
+| 1987, 1996, 1999 | CMS, 2004 Age Tables, "Personal Health Care Spending by Age Group and Source of Payment" |
+| 2002-2020, every second year | CMS, National Health Expenditures by Age and Sex |
+| Medicare 2021-2023 | MedPAC Data Books, 2024-2026, Chart 2-2 |
+| Medicaid 2021-2024 | CMS 2020 shares moved by MACPAC's yearly change in child and aged shares, MACStats Exhibit 21 |
+
+Years between benchmarks are a straight line. The last available year is held through FY2025. Calendar years are used for the fiscal year of the same number.
+
+- **Under 26, Medicare:** Wharton's own split of the under-65 share in every year.
+- **Under 26, Medicaid:** ages 0-18 plus 7/26 of ages 19-44, which is Wharton's rule for a band that crosses 26. For 1977, ages 19-64 are divided as in 1987.
+
+Checks on 65+ shares:
+
+| Overlap | Older source | Newer source |
+|---|---|---|
+| Medicare 2002 | 86.6% | 86.0% |
+| Medicaid 2002 | 28.8% | 28.5% |
+| Medicaid 1987 (1989 article, 2004 tables) | 39.5% | 41.4% |
+| Medicare 2020 (MedPAC, CMS) | 82.2% | 82.1% |
+| Medicaid 2020 (MACPAC, CMS) | 22.1% | 20.9% |
+
+**Medicaid differs from Wharton.**
+
+| Medicaid, FY2025 | Under 26 | 26-64 | 65+ |
+|---|---|---|---|
+| Wharton | 21.8% | 53.8% | 24.4% |
+| CMS, updated with MACPAC | 28.0% | 50.4% | 21.6% |
+| Change in federal spending per person | +$382 | -$137 | -$287 |
+
+Wharton splits by reason for eligibility and gives 8% of the disability group's spending to people under 26 and 10% to people 65 and older. Its workbook calls that split provisional and "inferential". CMS measures spending by actual age, so disabled children count as children. In CMS's 2020 data, ages 0-18 alone account for 19.5%. The rest of the under-26 share depends on the 7/26 rule, so it is less certain.
 
 ## Sources
 
@@ -93,7 +144,8 @@ Survivor and spouse beneficiaries under 26 who are not children are counted as 2
 | | Census Table 1, State and Local Government Finances | 2009-2021 |
 | | Census public-use files, July 2026 revision | 2022-2024 |
 | State and local pension payments, 2023 on | Census Annual Survey of Public Pensions | 2023-2025 |
-| Social Security and SSI benefits by age | SSA Annual Statistical Supplement, 2003-2025 editions | 2002-2024 (December) |
+| Social Security and SSI benefits by age | SSA Annual Statistical Supplement, 2003-2025 editions | 1975-2024 (December) |
+| Medicare and Medicaid spending by age | HCFA, CMS, MedPAC, MACPAC (see above) | 1977-2024 |
 | Population by single year of age | Census intercensal and Vintage 2025 estimates | 1977-2025 |
 
 ## Subtracting intergovernmental grants
@@ -158,7 +210,7 @@ Effect on people under 26, using Wharton's 502 age shares: $883 per person with 
 ## Known problems
 
 - **Student loans.** Higher education outlays were $518.1 billion in 2022, -$152.6 billion in 2023, $161.0 billion in 2024 and -$35.0 billion in 2025. Unresolved.
-- **SSA data before December 2002.** The tables in `data/raw/ssa/` were read from SSA's web pages in a browser, because ssa.gov refuses scripted downloads from the environment used to build this repo. Each row carries its page address. Earlier years still need a source. SSA posts the 2000-2002 editions as PDFs, and no older edition was found at the same address pattern.
+- **SSA data were read in a browser.** The tables in `data/raw/ssa/` come from SSA's web pages, because ssa.gov refuses scripted downloads from the environment used to build this repo. Each row carries its page address.
 - **State and local level break at 2022.** The July 2026 revision raised 2022 K-12 from $832.7 to $859.0 billion, close to the school finance survey ($856.1 billion). Earlier years have no such revision.
 - **Census cautions** that public-use item-code totals (2022-2024) are inputs to its published tables and are not reviewed as a time series.
 - **Fiscal years differ.** The federal year ends in September. Most state and school years end in June.

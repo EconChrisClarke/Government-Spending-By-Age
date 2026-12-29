@@ -34,6 +34,7 @@ python3 scripts/01_population.py
 python3 scripts/02_state_local.py
 python3 scripts/03_federal.py
 python3 scripts/08_ssa_age_shares.py
+python3 scripts/09_health_age_shares.py
 python3 scripts/00_replicate_wharton.py
 python3 scripts/04_state_local_k12.py
 python3 scripts/05_higher_ed.py

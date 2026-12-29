@@ -55,7 +55,7 @@ for n,c,i in items:
     if r: used.add(r[0]['match']); amt-= PTC_OUTLAY if r[0]['rule']=='ptc' else 0
     lines.append((n,amt,r[0]['rule'] if r else 'all_ages'))
 assert len(used)==len(rules),set(x['match'] for x in rules)-used
-base=next(r for r in csv.DictReader(open(P/'wharton_replication.csv')) if r['version'].startswith('E.'))
+base=next(r for r in csv.DictReader(open(P/'wharton_replication.csv')) if r['version'].startswith('G.'))
 pop={r['year']:r for r in csv.DictReader(open(P/'population.csv'))}['2025']; pop=[int(pop[k]) for k in('under_26','age_26_64','age_65_plus')]
 B=[float(base[k]) for k in('under_26_bn','age_26_64_bn','age_65_plus_bn')]
 out=[['Method 1: federal outlays only',*B,0,*[round(B[k]*1e9/pop[k]) for k in range(3)]]]
