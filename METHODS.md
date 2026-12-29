@@ -1,5 +1,37 @@
 # Methods
 
+## The three measures
+
+Each is reported per person for people under 26, 26 to 64, and 65 and older, using Census population for July 1 of the same year.
+
+1. **Federal spending.** Exactly Wharton's method. Refundable tax credits stay in row 43, "all ages".
+2. **Federal spending plus tax expenditures.** Measure 1 plus every provision in the Joint Committee on Taxation's Table 1.
+3. **Federal plus state and local spending.** Measure 1 plus state and local spending, net of federal grants.
+
+## Tax expenditures (measure 2)
+
+Rules are in `data/assumptions/tax_expenditure_age_rules.csv`. Provisions with no credible age split stay in "all ages", following Wharton.
+
+Row 43 already holds the outlay part of the EITC and Child Tax Credit, in "all ages". Measure 2 adds the full JCT value of those credits to the age groups. No age group counts a dollar twice, but a grand total of measure 2 would count the refunds twice, so no grand total is reported. The premium tax credit is different: Wharton assigns its outlays to age groups, so only the non-outlay part ($19.3 billion of $135.1 billion) is added.
+
+JCT cautions that tax expenditures do not account for behavior or interactions, so sums are approximate.
+
+### Retirement accounts: undecided
+
+FY2025 draft, `data/processed/method2_fy2025_draft.csv`:
+
+| Retirement tax breaks ($384.3 billion) go to | Under 26 | 26-64 | 65+ | 65+ to under 26 |
+|---|---|---|---|---|
+| Current account holders | $6,615 | $9,967 | $45,847 | 6.9 |
+| Working age only | $6,520 | $10,849 | $43,708 | 6.7 |
+| Seniors only | $6,520 | $8,566 | $49,655 | 7.6 |
+
+Account-holder shares come from the Federal Reserve Distributional Financial Accounts, by age of household head, applying Wharton's rule for bands that cross 26 or 65. IRAs use the defined contribution shares because the Fed does not separate them.
+
+## Medicare is net of premiums
+
+OMB Table 13.1, FY2025: Medicare trust fund outgo was $1,189.0 billion. Subtracting premiums ($178.6 billion) and other receipts ($14.3 billion) gives $996.2 billion. Wharton's Medicare row is $996.7 billion, and the OMB function 570 figure is the same.
+
 ## Wharton's method, from its technical appendix
 
 1. Start from Treasury outlays for the year ($7,010.0 billion in FY2025).
@@ -51,11 +83,22 @@ Net state and local K-12 is Census direct K-12 spending, less Education Departme
 
 ## Public colleges
 
-Census counts public universities as part of state and local government. The classification manual (code 18) defines higher education as "degree-granting institutions operated by state or local governments". Spending is reported gross, "without deduction for related revenue from charges", and tuition appears as government revenue (code A18). In FY2024 public colleges spent $398.1 billion and took in $136.1 billion in tuition and other charges. The choice between gross and net is still open.
+Census counts public universities as part of state and local government and reports their spending gross. That includes athletics: code 16 covers "athletic facilities, contests, or events", dormitories, cafeterias and bookstores, and code A16 covers the matching receipts. Donations (code U50) are one line for all of government and cannot be tied to colleges.
+
+Subtracting charges therefore does not isolate the public subsidy, because spending funded by donations, endowments and research grants remains. The State Higher Education Executive Officers Association (SHEEO) reports state and local support directly for FY1980-2025.
+
+| FY2024 | Billions |
+|---|---|
+| Census college spending, gross | $398.1 |
+| Census, net of tuition and other charges | $262.0 |
+| SHEEO state and local support, excluding federal stimulus | $140.0 |
+
+Proposed: use SHEEO for higher education. It has no data for 1977-1979.
 
 ## Known problems
 
 - **Student loans.** Higher education outlays were $518.1 billion in 2022, -$152.6 billion in 2023, $161.0 billion in 2024 and -$35.0 billion in 2025. Unresolved.
+- **SSA data.** ssa.gov refuses scripted downloads from the environment used to build this repo. Social Security and SSI age shares by year still need a replicable source.
 - **State and local level break at 2022.** The July 2026 revision raised 2022 K-12 from $832.7 to $859.0 billion, close to the school finance survey ($856.1 billion). Earlier years have no such revision.
 - **Census cautions** that public-use item-code totals (2022-2024) are inputs to its published tables and are not reviewed as a time series.
 - **Fiscal years differ.** The federal year ends in September. Most state and school years end in June.

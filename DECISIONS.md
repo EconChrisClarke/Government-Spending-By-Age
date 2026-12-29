@@ -9,10 +9,15 @@
 | 2026-12-29 | Treat state and local pensions the way Wharton treats federal pensions (90% / 9% / 1%). | Christopher Clarke |
 | 2026-12-29 | Subtract intergovernmental transfers at the category level. | Christopher Clarke |
 | 2026-12-29 | Use OMB Table 12.3 for those transfers, because Census combines K-12 and higher education. | Proposed by Claude |
+| 2026-12-29 | Report three measures: federal; federal plus tax expenditures; federal plus state and local. | Christopher Clarke |
+| 2026-12-29 | Leave refundable credits in row 43, exactly as Wharton does. | Christopher Clarke |
+| 2026-12-29 | Include all tax expenditures. | Christopher Clarke |
+| 2026-12-29 | Count only the public subsidy to higher education. | Christopher Clarke |
+| 2026-12-29 | Use Census population in every year. | Christopher Clarke |
+| 2026-12-29 | Make no student loan adjustment until the full series can be examined. | Christopher Clarke |
 
 ## Open
 
-1. Public colleges: gross spending, or net of tuition?
-2. Student loan re-estimates in federal higher education.
-3. Retirement tax expenditures: which age group? Proposed: the age of the account holder in that year. Wharton does not cover tax expenditures, but it assigns premium tax credits by the age of the person covered and pensions by the age of the person receiving them.
-4. Per-person denominator: Census under 26, or Wharton's 104 million?
+1. Retirement tax breaks: which age group? Three versions are shown.
+2. Higher education: use SHEEO state and local support instead of Census?
+3. Student loan accounting, after the series is complete.
