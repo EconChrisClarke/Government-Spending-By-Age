@@ -148,7 +148,12 @@ SHEEO does not use NCES data as its source. State higher education agencies fill
 
 Three parts of the total overlap with other Census functions: hospitals (Census code 36), agricultural extension (code 59), and student and private college aid (code 19).
 
-Proposed: SHEEO total less the research, agriculture, hospital and medical line ($126.5 billion in FY2024), and drop Census code 19. That line is reported for every year since 1980, but its components only since 2001, so removing the whole line is the only consistent choice. The cost is that $6.0 billion for medical schools and $3.1 billion for research are left out too. There is no data for 1977-1979.
+Provisional choice: assign SHEEO's total to age groups without the research, agriculture, hospital and medical line ($126.5 billion in FY2024), and drop Census code 19.
+
+- Wharton leaves the matching federal rows in "all ages": education research (503), health research (552), general science and agriculture. Only student-facing higher education (502) goes to age groups.
+- The line is reported for every year since 1980, but its components only since 2001, so medical schools ($6.0 billion) cannot be kept separately for the full series.
+
+Effect on people under 26, using Wharton's 502 age shares: $883 per person with the line and $798 without it in FY2024, a difference of $85. In 1980 the figures are $137 and $114. There is no data for 1977-1979.
 
 ## Known problems
 

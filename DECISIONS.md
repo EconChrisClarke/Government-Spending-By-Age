@@ -16,9 +16,10 @@
 | 2026-12-29 | Use Census population in every year. | Christopher Clarke |
 | 2026-12-29 | Make no student loan adjustment until the full series can be examined. | Christopher Clarke |
 | 2026-12-29 | Social Security: use SSA's own age shares every year. Use Wharton's only when replicating its published numbers. | Christopher Clarke |
+| 2026-12-29 | Higher education: assign SHEEO support to age groups without its research, agriculture, hospital and medical line, because Wharton leaves the matching federal rows in "all ages". Provisional. | Proposed by Claude |
 
 ## Open
 
 1. Retirement tax breaks: which age group? Three versions are shown.
-2. Higher education: SHEEO looks acceptable. Still to settle: remove its research, agriculture, hospital and medical line?
+2. Higher education: confirm or reverse the provisional treatment of research, agriculture, hospitals and medical schools.
 3. Student loan accounting, after the series is complete.
