@@ -22,7 +22,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,404 | $7,222 | $41,472 |
+| 1. Federal outlays, no tax breaks | $4,405 | $7,221 | $41,472 |
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
@@ -68,8 +68,8 @@ Per-person figures divide by everyone in the age group, not by program participa
 | G. F with CMS and MACPAC shares for Medicaid | $4,374 | $7,055 | $41,954 | 9.6 |
 | H. G with exact ages for SNAP | $4,442 | $7,062 | $41,820 | 9.4 |
 | I. H with VA and HHS ages for SSI, veterans' income and TANF | $4,433 | $7,051 | $41,867 | 9.4 |
-| J. I with actual ages for federal retirement | $4,419 | $7,299 | $41,244 | 9.3 |
-| K. J with VA health dollars by age (this project's series) | $4,403 | $7,221 | $41,472 | 9.4 |
+| J. I with actual ages for federal retirement | $4,421 | $7,298 | $41,244 | 9.3 |
+| K. J with VA health dollars by age (this project's series) | $4,405 | $7,221 | $41,472 | 9.4 |
 
 A to D use Wharton's own FY2025 age shares. K is the starting point for measures 2 and 3.
 
@@ -205,12 +205,38 @@ Wharton calls its split provisional and cites no table of payments by age. The r
 | 1988-1994 | 69% | CPS, share of dollars |
 | 1997-2003 | 69% | CPS, share of dollars |
 | 2006-2009 | 65% | CPS, share of dollars |
+| 2010-2013 | 67% | CPS, share of dollars |
+| 2014-2017 | 70% | CPS, share of dollars |
 | 2018-2021 | 74% | CPS, share of dollars |
 | 2022-2025 | 81% | CPS, share of dollars |
 
-CPS is the Census Bureau's Current Population Survey, which asks for each pension's source and amount. Respondents under-report total federal pensions, so only the age shares are used. About 900 to 1,150 civil service pensioners are sampled each year. Checks: for military pensions the CPS gives 45% for 2006-2009 and 48% for 2018-2021, against 46.7% and 50.5% from DoD. For civil service, the Social Security Bulletin counts 73% of employee annuitants as 65 or older in 1996, against 69% of dollars in the CPS for 1997-2003.
+CPS is the Census Bureau's Current Population Survey, which asks for each pension's source and amount. Respondents under-report total federal pensions, so only the age shares are used. The sample has 815 to 1,369 civil service pensions each year. Checks: for military pensions the CPS gives 45% for 2006-2009 and 48% for 2018-2021, against 46.7% and 50.5% from DoD. For civil service, the Social Security Bulletin counts 73% of employee annuitants as 65 or older in 1996, against 69% of dollars in the CPS for 1997-2003.
 
-**State and local pensions** are still set to 90/9/1, following the decision to match Wharton's federal row. The CPS shows 75% of state and local pension dollars going to people 65 and older in 2022-2025, 24% to ages 26-64 and 0.3% to people under 26.
+**State and local pensions** use the same CPS surveys and pooling. Total dollars are actual payments from the Census Bureau; only the age split comes from the CPS.
+
+| CPS income years | Share of dollars to people 65 and older | Pensions reported in the sample, per year |
+|---|---|---|
+| 1988-1994 | 58% | 1,716-1,951 |
+| 1997-2003 | 57% | 1,573-2,349 |
+| 2006-2009 | 54% | 2,489-2,602 |
+| 2010-2013 | 61% | 1,808-2,806 |
+| 2014-2017 | 68% | 3,055-3,216 |
+| 2018-2021 | 73% | 2,797-2,941 |
+| 2022-2025 | 75% | 2,807-2,847 |
+
+Under 26 is 0.25% in every year. Ages 26-64 is the rest. No source was found before 1988, so 1977-1990 use the 1988-1994 share.
+
+Weakness: the CPS finds only about half of the dollars paid ($221 billion of $413 billion in 2024). The split is right only if under-reporting is similar at every age, which has not been tested for these pensions.
+
+Dollars per person, under 26 / 26-64 / 65 and older:
+
+| | Paid, $ billions | At 90/9/1 | With CPS ages |
+|---|---|---|---|
+| 1977 | 9.6 | $1 / $9 / $360 | $0 / $41 / $231 |
+| 1990 | 38.4 | $4 / $28 / $1,105 | $1 / $131 / $707 |
+| 2000 | 95.7 | $9 / $60 / $2,455 | $2 / $286 / $1,552 |
+| 2010 | 204.8 | $19 / $115 / $4,553 | $5 / $528 / $2,964 |
+| 2024 | 412.9 | $38 / $221 / $5,917 | $9 / $603 / $4,946 |
 
 ## Veterans' health care by year (subfunction 703)
 
@@ -246,7 +272,7 @@ The 2000 share divides a study's cost estimate by OMB outlays, so it is approxim
 | SNAP recipients and benefits by age | USDA Characteristics reports and household records; HHS Welfare Indicators | 1980-2024 |
 | TANF/AFDC recipients | HHS Welfare Indicators, Table 7 | 1975-2024 |
 | Veterans' benefits by age | VA Annual Benefits Reports and county files; SSA Supplement Table 9.F1 | 1977-2025 |
-| Federal retirement by age | DoD Statistical Reports; CPS Annual Social and Economic Supplement; Social Security Bulletin | 1977-2025 |
+| Federal, state and local retirement by age | DoD Statistical Reports; CPS Annual Social and Economic Supplement; Social Security Bulletin | 1977-2025 |
 | Veterans' health spending by age | Health Care Financing Review; AJMC; VHA Directive 1140.11 | 1977-2019 |
 | Population by single year of age | Census intercensal and Vintage 2025 estimates | 1977-2025 |
 
