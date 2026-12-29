@@ -18,13 +18,17 @@ JCT cautions that tax expenditures do not account for behavior or interactions, 
 
 ### Retirement accounts: undecided
 
-FY2025 draft, `data/processed/method2_fy2025_draft.csv`:
+FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Every version adds the same non-retirement tax breaks. Only the retirement line changes.
 
-| Retirement tax breaks ($384.3 billion) go to | Under 26 | 26-64 | 65+ | 65+ to under 26 |
-|---|---|---|---|---|
-| Current account holders | $6,615 | $9,967 | $45,847 | 6.9 |
-| Working age only | $6,520 | $10,849 | $43,708 | 6.7 |
-| Seniors only | $6,520 | $8,566 | $49,655 | 7.6 |
+| Step | Under 26 | 26-64 | 65+ |
+|---|---|---|---|
+| 1. Federal outlays, no tax breaks | $4,036 | $7,264 | $41,975 |
+| 2. Plus all non-retirement tax breaks | $2,484 | $1,302 | $1,733 |
+| 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
+| 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
+| 3. Plus retirement tax breaks ($384.3 billion), if given to seniors only | $0 | $0 | $5,947 |
+
+Step 2 for people under 26 is mostly the child credit, the earned income credit and family health insurance, not retirement accounts. Totals by version are in `method2_fy2025_draft.csv`.
 
 Account-holder shares come from the Federal Reserve Distributional Financial Accounts, by age of household head, applying Wharton's rule for bands that cross 26 or 65. IRAs use the defined contribution shares because the Fed does not separate them.
 
@@ -62,6 +66,21 @@ Per-person figures divide by everyone in the age group, not by program participa
 
 C and D use Wharton's own FY2025 age shares.
 
+## Social Security and SSI age shares by year
+
+`scripts/08_ssa_age_shares.py` computes the share of monthly benefit dollars by age from SSA's Annual Statistical Supplement, Tables 5.A1.2, 5.A1.4, 5.A16 and 7.A1, for December 2002 through December 2024. December of one year is used for the next fiscal year, as Wharton does.
+
+- **SSI** reproduces Wharton's FY2025 shares exactly (26.06 / 48.05 / 25.89).
+- **Social Security does not.** Wharton labels its row an estimate and does not publish the calculation.
+
+| Social Security, FY2025 | Under 26 | 26-64 | 65+ |
+|---|---|---|---|
+| Wharton | 2.21% | 13.68% | 84.10% |
+| SSA tables | 1.89% | 12.23% | 85.88% |
+| Change in federal spending per person | -$46 | -$136 | +$435 |
+
+Survivor and spouse beneficiaries under 26 who are not children are counted as 26-64. SSA tables do not separate them for every year, and the number is tiny. The December 2003 adult table also counts children and students, who are subtracted.
+
 ## Sources
 
 | Data | Source | Years |
@@ -73,6 +92,7 @@ C and D use Wharton's own FY2025 age shares.
 | | Census Table 1, State and Local Government Finances | 2009-2021 |
 | | Census public-use files, July 2026 revision | 2022-2024 |
 | State and local pension payments, 2023 on | Census Annual Survey of Public Pensions | 2023-2025 |
+| Social Security and SSI benefits by age | SSA Annual Statistical Supplement, 2003-2025 editions | 2002-2024 (December) |
 | Population by single year of age | Census intercensal and Vintage 2025 estimates | 1977-2025 |
 
 ## Subtracting intergovernmental grants
@@ -92,13 +112,16 @@ Subtracting charges therefore does not isolate the public subsidy, because spend
 | Census college spending, gross | $398.1 |
 | Census, net of tuition and other charges | $262.0 |
 | SHEEO state and local support, excluding federal stimulus | $140.0 |
+| NCES state and local appropriations and grants to public institutions, 2023-24 | $136.9 |
+
+Census measures what public colleges spend, whoever pays. SHEEO measures what state and local governments provide. NCES Digest 2025 Table 333.10, built from the colleges' own finance reports, is an independent check and lands near SHEEO. The roughly $122 billion gap is spending paid for by other money. In the same NCES table, public institutions received about $72 billion in federal grants and appropriations, $19 billion in local and private grants, $13 billion in gifts and $38 billion in investment income. These explain the gap but do not reconcile it line by line. The federal part would be counted twice if Census figures were added to measure 1.
 
 Proposed: use SHEEO for higher education. It has no data for 1977-1979.
 
 ## Known problems
 
 - **Student loans.** Higher education outlays were $518.1 billion in 2022, -$152.6 billion in 2023, $161.0 billion in 2024 and -$35.0 billion in 2025. Unresolved.
-- **SSA data.** ssa.gov refuses scripted downloads from the environment used to build this repo. Social Security and SSI age shares by year still need a replicable source.
+- **SSA data before December 2002.** The tables in `data/raw/ssa/` were read from SSA's web pages in a browser, because ssa.gov refuses scripted downloads from the environment used to build this repo. Each row carries its page address. Earlier years still need a source. SSA posts the 2000-2002 editions as PDFs, and no older edition was found at the same address pattern.
 - **State and local level break at 2022.** The July 2026 revision raised 2022 K-12 from $832.7 to $859.0 billion, close to the school finance survey ($856.1 billion). Earlier years have no such revision.
 - **Census cautions** that public-use item-code totals (2022-2024) are inputs to its published tables and are not reviewed as a time series.
 - **Fiscal years differ.** The federal year ends in September. Most state and school years end in June.

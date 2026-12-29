@@ -72,3 +72,17 @@ with open(P/'jct_fy2025_assignments.csv','w',newline='') as f:
 for r in out: print(r, 'ratio', round(r[7]/r[5],1))
 ret=sum(a for n,a,r in lines if r.startswith('retirement')); print('retirement total',round(ret,1),' assigned',round(sum(a for n,a,r in lines if r!='all_ages'),1),' all ages',round(sum(a for n,a,r in lines if r=='all_ages'),1))
 print('largest left in all ages:',sorted([(round(a,1),n[:60]) for n,a,r in lines if r=='all_ages'],reverse=True)[:12])
+# --- the same table in steps, dollars per person: outlays, then other tax breaks, then retirement tax breaks ---
+def per_person(test, shares):
+    return [round(sum(a*shares(r)[k] for n,a,r in lines if test(r))*1e9/pop[k]) for k in range(3)]
+is_ret=lambda r: r.startswith('retirement')
+steps=[['Federal outlays only',*out[0][5:]]]
+names={'children':'Child credit and child care','eitc':'Earned income credit','private_insurance':'Private health insurance','college':'College',
+       'social_security':'Untaxed Social Security benefits','seniors':'Extra deductions for seniors'}
+for rule,label in names.items(): steps.append(['  '+label,*per_person(lambda r:r==rule,lambda r:SH[r])])
+steps.append(['  Everything else',*per_person(lambda r:r in SH and r not in names,lambda r:SH[r])])
+steps.append(['All non-retirement tax breaks',*per_person(lambda r:r in SH,lambda r:SH[r])])
+for v,x in VERS.items(): steps.append([f'Retirement tax breaks: {v[3:]}',*per_person(is_ret,lambda r:x[r])])
+with open(P/'method2_fy2025_steps.csv','w',newline='') as f:
+    w=csv.writer(f); w.writerow(['step','pc_under_26','pc_26_64','pc_65_plus']); w.writerows(steps)
+for s in steps: print(s)

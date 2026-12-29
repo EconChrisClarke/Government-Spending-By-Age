@@ -38,4 +38,5 @@ python3 scripts/04_state_local_k12.py
 python3 scripts/05_higher_ed.py
 python3 scripts/06_tax_expenditures_fy2025.py
 python3 scripts/07_method1_preview.py
+python3 scripts/08_ssa_age_shares.py
 ```

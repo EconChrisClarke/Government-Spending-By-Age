@@ -21,3 +21,4 @@
 1. Retirement tax breaks: which age group? Three versions are shown.
 2. Higher education: use SHEEO state and local support instead of Census?
 3. Student loan accounting, after the series is complete.
+4. Social Security: Wharton's FY2025 shares cannot be rebuilt from SSA tables. Use the SSA tables in every year of the series, and keep Wharton's shares only in the replication?
