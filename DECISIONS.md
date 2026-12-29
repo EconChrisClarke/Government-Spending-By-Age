@@ -19,7 +19,7 @@
 | 2026-12-29 | Higher education: assign SHEEO support to age groups without its research, agriculture, hospital and medical line, because Wharton leaves the matching federal rows in "all ages". Provisional. | Proposed by Claude |
 | 2026-12-29 | Medicare and Medicaid: use the federal health accounts by age for each year, extended with MedPAC and MACPAC. Provisional. | Proposed by Claude |
 | 2026-12-29 | Medicaid: use spending by actual age. Keep Wharton's eligibility-based split only in the replication. | Christopher Clarke |
-| 2026-12-29 | SNAP: use exact ages, because USDA's "elderly" starts at 60. Follows the decision to use actual ages for Medicaid. | Proposed by Claude |
+| 2026-12-29 | SNAP: use exact ages and the share of dollars, not people. USDA's "elderly" starts at 60. | Christopher Clarke |
 | 2026-12-29 | Veterans' income benefits and TANF: use VA, SSA and HHS counts for each year. | Proposed by Claude |
 
 ## Open
