@@ -30,8 +30,11 @@
 | 2026-12-29 | Leave student loans out of every year. The recorded amounts are not a clear spending decision and are mostly noise. Replaces the earlier decision to make no adjustment. The amount left out is shown each year. | Christopher Clarke |
 | 2026-12-29 | Veterans' education: ages from the CPS. WIC: women by age, and CSFP food boxes to people 65 and older. | Proposed by Claude |
 | 2026-12-29 | Veterans' health care: use the share of dollars, not enrollees. Follows the SNAP decision. | Proposed by Claude |
+| 2026-12-30 | Higher education: leave SHEEO's research, agriculture, hospital and medical line out of the age groups. Confirms the provisional choice. | Christopher Clarke |
+| 2026-12-30 | State Medicaid: use the state share reported by CMS, not Census public welfare less federal grants. | Proposed by Claude |
+| 2026-12-30 | State and local college support: ages of students, a part-time student counting as one third. | Proposed by Claude |
+| 2026-12-30 | State and local spending without a clear age group stays in all ages, as Wharton does for federal programs. | Proposed by Claude |
 
 ## Open
 
 1. Retirement tax breaks: which age group? Three versions are shown.
-2. Higher education: confirm or reverse the provisional treatment of research, agriculture, hospitals and medical schools.

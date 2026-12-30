@@ -448,12 +448,58 @@ SHEEO does not use NCES data as its source. State higher education agencies fill
 
 Three parts of the total overlap with other Census functions: hospitals (Census code 36), agricultural extension (code 59), and student and private college aid (code 19).
 
-Provisional choice: assign SHEEO's total to age groups without the research, agriculture, hospital and medical line ($126.5 billion in FY2024), and drop Census code 19.
+Christopher Clarke's decision (2026-12-30): assign SHEEO's total to age groups without the research, agriculture, hospital and medical line ($126.5 billion in FY2024), and drop Census code 19.
 
 - Wharton leaves the matching federal rows in "all ages": education research (503), health research (552), general science and agriculture. Only student-facing higher education (502) goes to age groups.
 - The line is reported for every year since 1980, but its components only since 2001, so medical schools ($6.0 billion) cannot be kept separately for the full series.
 
 Effect on people under 26, using Wharton's 502 age shares: $883 per person with the line and $798 without it in FY2024, a difference of $85. In 1980 the figures are $137 and $114. There is no data for 1977-1979.
+
+## State and local spending by age (measure 3)
+
+Script: `15_state_local_per_person_by_age.py`. Per person, nominal dollars, federal grants counted once. Per-person amounts by program are in `state_local_by_program_and_age.csv`; totals are in `federal_state_local_per_person_by_age.csv`.
+
+| Year | Under 26 | 26 to 64 | 65 and older | 65+ to under-26 ratio | Ratio, federal only |
+|---|---|---|---|---|---|
+| 1977 | $1,131 | $875 | $4,385 | 3.9 | 12.7 |
+| 1980 | $1,483 | $1,119 | $5,982 | 4.0 | 12.6 |
+| 1990 | $3,120 | $1,615 | $12,133 | 3.9 | 15.0 |
+| 2000 | $5,375 | $2,614 | $19,380 | 3.6 | 12.2 |
+| 2010 | $8,661 | $5,683 | $30,756 | 3.5 | 8.4 |
+| 2019 | $10,680 | $6,384 | $36,118 | 3.4 | 9.4 |
+| 2021 | $12,121 | $9,467 | $38,174 | 3.1 | 7.2 |
+| 2024 | $14,719 | $8,554 | $44,743 | 3.0 | 7.7 |
+
+| Program, 2024 | Billions | Under 26 | 26 to 64 | 65 and older |
+|---|---|---|---|---|
+| K-12 | $849.1 | $7,763 | $0 | $0 |
+| College | $126.5 | $861 | $190 | $6 |
+| Medicaid | $338.5 | $867 | $1,016 | $1,166 |
+| CHIP | $8.7 | $76 | $3 | $0 |
+| Pensions | $412.9 | $9 | $603 | $4,946 |
+| Cash welfare | $20.6 | $133 | $36 | $0 |
+
+| Program | Amount | Ages |
+|---|---|---|
+| K-12 | Census school spending less federal grants | All under 26, as Wharton does for federal K-12 |
+| College | SHEEO support without the research, agriculture, hospital and medical line | Students by age, NCES Digest Table 303.40 (2013 and 2022 editions). A part-time student counts as one third. Age 25 is one fifth of ages 25-29. Students 65 and older are held at 0.3% |
+| Medicaid | State and local share, CMS National Health Expenditures | Same yearly ages as federal Medicaid |
+| CHIP | Same CMS file | 95% / 5% / 0%, Wharton's split |
+| Pensions | Benefits and withdrawals, Census | CPS, same method as federal retirement |
+| Cash welfare | State money in AFDC (HHS ASPE, *AFDC: The Baseline*, Table 4.3) and TANF (CRS R44188, Table B-1; HHS ACF financial data) | Same yearly ages as federal TANF |
+
+**Why CMS for Medicaid.** Census puts Medicaid payments to public hospitals under hospitals, not public welfare. Subtracting federal Medicaid grants from Census public welfare would take out too much. CMS reports the state share directly. Its federal share is within about 10% of OMB's Medicaid grants in every year ($9,896 million against $9,876 million in 1977). The gaps come from calendar against fiscal years and are largest when federal matching rates changed, as in 2011.
+
+**What is not assigned.** Police, prisons, roads, parks, public health, public hospitals, other welfare and general government benefit all ages and stay out of the age groups, as in Wharton. The six programs cover 41% to 46% of state and local spending from own funds in the years checked (1977, 1990, 2000, 2010, 2019), so these are not total spending per person. State child welfare and state supplements to SSI do have a clear age group but no yearly source yet. State unemployment benefits are already in the federal budget.
+
+Limits:
+
+- **1977-1979 college support is an estimate**: Census college spending less charges times 0.685, the average ratio of the two series in 1980-1984.
+- **2015-2020 state cash welfare is a straight line** between 2014 ($15.3 billion) and 2021 ($15.2 billion).
+- **Pension overlap.** Census counts local governments' payments into state-run pension systems as spending on schools and other functions, then counts the benefits when they are paid. Those payments were $4.2 billion in 1977 and $28.6 billion in 2008 for all functions together. Wharton's federal table has the same overlap for agencies' payments and leaves the offset (undistributed offsetting receipts, -$150.2 billion in FY2025) in all ages.
+- **Medicaid expansion.** Washington pays 90% for expansion adults, so the true state share leans less to ages 26-64 than shown and the federal share leans more. The two errors cancel in the combined figure.
+- **Preschool overlap.** State TANF money includes preschool ($3.4 billion in FY2024), some of which may also be in K-12 spending.
+- Medicaid and CHIP are calendar years. The rest are fiscal years.
 
 ## Known problems
 
