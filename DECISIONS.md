@@ -26,7 +26,8 @@
 | 2026-12-29 | Housing assistance: split each home's benefit evenly among everyone living there, as for SNAP, not by the householder's age. | Christopher Clarke |
 | 2026-12-29 | Housing assistance: count every home equally, because no source gives subsidy dollars by family size for every year. | Christopher Clarke |
 | 2026-12-29 | ACA premium credits: weight enrollees by the cost of their premiums, not by headcount. Follows the SNAP decision. | Proposed by Claude |
-| 2026-12-29 | College aid: ages of Pell and other federal grant recipients, applied to all of 502 until the student loan question is settled. | Proposed by Claude |
+| 2026-12-29 | College aid: ages of Pell and other federal grant recipients. | Proposed by Claude |
+| 2026-12-29 | Leave student loans out of every year. The recorded amounts are not a clear spending decision and are mostly noise. Replaces the earlier decision to make no adjustment. The amount left out is shown each year. | Christopher Clarke |
 | 2026-12-29 | Veterans' education: ages from the CPS. WIC: women by age, and CSFP food boxes to people 65 and older. | Proposed by Claude |
 | 2026-12-29 | Veterans' health care: use the share of dollars, not enrollees. Follows the SNAP decision. | Proposed by Claude |
 
@@ -34,4 +35,3 @@
 
 1. Retirement tax breaks: which age group? Three versions are shown.
 2. Higher education: confirm or reverse the provisional treatment of research, agriculture, hospitals and medical schools.
-3. Student loan accounting, after the series is complete.

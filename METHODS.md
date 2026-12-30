@@ -22,7 +22,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,396 | $7,194 | $41,556 |
+| 1. Federal outlays, no tax breaks | $4,961 | $7,338 | $41,560 |
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
@@ -73,9 +73,10 @@ Per-person figures divide by everyone in the age group, not by program participa
 | L. K with housing aid split among all residents | $4,514 | $7,146 | $41,482 | 9.2 |
 | M. L with ACA credits by premium cost | $4,368 | $7,216 | $41,546 | 9.5 |
 | N. M with ages for veterans' education and WIC | $4,404 | $7,189 | $41,556 | 9.4 |
-| O. N with ages for college aid (this project's series) | $4,396 | $7,194 | $41,556 | 9.5 |
+| O. N with ages for college aid | $4,396 | $7,194 | $41,556 | 9.5 |
+| P. O without student loans (this project's series) | $4,961 | $7,338 | $41,560 | 8.4 |
 
-A to D use Wharton's own FY2025 age shares. O is the starting point for measures 2 and 3.
+A to D use Wharton's own FY2025 age shares. P is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 
@@ -308,7 +309,7 @@ Dollars per person, under 26 / 26-64 / 65 and older:
 - The 1980-81 and 1986-87 tables were read from the Education Department's PDF reports, because ed.gov refuses scripted downloads. In both, the ages add up to the published total.
 - Federal Student Aid groups ages 25-34. Age 25 is taken as 17.5% of that group, from the 2012-13 Pell table.
 - Through 2013 the figures count recipients, not dollars. In 2016, dollars gave about 3 points more to people under 26 than recipients did.
-- Grant ages are applied to all of 502, including student loans. New loans go to somewhat older students (57% under 26 in 2024). This is provisional until the student loan question is settled.
+- Grant ages are applied to 502 without student loans, which are left out (see below).
 
 **Veterans' education, 1977-2025.** CPS, people whose only VA payment is education assistance. The sample is small, so years are pooled.
 
@@ -323,6 +324,33 @@ Dollars per person, under 26 / 26-64 / 65 and older:
 CBO's age groups are 17-22 (4%), 23-26 (40%) and 27 and older (56%); three quarters of the middle group is counted as under 26. Wharton counts only children of veterans as under 26 and puts every veteran in 26-64.
 
 **WIC and CSFP, 1977-2025.** Infants and children are under 26. Women are split with USDA's age table (WIC Participant and Program Characteristics 2022, Tables A.1 and A.2, 1992-2022). USDA reports ages 18-34 as one group; the CPS gives the part under 26 (55% in 2001, 29% in 2025). CSFP food boxes for older people, open from age 60, are assigned to 65 and older at 0.4 of a WIC participant's cost.
+
+## Student loans are left out
+
+`scripts/03_federal.py` writes `data/processed/higher_education_student_loans.csv`
+
+Student loans are removed from higher education (502) in every year, 1977-2025. Grants, work-study, administration and the rest of 502 stay in. The amount left out is shown for each year in the last column of `federal_per_person_by_age.csv`.
+
+**What the budget counts.** The money lent is not counted as spending. Since 1992 the budget has recorded the expected lifetime gain or loss on each year's new loans, plus revisions to the expected gain or loss on old loans. Before 1992 it recorded cash in and out.
+
+**Why they are left out.** The recorded amounts are mostly revised forecasts and one-time entries, not yearly spending decisions, and they swing between large gains and losses.
+
+| Years | Student loans, average per year, $ billions |
+|---|---|
+| 1977-1991 | 2.9 |
+| 1992-2008 | 5.6 |
+| 2009-2014 | -32.6 |
+| 2015-2019 | 11.8 |
+| 2020-2025 | 95.2 |
+
+- 2022 includes $379 billion for a cancellation plan that the Supreme Court blocked. $333 billion was reversed in 2023 (CBO, Monthly Budget Review, September 2023).
+- 2025 includes -$131 billion for changes in the 2025 reconciliation act (CBO, Monthly Budget Review, November 2025).
+
+**What this misses.** Some of the cost was real help to borrowers. GAO put the pandemic payment pause at about $102 billion through April 2022 (GAO-22-105365, p. 14). Most of it went to people aged 26-64, who owed most of the debt. Leaving loans out therefore understates spending on ages 26-64 in 2020-2024. For people under 26 the difference is about $120 per person or less in every year since 2017, if old loans are divided by who owed them (Federal Student Aid, Portfolio by Age).
+
+**How the accounts were chosen.** OMB's Public Budget Database lists outlays by account. The list of loan account codes is in `scripts/03_federal.py`: Direct Loans, guaranteed (FFEL) loans, Sallie Mae guarantees, Health Education Assistance Loans, and repayments of Perkins and similar campus loans. Loans to colleges for buildings are not student loans and stay in. Money the government put into campus loan funds is inside the Student Financial Assistance account and cannot be separated, so it also stays in. Loans plus everything else match Table 3.2 within $0.5 million in every year.
+
+**This departs from Wharton**, which includes all of 502. Version O below keeps loans in; version P leaves them out.
 
 ## Veterans' health care by year (subfunction 703)
 
@@ -347,6 +375,7 @@ The 2000 share divides a study's cost estimate by OMB outlays, so it is approxim
 | Data | Source | Years |
 |---|---|---|
 | Federal outlays by subfunction | OMB Historical Table 3.2, FY2027 Budget | 1977-2025 |
+| Student loan outlays by account | OMB Public Budget Database, outlays, FY2027 Budget | 1977-2025 |
 | Federal payments by program, split into direct and grants | OMB Table 11.3 | 1977-2025 |
 | Federal grants by program | OMB Table 12.3 | 1977-2025 |
 | State and local spending | Census Govt_Finances database | 1977-2008 |
@@ -428,7 +457,6 @@ Effect on people under 26, using Wharton's 502 age shares: $883 per person with 
 
 ## Known problems
 
-- **Student loans.** Higher education outlays were $518.1 billion in 2022, -$152.6 billion in 2023, $161.0 billion in 2024 and -$35.0 billion in 2025. Unresolved.
 - **Housing assistance in 1985.** OMB shows $25.3 billion, against $11.3 billion in 1984 and $12.4 billion in 1986. This looks like a one-time accounting entry, but the cause has not been confirmed. Unresolved.
 - **SSA data were read in a browser.** The tables in `data/raw/ssa/` come from SSA's web pages, because ssa.gov refuses scripted downloads from the environment used to build this repo. Each row carries its page address.
 - **State and local level break at 2022.** The July 2026 revision raised 2022 K-12 from $832.7 to $859.0 billion, close to the school finance survey ($856.1 billion). Earlier years have no such revision.

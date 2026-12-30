@@ -56,7 +56,10 @@ K=I+['Income Security 602','Veterans 703','Income Security 604']
 out.append(show('L. K with housing split among all residents',swap(K),CPOP))
 out.append(show('M. L with ACA credits by premium cost',swap(K+['Health 551: refundable premium']),CPOP))
 out.append(show('N. M with ages for veterans education and WIC',swap([k for k in SWAP if k!='Education 502']),CPOP))
-out.append(show('O. N with ages for college aid (project series)',swap(list(SWAP)),CPOP))   # used in this project's own series
+out.append(show('O. N with ages for college aid',swap(list(SWAP)),CPOP))
+LOAN=next(float(r['2025']) for r in csv.DictReader(open(P/'higher_education_student_loans.csv')) if r['series']=='Student loans')
+no_loans=[(a-LOAN,s) if k=='Education 502' else (a,s) for (a,s),k in zip(swap(list(SWAP)),list(ACT)+['x'])]+[(LOAN,(0,0,0,1))]
+out.append(show('P. O without student loans (project series)',no_loans,CPOP))   # used in this project's own series
 with open(P/'wharton_replication.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['version','under_26_bn','age_26_64_bn','age_65_plus_bn','all_ages_bn','pc_under_26','pc_26_64','pc_65_plus','ratio_65_to_under_26']); w.writerows(out)
 with open(P/'wharton_vs_actual_fy2025.csv','w',newline='') as f:
