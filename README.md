@@ -4,7 +4,7 @@ How much does government spend per person on the young, working-age adults and r
 
 This project extends the Penn Wharton Budget Model brief [How Federal Spending is Distributed by Age](https://budgetmodel.wharton.upenn.edu/p/2026-04-01-how-federal-spending-is-distributed-by-age-group-in-fy2025/) (April 1, 2026) and keeps its method and age groups: under 26, 26 to 64, and 65 and older.
 
-**Status: work in progress. Tax expenditures by age are not finished.**
+**Status: work in progress. Tax expenditures by age cover FY2025 only.**
 
 | Part | Status |
 |---|---|
@@ -16,7 +16,7 @@ This project extends the Penn Wharton Budget Model brief [How Federal Spending i
 | Age shares for each federal program, 1977-2025 | Done |
 | Federal spending per person by age, 1977-2025, without student loans | Done |
 | Federal, state and local spending per person by age, 1977-2024 | Done |
-| Tax expenditures by age | FY2025 draft; retirement accounts undecided |
+| Tax expenditures by age | FY2025 done; earlier years not started |
 
 ## Rules
 

@@ -16,9 +16,13 @@ Row 43 already holds the outlay part of the EITC and Child Tax Credit, in "all a
 
 JCT cautions that tax expenditures do not account for behavior or interactions, so sums are approximate.
 
-### Retirement accounts: undecided
+### Retirement accounts
 
-FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Every version adds the same non-retirement tax breaks. Only the retirement line changes.
+Christopher Clarke's decision (2026-12-30): all retirement tax breaks (401(k)-type plans, pensions and IRAs) go to people 65 and older, because savers generally cannot use the money until they retire. The result is `federal_plus_tax_per_person_by_age_fy2025.csv`.
+
+The main objection: most of the accounts belong to people under 65, and a pre-tax contribution lowers the saver's own tax bill in the year it is made. JCT's estimate is that year's revenue loss. The table shows how much the choice matters.
+
+FY2025, dollars per person, `data/processed/method2_fy2025_steps.csv`. Every version adds the same non-retirement tax breaks. Only the retirement line changes.
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
@@ -26,7 +30,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
-| 3. Plus retirement tax breaks ($384.3 billion), if given to seniors only | $0 | $0 | $5,947 |
+| 3. Plus retirement tax breaks ($384.3 billion), if given to people 65 and older (**used**) | $0 | $0 | $5,947 |
 
 Step 2 for people under 26 is mostly the child credit, the earned income credit and family health insurance, not retirement accounts. Totals by version are in `method2_fy2025_draft.csv`.
 

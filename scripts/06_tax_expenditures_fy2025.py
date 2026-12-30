@@ -45,6 +45,8 @@ SSA=next(tuple(float(r[k]) for k in('under26','age26_64','age65plus')) for r in 
 VET=next(tuple(float(r[k]) for k in('under26','age26_64','age65plus')) for r in csv.DictReader(open(P/'veterans_income_age_shares.csv')) if r['fiscal_year']=='2025')
 SH={'children':(1,0,0),'workers':(0,1,0),'seniors':(0,0,1),'eitc':(.97,.03,0),'college':norm(wh('Education 502')),'ptc':norm(wh('Health 551: refundable')),
     'private_insurance':norm(priv),'social_security':SSA,'vet_disability':VET,'vet_education':norm(wh('Veterans 702'))}
+# Decision (2026-12-30): retirement tax breaks go to people 65 and older, who receive the money. The other two are kept for comparison.
+MAIN='c. All to seniors'
 VERS={'a. Current account holder':{'retirement_dc':dfa('DC pension entitlements'),'retirement_db':dfa('DB pension entitlements')},
       'b. All to working age':{'retirement_dc':(0,1,0),'retirement_db':(0,1,0)},
       'c. All to seniors':{'retirement_dc':(0,0,1),'retirement_db':(0,0,1)}}
@@ -71,6 +73,9 @@ with open(P/'method2_fy2025_draft.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['version','under_26_bn','age_26_64_bn','age_65_plus_bn','tax_expenditures_all_ages_bn','pc_under_26','pc_26_64','pc_65_plus']); w.writerows(out)
 with open(P/'jct_fy2025_assignments.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['provision','amount_added_bn','rule']); w.writerows([(n,round(a,1),r) for n,a,r in lines])
+m=next(r for r in out if MAIN in r[0])
+with open(P/'federal_plus_tax_per_person_by_age_fy2025.csv','w',newline='') as f:
+    w=csv.writer(f); w.writerow(['year','pc_under_26','pc_26_64','pc_65_plus','ratio_65_to_under_26']); w.writerow([2025,*m[5:],round(m[7]/m[5],2)])
 for r in out: print(r, 'ratio', round(r[7]/r[5],1))
 ret=sum(a for n,a,r in lines if r.startswith('retirement')); print('retirement total',round(ret,1),' assigned',round(sum(a for n,a,r in lines if r!='all_ages'),1),' all ages',round(sum(a for n,a,r in lines if r=='all_ages'),1))
 print('largest left in all ages:',sorted([(round(a,1),n[:60]) for n,a,r in lines if r=='all_ages'],reverse=True)[:12])

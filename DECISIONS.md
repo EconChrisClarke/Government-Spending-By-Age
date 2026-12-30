@@ -34,7 +34,8 @@
 | 2026-12-30 | State Medicaid: use the state share reported by CMS, not Census public welfare less federal grants. | Proposed by Claude |
 | 2026-12-30 | State and local college support: ages of students, a part-time student counting as one third. | Proposed by Claude |
 | 2026-12-30 | State and local spending without a clear age group stays in all ages, as Wharton does for federal programs. | Proposed by Claude |
+| 2026-12-30 | Retirement tax breaks: give all of them to people 65 and older, because savers cannot use the money until they retire. The other two versions stay in METHODS.md for comparison. | Christopher Clarke |
 
 ## Open
 
-1. Retirement tax breaks: which age group? Three versions are shown.
+None.
