@@ -13,8 +13,8 @@ This project extends the Penn Wharton Budget Model brief [How Federal Spending i
 | Population by age group, 1977-2025 | Done |
 | Federal outlays and grants by program, 1977-2025 | Done |
 | State and local spending by function, 1977-2024 | Done |
-| Age shares for each program and year | Not started |
-| Federal series with FY2025 age shares held fixed | Preview only, not for use |
+| Age shares for each federal program, 1977-2025 | Done, except student loans |
+| Federal spending per person by age, 1977-2025 | Preview; student loans undecided |
 | Tax expenditures by age | FY2025 draft; retirement accounts undecided |
 
 ## Rules
@@ -39,6 +39,7 @@ python3 scripts/10_snap_tanf_age_shares.py
 python3 scripts/11_veterans_income_age_shares.py
 python3 scripts/12_federal_retirement_va_health_age_shares.py
 python3 scripts/13_housing_age_shares.py
+python3 scripts/14_aca_college_veterans_education_wic_age_shares.py
 python3 scripts/00_replicate_wharton.py
 python3 scripts/04_state_local_k12.py
 python3 scripts/05_higher_ed.py

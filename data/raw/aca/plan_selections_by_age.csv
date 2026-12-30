@@ -1,0 +1,13 @@
+year,age_0_17,age_18_25,age_26_34,age_35_44,age_45_54,age_55_64,age_65_plus,unit,source
+2014,6,11,17,17,23,25,0,percent of plan selections,"ASPE, Addendum to the April 2014 enrollment report, Table A3 (all states)"
+2015,790500,1080178,1656817,1644622,2140683,2484441,59475,people,"ASPE, March 2015 enrollment report, Appendix A (states reporting age)"
+2016,1068631,1370048,2155493,2043932,2682762,3262215,97603,people,"ASPE, 2016 final enrollment report, Appendix A"
+2017,1068082,1268102,2041434,1929112,2530669,3270921,107661,people,"CMS 2017 state-level public use file, sheet (6), all platforms"
+2018,1003825,1164952,1908764,1843037,2388266,3227927,131611,people,"CMS 2018 state-level public use file, sum of 51 states"
+2019,982773,1130400,1846584,1819733,2295288,3221402,145307,people,"CMS 2019 state-level public use file, sum of 51 states"
+2020,1016313,1127053,1801041,1827996,2251860,3234445,150725,people,"CMS 2020 state-level public use file, sum of 51 states"
+2021,1023439,1155816,1902681,1951607,2361326,3421563,187333,people,"CMS 2021 state-level public use file, sum of 51 states"
+2022,1324889,1390193,2309069,2405070,2808798,4036150,235603,people,"CMS 2022 state-level public use file, sum of 51 states"
+2023,1547589,1534763,2580948,2825075,3181173,4398816,287715,people,"CMS 2023 state-level public use file, sum of 51 states"
+2024,2158619,2190838,3534216,3979300,4088389,5136885,357890,people,"CMS 2024 state-level public use file, sum of 51 states"
+2025,2566487,2658957,4055954,4612476,4518989,5493907,412938,people,"CMS 2025 state-level public use file, sum of 51 states"

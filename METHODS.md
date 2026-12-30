@@ -22,7 +22,7 @@ FY2025 draft, dollars per person, `data/processed/method2_fy2025_steps.csv`. Eve
 
 | Step | Under 26 | 26-64 | 65+ |
 |---|---|---|---|
-| 1. Federal outlays, no tax breaks | $4,515 | $7,145 | $41,483 |
+| 1. Federal outlays, no tax breaks | $4,396 | $7,194 | $41,556 |
 | 2. Plus all non-retirement tax breaks | $2,483 | $1,296 | $1,750 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to current account holders | $95 | $1,401 | $2,139 |
 | 3. Plus retirement tax breaks ($384.3 billion), if given to working age only | $0 | $2,283 | $0 |
@@ -70,9 +70,12 @@ Per-person figures divide by everyone in the age group, not by program participa
 | I. H with VA and HHS ages for SSI, veterans' income and TANF | $4,433 | $7,051 | $41,867 | 9.4 |
 | J. I with actual ages for federal retirement | $4,421 | $7,298 | $41,244 | 9.3 |
 | K. J with VA health dollars by age | $4,405 | $7,221 | $41,472 | 9.4 |
-| L. K with housing aid split among all residents (this project's series) | $4,514 | $7,146 | $41,482 | 9.2 |
+| L. K with housing aid split among all residents | $4,514 | $7,146 | $41,482 | 9.2 |
+| M. L with ACA credits by premium cost | $4,368 | $7,216 | $41,546 | 9.5 |
+| N. M with ages for veterans' education and WIC | $4,404 | $7,189 | $41,556 | 9.4 |
+| O. N with ages for college aid (this project's series) | $4,396 | $7,194 | $41,556 | 9.5 |
 
-A to D use Wharton's own FY2025 age shares. L is the starting point for measures 2 and 3.
+A to D use Wharton's own FY2025 age shares. O is the starting point for measures 2 and 3.
 
 ## Social Security and SSI age shares by year
 
@@ -278,6 +281,49 @@ Dollars per person, under 26 / 26-64 / 65 and older:
 
 **Check.** HUD's own count of householders aged 65 and older was 32.5% in 2021, the figure Wharton uses. The CPS gives 29.2% in the 2021 survey and 32.5% in the 2022 survey.
 
+## ACA credits, college aid, veterans' education and WIC
+
+`scripts/14_aca_college_veterans_education_wic_age_shares.py`
+
+| Share of FY2025 dollars | Under 26 | 26-64 | 65 and older | Wharton (under 26 / 26-64 / 65+) |
+|---|---|---|---|---|
+| ACA premium credits | 11.8% | 85.0% | 3.2% | 24.2% / 75.8% / 0% |
+| College aid (502) | 71.5% | 28.2% | 0.3% | 69.0% / 30.7% / 0.3% |
+| Veterans' education (702) | 39.2% | 58.7% | 2.0% | 17.0% / 83.0% / 0% |
+| WIC and CSFP | 81.5% | 14.6% | 3.9% | 77.6% / 22.4% / 0% |
+
+**ACA premium credits, 2014-2025.** Enrollees by age for every year (HHS and CMS), multiplied by the federal premium-by-age curve (45 CFR 147.102). Under that curve a 64-year-old's premium is three times a 21-year-old's, and a child's is 0.765 of it (0.635 before 2018). Wharton counts people: under 26 is 21.5% of 2025 enrollees by exact age, but 11.8% of dollars.
+
+- Check 1: across 1,050 counties in CMS's 2025 county file, compared within states, a 1% higher predicted cost goes with a 1.3% higher average credit. Credits rise with age at least as fast as the curve.
+- Check 2: taking an equal payment by each enrollee ($58 to $116 a month) off the premium first lowers the under-26 share to 10-11%.
+- Limits: ages are for everyone who picked a plan, not only those with credits. A few states use their own curve; New York and Vermont do not allow age rating. The OMB line also includes cost-sharing payments.
+- 2014 percentages are rounded to whole numbers in the source. One state (Idaho) did not report all ages in 2018.
+
+**College aid, 1977-2025.** Pell Grant recipients by single year of age (End-of-Year Reports for award years ending 1981, 1987, 1991-1997, 2000 and 2009-2013), then federal grant dollars by age (Federal Student Aid, 2016-2024). An award year is matched to the fiscal year in which it ends.
+
+| Award year ending | 1981 | 1987 | 1991 | 2000 | 2011 | 2016 | 2024 |
+|---|---|---|---|---|---|---|---|
+| Under 26 | 81.0% | 67.4% | 64.3% | 67.4% | 60.1% | 68.7% | 71.5% |
+
+- The 1980-81 and 1986-87 tables were read from the Education Department's PDF reports, because ed.gov refuses scripted downloads. In both, the ages add up to the published total.
+- Federal Student Aid groups ages 25-34. Age 25 is taken as 17.5% of that group, from the 2012-13 Pell table.
+- Through 2013 the figures count recipients, not dollars. In 2016, dollars gave about 3 points more to people under 26 than recipients did.
+- Grant ages are applied to all of 502, including student loans. New loans go to somewhat older students (57% under 26 in 2024). This is provisional until the student loan question is settled.
+
+**Veterans' education, 1977-2025.** CPS, people whose only VA payment is education assistance. The sample is small, so years are pooled.
+
+| | Under 26 | Sample |
+|---|---|---|
+| 1976, veterans in college (CBO 1978, Table 14, p. 23) | 34% | |
+| 1988-1994 | 37.1% | 211 |
+| 1997-2009 | 24.5% | 215 |
+| 2010-2017 | 27.4% | 473 |
+| 2018-2025 | 39.2% | 256 |
+
+CBO's age groups are 17-22 (4%), 23-26 (40%) and 27 and older (56%); three quarters of the middle group is counted as under 26. Wharton counts only children of veterans as under 26 and puts every veteran in 26-64.
+
+**WIC and CSFP, 1977-2025.** Infants and children are under 26. Women are split with USDA's age table (WIC Participant and Program Characteristics 2022, Tables A.1 and A.2, 1992-2022). USDA reports ages 18-34 as one group; the CPS gives the part under 26 (55% in 2001, 29% in 2025). CSFP food boxes for older people, open from age 60, are assigned to 65 and older at 0.4 of a WIC participant's cost.
+
 ## Veterans' health care by year (subfunction 703)
 
 | FY2025 | Under 26 | 26-64 | 65+ |
@@ -312,6 +358,10 @@ The 2000 share divides a study's cost estimate by OMB outlays, so it is approxim
 | SNAP recipients and benefits by age | USDA Characteristics reports and household records; HHS Welfare Indicators | 1980-2024 |
 | TANF/AFDC recipients | HHS Welfare Indicators, Table 7 | 1975-2024 |
 | Veterans' benefits by age | VA Annual Benefits Reports and county files; SSA Supplement Table 9.F1 | 1977-2025 |
+| ACA enrollees by age | HHS (ASPE) enrollment reports; CMS open enrollment public use files | 2014-2025 |
+| College aid by age | Pell Grant End-of-Year Reports; Federal Student Aid disbursements by age | 1980-81 to 2023-24 |
+| Veterans' education by age | CBO (October 1978); CPS Annual Social and Economic Supplement | 1976-2025 |
+| WIC and CSFP participants | USDA Food and Nutrition Service; CPS | 1977-2025 |
 | Housing aid by age | CPS Annual Social and Economic Supplement | 1980-2026 surveys |
 | Federal, state and local retirement by age | DoD Statistical Reports; CPS Annual Social and Economic Supplement; Social Security Bulletin | 1977-2025 |
 | Veterans' health spending by age | Health Care Financing Review; AJMC; VHA Directive 1140.11 | 1977-2019 |
