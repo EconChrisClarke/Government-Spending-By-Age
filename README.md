@@ -60,3 +60,13 @@ It takes a few seconds, rebuilds both results files, and stops with an error if 
 | [`data/ages.csv`](data/ages.csv) | Ages of the people who get the money, from published tables |
 | [`data/survey.csv`](data/survey.csv) | The same, from public survey records. `survey.py` rebuilds it |
 | [`data/population.csv`](data/population.csv) | People by age, July 1 |
+| [`originals/`](originals) | The official OMB, Census, CMS and SHEEO files, as downloaded |
+| [`extract.py`](extract.py) | Reads `originals/` and rebuilds every number in `data/` that comes from them |
+
+To rebuild the data tables from the official files first:
+
+```
+pip install openpyxl xlrd pypdf
+python3 extract.py
+python3 build.py
+```

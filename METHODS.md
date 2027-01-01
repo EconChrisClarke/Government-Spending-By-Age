@@ -97,5 +97,21 @@ These cover less than half of what states and localities spend from their own mo
 Every row names its source table, and most have a link. In each table, `amount` or the yearly figure is a published number, a sum of published numbers, or a calculation described in its `note` or `source`. `times` is what it is multiplied by.
 
 - **How a rule becomes shares.** Ages under 26, 26 to 64, and 65 and older are added up. A band that crosses 26 or 65 is divided by years of age (Wharton). Where a row says `all`, ages 26 to 64 are the total less the other two.
-- **The original files** (OMB, Census, CMS and SHEEO workbooks) and the longer code that read them are in the [previous version](https://github.com/EconChrisClarke/Government-Spending-By-Age/tree/e29dbc3951b545a4edbbc71a106c206766e377e7), which gives the same results to within $2 per person, except for 1985 housing.
 - **Population** is the Census Bureau's estimate by single year of age, added up. 1977-1979 includes armed forces overseas.
+
+## Original files
+
+`extract.py` reads these and fills in all of `population.csv`, and the rows of `spending.csv` and `ages.csv` that name them as a source. Other rows (SSA, USDA, VA, Education Department, HHS, JCT and so on) were copied from published reports, and the report is named on each row.
+
+| In `originals/` | What it is |
+|---|---|
+| `omb/` | [OMB Historical Tables](https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/) 3.2, 11.3 and 12.3, and the [Public Budget Database](https://www.whitehouse.gov/omb/information-resources/budget/supplemental-materials/) outlays file, FY2027 Budget |
+| `census/1977_2008_*.csv` | The U.S. total rows of Census's [historical finance database](https://www2.census.gov/programs-surveys/gov-finances/datasets/historical/_IndFin_1967-2012.zip), unchanged. The full Access file is 66 MB |
+| `census/2009.xls` to `2022.xlsx` | Census [State and Local Government Finances](https://www.census.gov/programs-surveys/gov-finances/data/datasets.html), Table 1 |
+| `census/*_us_state_local.txt` | The U.S. total lines of Census's [Individual Unit Files](https://www2.census.gov/programs-surveys/gov-finances/tables/2024/2024_Individual_Unit_Files.zip) for 2022-2024, unchanged. The full files are up to 61 MB |
+| `census/aspp*.zip` | Census [Annual Survey of Public Pensions](https://www.census.gov/programs-surveys/aspp/data/datasets.html) unit files, zipped |
+| `census/population/` | Census population estimates. The link for each year is in `population.csv` |
+| `cms/NHE2025.csv` | CMS [National Health Expenditures](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical) by type of service and source of funds |
+| `cms/age and Sex.csv` | CMS [health spending by age and sex](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/age-and-sex), 2002-2020 |
+| `cms/cms_2004_age_tables.pdf` | CMS health spending by age, 1987, 1996 and 1999 |
+| `sheeo/` | [SHEEO State Higher Education Finance](https://shef.sheeo.org/data-downloads/), FY2025 report data |
