@@ -108,7 +108,7 @@ Every row names its source table, and most have a link. In each table, `amount` 
 | `omb/` | [OMB Historical Tables](https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/) 3.2, 11.3 and 12.3, and the [Public Budget Database](https://www.whitehouse.gov/omb/information-resources/budget/supplemental-materials/) outlays file, FY2027 Budget |
 | `census/1977_2008_*.csv` | The U.S. total rows of Census's [historical finance database](https://www2.census.gov/programs-surveys/gov-finances/datasets/historical/_IndFin_1967-2012.zip), unchanged. The full Access file is 66 MB |
 | `census/2009.xls` to `2022.xlsx` | Census [State and Local Government Finances](https://www.census.gov/programs-surveys/gov-finances/data/datasets.html), Table 1 |
-| `census/*_us_state_local.txt` | The U.S. total lines of Census's [Individual Unit Files](https://www2.census.gov/programs-surveys/gov-finances/tables/2024/2024_Individual_Unit_Files.zip) for 2022-2024, unchanged. The full files are up to 61 MB |
+| `census/*_us_state_local.txt` | The U.S. total lines of Census's [Individual Unit Files](https://www2.census.gov/programs-surveys/gov-finances/tables/2024/2024_Individual_Unit_Files.zip) for 2022-2024 (`22statetypepu.txt`, `23statetypepu.txt`, `24statetypepu.txt`), unchanged |
 | `census/aspp*.zip` | Census [Annual Survey of Public Pensions](https://www.census.gov/programs-surveys/aspp/data/datasets.html) unit files, zipped |
 | `census/population/` | Census population estimates. The link for each year is in `population.csv` |
 | `cms/NHE2025.csv` | CMS [National Health Expenditures](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical) by type of service and source of funds |
