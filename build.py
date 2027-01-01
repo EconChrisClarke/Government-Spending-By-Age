@@ -251,7 +251,8 @@ for y in range(1977, 2025):
             ("CHIP", h["chip_state_local_musd"], "chip"), ("Pensions", pensions[y], "state_local_pensions"), ("Cash welfare", line(welfare, y), "tanf")):
         entries.append((y, "state and local", name, amount / 1000, AGE[key][y]))
 for r in read("tax_expenditures.csv"):                  # Joint Committee on Taxation, $ billions
-    y, rule = int(r["fiscal_year"]), AGE.get(r["age_rule"]); entries.append((y, "tax break" if rule else "left out", r["provision"], num(r["billions"]), rule and rule[y]))
+    y, rule = int(r["fiscal_year"]), None if r["age_rule"] == "left_out" else AGE[r["age_rule"]]
+    entries.append((y, "tax break" if rule else "left out", r["provision"], num(r["billions"]), rule and rule[y]))
 entries += [(y, "left out", "Student loans", student_loans[y] / 1000, None) for y in YEARS]
 
 (HERE / "results").mkdir(exist_ok=True); SUM = {}; GROUPS = ("under_26", "26_64", "65_plus")
