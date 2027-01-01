@@ -54,8 +54,14 @@
   .ctlcheck:hover{border-color:var(--red);color:var(--red)}
   .ctlcheck input{accent-color:var(--red);margin:0;cursor:pointer}
   .ctlcheck[hidden]{display:none}
+  #axbwrap{display:inline-flex;align-items:center;gap:7px;margin-left:16px}
+  .ctlpair{display:inline-flex;align-items:center;gap:7px}      /* label and menu wrap together */
+  #axbwrap[hidden]{display:none}
+  #axbwrap .ctllab{flex:0 0 auto}
   body.embed #controls{display:none}
-  table.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  /* On a wrapper, not the table: a table ignores width:1px, and the overflow made
+     every phone page wider and taller than the screen. */
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -85,7 +91,7 @@
   <div id="copytext"></div>
 </div>
 
-<table class="sr" id="srtable"></table>
+<div class="sr"><table id="srtable"></table></div>
 
 <script>
 /* ============================================================================
@@ -796,6 +802,7 @@ function showFooterText(P){ return true; }
 const F = CHART.format || {};
 function fmt(v){
   if(v===null||v===undefined||isNaN(v)) return '';
+  if(indexed()) return Math.round(v).toLocaleString('en-US');   // an index has no units
   const d = (F.decimals===undefined||F.decimals===null) ? 0 : F.decimals;
   if(F.compact){
     const a = Math.abs(v); let n=v, suf='';
@@ -1239,9 +1246,48 @@ function smoothData(data){
    PNG travels without the dropdown that produced it. */
 function subheadText(){
   const base = CHART.subhead || '';
-  if(SMOOTH <= 1 || !SMOOTH_LABEL) return base;
-  const tag = SMOOTH_LABEL.replace(' moving average', '') + ' trailing average';
-  return base ? base + '  ·  ' + tag : tag;
+  const tags = [];
+  if(SMOOTH > 1 && SMOOTH_LABEL) tags.push(SMOOTH_LABEL.replace(' moving average', '') + ' trailing average');
+  if(indexed()) tags.push('Index, ' + xlabel(xval(indexBase()), 0) + ' = 100');
+  return [base].concat(tags).filter(Boolean).join('  ·  ');
+}
+
+/* Index scale: each series divided by its own value in one base period, times
+   100, so the lines show growth and not level. Only for line and area charts.
+   INDEX_BASE is the period picked in the Base menu; null follows the earliest
+   visible one, so zooming the Range re-bases the lines at the left edge. A
+   period can be the base only if every series showing has a positive value
+   there. The index is taken after smoothing and before the Range filter, so a
+   base outside the visible window still works. */
+let INDEX_BASE = null;
+function indexable(){ return CHART.type === 'line' || CHART.type === 'area'; }
+function indexed(){ return SY === 'index' && indexable() && indexBase() !== null; }
+function indexBases(){
+  const S = shownSeries(), seen = {};
+  S.forEach(se => smoothData(se.data).forEach(d => {
+    if(+d[1] > 0){ const k = String(d[0]); (seen[k] = seen[k] || {x:d[0], n:0}).n++; }
+  }));
+  return Object.keys(seen).filter(k => seen[k].n === S.length).map(k => seen[k].x)
+               .sort((a,b) => xval(a) - xval(b));
+}
+function indexBase(){
+  const all = indexBases();
+  if(INDEX_BASE !== null && all.some(x => String(x) === String(INDEX_BASE))) return INDEX_BASE;
+  const vis = VIEW ? all.filter(x => xval(x) >= VIEW[0]-1e-9 && xval(x) <= VIEW[1]+1e-9) : all;
+  return vis.length ? vis[0] : all.length ? all[0] : null;
+}
+function toIndex(data, base){
+  const at = data.filter(d => String(d[0]) === String(base))[0];
+  return data.map(d => [d[0], 100 * d[1] / at[1]]);
+}
+/* A note is written in the chart's own units, so it moves with the point it
+   marks. One that marks no point has nowhere to go on an index and is left out. */
+function indexNote(a){
+  const base = indexBase();
+  const se = shownSeries().filter(q => a.series ? q.name === a.series
+    : q.data.some(d => d[0] === a.x && +d[1] === +a.y))[0];
+  const at = se && smoothData(se.data).filter(d => String(d[0]) === String(base))[0];
+  return at ? Object.assign({}, a, {y: 100 * a.y / at[1]}) : null;
 }
 
 let VIEW = null;
@@ -1273,11 +1319,13 @@ function shownSeries(){
 function activeSeries(){
   if(CHART.type==='column' || CHART.type==='bar') return CHART.series;
   const base = shownSeries();
-  if(!VIEW && SMOOTH <= 1) return base;
+  const from = indexed() ? indexBase() : null;
+  if(!VIEW && SMOOTH <= 1 && from === null) return base;
   /* Smooth first, filter second: a trailing average at the left edge of the
      visible window should use the observations before it, not restart there. */
   const out = base.map(se=>{
     let data = smoothData(se.data);
+    if(from !== null) data = toIndex(data, from);
     if(VIEW) data = data.filter(d => {
       const k = rangeKey(d);
       return k===null || (k >= VIEW[0]-1e-9 && k <= VIEW[1]+1e-9);
@@ -1310,7 +1358,7 @@ function headerLayout(ctx, W, P){
   let h = T.szHead*hz*0.9 + hLines.length*hLH - (hLH - T.szHead*hz*0.30);
 
   let sLines = [], sLH = T.szSub*hz*1.38;
-  if(CHART.subhead){
+  if(subheadText()){
     ctx.font = '400 ' + (T.szSub*hz) + 'px ' + T.fBody;
     sLines = wrap(ctx, subheadText(), innerW);
     h += T.szSub*hz*1.05 + sLines.length*sLH - (sLH - T.szSub*hz*0.30);
@@ -1441,7 +1489,8 @@ function draw(ctx, W, H, P, opts){
     S.forEach(se=> se.data.forEach(d => vals.push(isCat ? +d : +d[1])));
   }
   vals = vals.filter(v=>!isNaN(v));
-  const ySc = isCat ? 'linear' : SY;
+  const isIdx = indexed();
+  const ySc = isCat || SY === 'index' ? 'linear' : SY;
   const xSc = isCat ? 'linear' : SX;
   const yLog = ySc === 'log', ySqrt = ySc === 'sqrt';
   const xLog = xSc === 'log', xSqrt = xSc === 'sqrt';
@@ -1454,8 +1503,8 @@ function draw(ctx, W, H, P, opts){
      rejects bad DATA; this rejects a bad CONFIG BOUND under the scale that is
      actually active, so a pinned min silently steps aside instead of handing
      the tick generator an infinite axis to fill. */
-  const hasMin = CHART.yMin!==null && CHART.yMin!==undefined && !(yLog && CHART.yMin<=0);
-  const hasMax = CHART.yMax!==null && CHART.yMax!==undefined && !(yLog && CHART.yMax<=0);
+  const hasMin = !isIdx && CHART.yMin!==null && CHART.yMin!==undefined && !(yLog && CHART.yMin<=0);
+  const hasMax = !isIdx && CHART.yMax!==null && CHART.yMax!==undefined && !(yLog && CHART.yMax<=0);
   let vMin = hasMin ? CHART.yMin : Math.min.apply(null,vals);
   let vMax = hasMax ? CHART.yMax : Math.max.apply(null,vals);
   if(yLog){
@@ -1470,10 +1519,12 @@ function draw(ctx, W, H, P, opts){
     if(!hasMin) vMin = 0;
     if(!hasMax) vMax = vMax + (vMax - vMin)*0.05;
   } else {
-    if(CHART.yZero || isCat){ vMin = Math.min(vMin,0); vMax = Math.max(vMax,0); }
+    /* An index is read from 100, not from zero, so a line chart drops yZero. */
+    const fromZero = isCat || (CHART.yZero && !(isIdx && CHART.type === 'line'));
+    if(fromZero){ vMin = Math.min(vMin,0); vMax = Math.max(vMax,0); }
     if(vMin===vMax){ vMin-=1; vMax+=1; }
     const padv = (vMax-vMin)*0.08;
-    if(!hasMin && !(CHART.yZero||isCat)) vMin -= padv;
+    if(!hasMin && !fromZero) vMin -= padv;
     if(!hasMax) vMax += padv;
   }
   /* Forward transforms. Hit-testing is done in screen space, so no inverse
@@ -1555,6 +1606,7 @@ function draw(ctx, W, H, P, opts){
   /* shaded regions — bounded on both axes. Drawn under the gridlines so the
      grid still reads through them. */
   if(!isCat && CHART.regions) CHART.regions.forEach(g=>{
+    if(isIdx && (g.y0!=null || g.y1!=null)) return;      // bounds are in the chart's own units
     const x0 = Math.max(pL, g.x0==null ? pL : X(g.x0));
     const x1 = Math.min(pR, g.x1==null ? pR : X(g.x1));
     const yA = g.y1==null ? pT : Y(g.y1);
@@ -1576,6 +1628,10 @@ function draw(ctx, W, H, P, opts){
     ctx.fillText(fmt(t), pL - T.gap*s*0.85, yy + T.szAxis*s*0.36);
   });
   ctx.textAlign='left';
+  if(isIdx && vMin < 100 && vMax > 100){                  // the line every series starts from
+    ctx.strokeStyle = T.zero;
+    ctx.beginPath(); ctx.moveTo(pL,Y(100)); ctx.lineTo(pR,Y(100)); ctx.stroke();
+  }
 
   /* x labels */
   ctx.fillStyle = T.muted;
@@ -1628,6 +1684,7 @@ function draw(ctx, W, H, P, opts){
 
   /* reference lines */
   if(!isCat && CHART.rules) CHART.rules.forEach(r=>{
+    if(isIdx && r.axis === 'y') return;                   // drawn in the chart's own units
     const vertical = (r.axis||'x') === 'x';
     const p = vertical ? X(r.at) : Y(r.at);
     if(vertical ? (p<pL-0.5 || p>pR+0.5) : (p<pT-0.5 || p>pB+0.5)) return;
@@ -1661,7 +1718,7 @@ function draw(ctx, W, H, P, opts){
   if(CHART.yLabel){
     ctx.font = '600 ' + (T.szAxis*s) + 'px ' + T.fBody;
     ctx.fillStyle = T.muted; ctx.textAlign = 'left';
-    ctx.fillText(CHART.yLabel, L, pT - T.szAxis*s*0.85);
+    ctx.fillText(isIdx ? 'Index' : CHART.yLabel, L, pT - T.szAxis*s*0.85);
   }
   if(CHART.xLabel){
     ctx.font = '600 ' + (T.szAxis*s) + 'px ' + T.fBody;
@@ -1875,7 +1932,7 @@ function draw(ctx, W, H, P, opts){
     return S.length===1 ? emphasise(seriesColor(0, S[0]), isHi(S[0].name, 0), true) : T.ink;
   }
 
-  (CHART.annotations||[]).forEach(a=>{
+  (CHART.annotations||[]).map(a => isIdx ? indexNote(a) : a).filter(Boolean).forEach(a=>{
     const ax = isCat ? X(CHART.categories.indexOf(a.x)) : X(a.x);
     const ay = Y(a.y);
     if(!isFinite(ax) || ax < pL-2 || ax > pR+2) return;   // outside the x window
@@ -2282,6 +2339,7 @@ function displayScale(P){
 }
 
 function render(){
+  syncIndexBase();
   const P = PRESETS[MODE];
   const k = displayScale(P);
   const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
@@ -2293,6 +2351,7 @@ function render(){
   cv.style.height = Math.round(P.h * k) + 'px';
   ctx.setTransform(bs, 0, 0, bs, 0, 0);
   geom = draw(ctx, P.w, P.h, P, {logoImg:logoImg});
+  copyText();                             // smoothing and index notes follow the chart
   /* Line the controls up with the chart rather than with the page: the frames
      are different widths, so a fixed control width would sit under the canvas
      edge in one frame and past it in another. */
@@ -2385,6 +2444,7 @@ function srTable(){
 
 /* The note and source as selectable DOM text. The canvas copy is what the PNG
    carries; this is the one you can drag-select and paste. */
+let COPIED = '';
 function copyText(){
   const el = document.getElementById('copytext');
   if(!el) return;
@@ -2399,7 +2459,10 @@ function copyText(){
   if(CHART.sourceUrl) src.push('<a href="' + esc(CHART.sourceUrl) + '">'
                                + esc(CHART.sourceUrl) + '</a>');
   if(src.length) out.push('<p class="src">' + src.join(' &middot; ') + '</p>');
-  el.innerHTML = out.join('');
+  /* render() calls this on every hover, and rewriting the node would drop the
+     reader's text selection, so only touch it when the words change. */
+  const html = out.join('');
+  if(html !== COPIED){ COPIED = html; el.innerHTML = html; }
 }
 
 /* --------------------------------------------------------------------------
@@ -2480,6 +2543,27 @@ function xIsTime(){ return CHART.xType === 'year' || CHART.xType === 'date'; }
 
 const SCALE_LABELS = [['Linear','linear'], ['Log (base 10)','log'], ['Square root','sqrt']];
 
+/* The Base menu shows only on the index scale. Its choices depend on which
+   series are on and how they are smoothed, so it is refilled at every render. */
+function syncIndexBase(){
+  const wrapEl = document.getElementById('axbwrap'), box = document.getElementById('axbase');
+  if(SY === 'index' && !indexed()){                       // no period that every series shares
+    SY = 'linear';
+    const sy = document.getElementById('axsy'), warn = document.getElementById('axwarn');
+    if(sy) sy.value = 'linear';
+    if(warn) warn.textContent = 'An index needs a period where every line has a value above zero.';
+  }
+  if(!box) return;
+  wrapEl.hidden = !indexed();
+  if(wrapEl.hidden) return;
+  const all = indexBases(), cur = String(indexBase()), key = all.join('|');
+  if(box.dataset.key !== key){
+    box.dataset.key = key;
+    box.innerHTML = all.map(x => '<option value="' + x + '">' + xlabel(xval(x), 0) + '</option>').join('');
+  }
+  box.value = cur;
+}
+
 function buildAxes(){
   const z = document.getElementById('axes');
   if(!z) return;
@@ -2504,7 +2588,10 @@ function buildAxes(){
   }
   const yLab = parts.length ? '<span class="ctllab inline">Y scale</span>'
                             : '<span class="ctllab">Y scale</span>';
-  parts.push(yLab + sel('axsy', SCALE_LABELS, SY));
+  parts.push('<span class="ctlpair">' + yLab
+    + sel('axsy', SCALE_LABELS.concat(indexable() ? [['Index (base = 100)','index']] : []), SY) + '</span>');
+  if(indexable()) parts.push('<span id="axbwrap" hidden><span class="ctllab">'
+    + (CHART.xType === 'year' ? 'Base year' : 'Base') + '</span> <select id="axbase"></select></span>');
   if(fitPossible())
     parts.push('<label class="ctlcheck"><input type="checkbox" id="axfit"'
       + (SHOWFIT ? ' checked' : '') + '> Line of best fit</label>');
@@ -2527,6 +2614,8 @@ function buildAxes(){
     const prev = SY;
     attempt(()=>{ SY = sy.value; }, ()=>{ SY = prev; sy.value = prev; });
   });
+  const ab = document.getElementById('axbase');
+  if(ab) ab.addEventListener('change', function(){ INDEX_BASE = ab.value; render(); });
   const sx = document.getElementById('axsx');
   if(sx) sx.addEventListener('change', function(){
     const prev = SX;
@@ -2612,14 +2701,15 @@ function chartData(){
       S.forEach(se=>se.data.forEach(d=>
         rows.push([d[0], d[1], (d.length>2?d[2]:''), se.name||''].join('\t'))));
     } else {
-      rows.push([xlab].concat(S.map(s=>s.name||'Value')).join('\t'));
+      const unit = indexed() ? ' (index, ' + xlabel(xval(indexBase()), 0) + ' = 100)' : '';
+      rows.push([xlab].concat(S.map(s=>(s.name||'Value') + unit)).join('\t'));
       const keys = [];
       S.forEach(se=>se.data.forEach(d=>{ if(keys.indexOf(String(d[0]))<0) keys.push(String(d[0])); }));
       keys.sort((a,b)=>xval(a)-xval(b));
       keys.forEach(k=>{
         const cells = S.map(se=>{
           const hit = se.data.filter(d=>String(d[0])===k)[0];
-          return hit ? hit[1] : '';
+          return !hit ? '' : unit ? Math.round(hit[1]*100)/100 : hit[1];
         });
         rows.push([k].concat(cells).join('\t'));
       });
@@ -2723,6 +2813,7 @@ function boot(){
   cv.style.cursor = 'pointer';
   SX = CHART.xScale || 'linear';
   SY = CHART.yScale || 'linear';
+  INDEX_BASE = CHART.indexBase === undefined ? null : CHART.indexBase;
   SHOWFIT = !!CHART.fit;
   FITMODE = CHART.fit === 'series' ? 'series' : true;
   (CHART.hidden || []).forEach(n => HIDDEN.add(n));   // config: series off at load
