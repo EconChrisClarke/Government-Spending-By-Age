@@ -18,7 +18,7 @@ JCT cautions that tax expenditures do not account for behavior or interactions, 
 
 ### Retirement accounts
 
-Christopher Clarke's decision (2026-12-30): all retirement tax breaks (401(k)-type plans, pensions and IRAs) go to people 65 and older, because savers generally cannot use the money until they retire. The result is `federal_plus_tax_per_person_by_age_fy2025.csv`.
+Christopher Clarke's decision (2026-12-30): all retirement tax breaks (401(k)-type plans, pensions and IRAs) go to people 65 and older, because savers generally cannot use the money until they retire.
 
 The main objection: most of the accounts belong to people under 65, and a pre-tax contribution lowers the saver's own tax bill in the year it is made. JCT's estimate is that year's revenue loss. The table shows how much the choice matters.
 
@@ -35,6 +35,41 @@ FY2025, dollars per person, `data/processed/method2_fy2025_steps.csv`. Every ver
 Step 2 for people under 26 is mostly the child credit, the earned income credit and family health insurance, not retirement accounts. Totals by version are in `method2_fy2025_draft.csv`.
 
 Account-holder shares come from the Federal Reserve Distributional Financial Accounts, by age of household head, applying Wharton's rule for bands that cross 26 or 65. IRAs use the defined contribution shares because the Fed does not separate them.
+
+### Every year, 1977-2025
+
+Script: `16_tax_expenditures_by_age.py`. Output: `federal_plus_tax_per_person_by_age.csv`, and `tax_expenditures_by_rule_and_age.csv` by age rule. Ratio is people 65 and older to people under 26.
+
+| Year | Under 26 | 26 to 64 | 65 and older | Ratio | Ratio, federal spending only | Retirement tax breaks per person 65+ |
+|---|---|---|---|---|---|---|
+| 1977 | $367 | $850 | $4,684 | 12.8 | 12.7 | $419 |
+| 1982 | $579 | $1,273 | $8,735 | 15.1 | 14.8 | $1,057 |
+| 1983 | $627 | $1,418 | $10,515 | 16.8 | 15.1 | $1,954 |
+| 1990 | $953 | $1,513 | $13,721 | 14.4 | 15.0 | $1,914 |
+| 2000 | $2,092 | $2,356 | $20,632 | 9.9 | 12.2 | $2,658 |
+| 2008 | $3,483 | $3,836 | $28,615 | 8.2 | 10.8 | $3,105 |
+| 2009 | $4,027 | $4,648 | $28,868 | 7.2 | 9.7 | $1,343 |
+| 2010 | $4,553 | $5,237 | $30,630 | 6.7 | 8.4 | $2,618 |
+| 2019 | $5,522 | $5,859 | $36,670 | 6.6 | 9.4 | $4,620 |
+| 2022 | $8,211 | $7,344 | $41,755 | 5.1 | 6.6 | $5,522 |
+| 2024 | $7,449 | $7,949 | $46,542 | 6.2 | 7.7 | $6,322 |
+| 2025 | $7,437 | $8,634 | $49,267 | 6.6 | 8.4 | $5,947 |
+
+**Amounts.** Each year uses the JCT report whose first year is that fiscal year. There is none for 1985, 2010, 2013 or 2021, so those use the second year of the report before. Every printed line used is in `data/raw/jct/tax_expenditures_1977_2024.csv` with its report and page or table. `data/raw/jct/reports.csv` links to each report. The pre-2001 reports are mostly scans and were read from the page images. An automated search then matched 1,013 of 1,079 figures to the scanned or published text, and the other 66 were compared with the pages again. For most text reports, each row was also checked against its printed five-year total.
+
+**Ages.** Each provision keeps the same age rule in every year, with that year's shares. The rules are listed at the top of the script. Refunds paid through the earned income and child credits are included, as in the FY2025 version. Early reports give them in a footnote, and they are added back. The FY2025 figures differ from the table above by no more than $10 because this series uses yearly student ages instead of Wharton's.
+
+**These are estimates made in advance, not final amounts.** Breaks to know about:
+
+- **Retirement, 1981 and 1983.** JCT raised its pension estimates sharply. Its 1982 report put employer plans at $27.5 billion for 1983. Its 1983 report put them at $49.7 billion. That adds about $800 per person 65 and older in 1983 without any change in policy.
+- **Retirement, 2009.** JCT shows -$28.0 billion for traditional IRAs and says the pattern reflects economic conditions in 2008 and 2009. The retirement amount per person 65 and older falls from $3,105 to $1,343 and recovers to $2,618 in 2010.
+- **1987** uses a report written before the Tax Reform Act of 1986.
+- **2021 and 2022 are too low for people under 26.** The 2021 figure comes from a report written before the child credit expansion. OMB Table 11.3 shows $79.0 billion in child and dependent care credit refunds paid in 2021 and $138.9 billion in 2022. JCT's advance estimates were $47.1 billion and $107.9 billion. The shortfall is about $290 per person under 26 in each year.
+- **Outside check.** JCT's earned income credit refunds are within 7% of OMB's actual payments on average (1977-2001 and 2014-2024). The widest gaps are 1980 (30% too high) and 1989 (25% too high).
+- **Untaxed Medicare benefits are left out of every year.** JCT listed them from 1987 to 2014 and dropped them in its December 2015 report because no provision of tax law excludes them. Keeping them would create a false drop in 2015. They were $61.0 billion in 2014, or $1,317 per person 65 and older, which would move that year's ratio from 6.7 to 7.0. The yearly amounts are in the last column of the output.
+- **Cafeteria plans** are added to employer health insurance for 1984-1994 only. From the 1995 report on, JCT's health line already includes them.
+- **1987 IRAs** come from the 1985 report because the line is cut off in the scan. **The 2016 premium credit** uses the average outlay share of 2015 and 2017 because the JCT footnote figure ($0.1 billion) is not plausible.
+- **Private insurance ages** start in 1987. Earlier years use 1987's, and years after 2020 use 2020's.
 
 ## Medicare is net of premiums
 

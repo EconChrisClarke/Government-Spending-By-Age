@@ -1,4 +1,4 @@
-"""Method 2 draft, FY2025: Wharton's federal outlays plus all JCT tax expenditures (JCX-45-25, Table 1).
+"""Method 2 check for FY2025 (the yearly series is script 16): Wharton's federal outlays plus all JCT tax expenditures (JCX-45-25, Table 1).
 Any provision not listed in data/assumptions/tax_expenditure_age_rules.csv stays in "all ages", as Wharton does with
 programs that lack a credible age split. Wharton's row 43 (refundable credits) is left untouched in "all ages", so the
 full JCT value of the child credit and EITC is added to the age groups without counting any dollar twice there."""
@@ -73,9 +73,6 @@ with open(P/'method2_fy2025_draft.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['version','under_26_bn','age_26_64_bn','age_65_plus_bn','tax_expenditures_all_ages_bn','pc_under_26','pc_26_64','pc_65_plus']); w.writerows(out)
 with open(P/'jct_fy2025_assignments.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow(['provision','amount_added_bn','rule']); w.writerows([(n,round(a,1),r) for n,a,r in lines])
-m=next(r for r in out if MAIN in r[0])
-with open(P/'federal_plus_tax_per_person_by_age_fy2025.csv','w',newline='') as f:
-    w=csv.writer(f); w.writerow(['year','pc_under_26','pc_26_64','pc_65_plus','ratio_65_to_under_26']); w.writerow([2025,*m[5:],round(m[7]/m[5],2)])
 for r in out: print(r, 'ratio', round(r[7]/r[5],1))
 ret=sum(a for n,a,r in lines if r.startswith('retirement')); print('retirement total',round(ret,1),' assigned',round(sum(a for n,a,r in lines if r!='all_ages'),1),' all ages',round(sum(a for n,a,r in lines if r=='all_ages'),1))
 print('largest left in all ages:',sorted([(round(a,1),n[:60]) for n,a,r in lines if r=='all_ages'],reverse=True)[:12])

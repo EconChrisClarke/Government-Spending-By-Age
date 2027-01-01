@@ -35,7 +35,10 @@
 | 2026-12-30 | State and local college support: ages of students, a part-time student counting as one third. | Proposed by Claude |
 | 2026-12-30 | State and local spending without a clear age group stays in all ages, as Wharton does for federal programs. | Proposed by Claude |
 | 2026-12-30 | Retirement tax breaks: give all of them to people 65 and older, because savers cannot use the money until they retire. The other two versions stay in METHODS.md for comparison. | Christopher Clarke |
+| 2027-01-01 | Tax expenditures by year: use the JCT report whose first year is that fiscal year, or the one before it when there is none. | Proposed by Claude |
+| 2027-01-01 | Leave JCT's untaxed Medicare benefits out of every year, because JCT stopped listing them in 2015. Shown separately. | Proposed by Claude |
+| 2027-01-01 | Keep JCT's own retirement figure for 2009, when the market crash cut it by more than half. No smoothing. | Proposed by Claude |
 
 ## Open
 
-None.
+1. Untaxed Medicare benefits: confirm leaving them out of the tax expenditures in every year.
