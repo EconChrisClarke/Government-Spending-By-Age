@@ -1,0 +1,1332 @@
+fiscal_year,provision,billions,age_rule,report,page,link
+1977,Scholarship and fellowship income,0.25,college_students,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Parental exemption for students 19 and over,0.75,college_students,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Child and dependent care credit,0.84,children,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Work incentive or welfare-to-work credit,0.015,workers,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Employer health insurance,5.195,private_insurance,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Untaxed Social Security: disability insurance,0.38,social_security,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Untaxed Social Security: retired workers,3.125,social_security,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Untaxed Social Security: dependents and survivors,0.73,social_security,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Untaxed railroad retirement,0.2,social_security,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Workers' compensation,0.705,workers,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Unemployment benefits,2.745,workers,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Employer pension plans,8.715,seniors,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Self-employed (Keogh) plans,1.305,seniors,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,"Extra exemption or deduction, age 65 and over",1.22,seniors,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Credit for the elderly and disabled,0.495,seniors,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Earned income credit: effect on receipts,0.395,eitc,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Earned income credit: outlays (footnote),1.015,eitc,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Veterans' disability compensation,0.655,veterans_income,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,Veterans' pensions,0.03,veterans_income,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1977,GI bill and readjustment benefits,0.255,veterans_education,JCS-10-77,8-10,https://www.jct.gov/publications/1977/jcs-10-77/
+1978,Scholarship and fellowship income,0.295,college_students,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Parental exemption for students 19 and over,0.77,college_students,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Child and dependent care credit,0.525,children,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Work incentive or welfare-to-work credit,0.015,workers,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Employer health insurance,6.34,private_insurance,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Untaxed Social Security: disability insurance,0.55,social_security,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Untaxed Social Security: retired workers,4.21,social_security,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Untaxed Social Security: dependents and survivors,0.95,social_security,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Untaxed railroad retirement,0.265,social_security,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Workers' compensation,0.835,workers,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Unemployment benefits,1.2,workers,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Employer pension plans,9.94,seniors,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Self-employed (Keogh) plans,1.65,seniors,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,"Extra exemption or deduction, age 65 and over",1.155,seniors,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Credit for the elderly and disabled,0.25,seniors,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Earned income credit: effect on receipts,0.285,eitc,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Earned income credit: outlays (footnote),0.945,eitc,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Veterans' disability compensation,0.84,veterans_income,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,Veterans' pensions,0.04,veterans_income,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1978,GI bill and readjustment benefits,0.2,veterans_education,JCS-9-78,6-7,https://www.jct.gov/publications/1978/jcs-9-78/
+1979,Scholarship and fellowship income,0.355,college_students,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Parental exemption for students 19 and over,0.935,college_students,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Child and dependent care credit,0.61,children,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Work incentive or welfare-to-work credit,0.06,workers,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Targeted jobs or work opportunity credit,0.14,workers,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Employer health insurance,8.255,private_insurance,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Untaxed Social Security: disability insurance,0.615,social_security,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Untaxed Social Security: retired workers,5.455,social_security,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Untaxed Social Security: dependents and survivors,0.825,social_security,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Untaxed railroad retirement,0.275,social_security,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Workers' compensation,1.035,workers,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Unemployment benefits,1.78,workers,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Employer pension plans,11.325,seniors,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Self-employed (Keogh) plans,1.92,seniors,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,"Extra exemption or deduction, age 65 and over",1.67,seniors,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Credit for the elderly and disabled,0.16,seniors,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Earned income credit: effect on receipts,0.265,eitc,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Earned income credit: outlays (footnote),0.84,eitc,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Veterans' disability compensation,0.905,veterans_income,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,Veterans' pensions,0.045,veterans_income,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1979,GI bill and readjustment benefits,0.195,veterans_education,JCS-9-79,10-12,https://www.jct.gov/publications/1979/jcs-9-79/
+1980,Scholarship and fellowship income,0.375,college_students,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Parental exemption for students 19 and over,1.03,college_students,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Child and dependent care credit,0.82,children,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Work incentive or welfare-to-work credit,0.05,workers,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Targeted jobs or work opportunity credit,0.125,workers,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Employer health insurance,12.965,private_insurance,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Untaxed Social Security: disability insurance,0.685,social_security,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Untaxed Social Security: retired workers,6.88,social_security,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Untaxed Social Security: dependents and survivors,0.99,social_security,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Untaxed railroad retirement,0.33,social_security,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Workers' compensation,1.165,workers,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Unemployment benefits,2.495,workers,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Employer pension plans,12.925,seniors,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Self-employed (Keogh) plans,2.125,seniors,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,"Extra exemption or deduction, age 65 and over",1.97,seniors,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Credit for the elderly and disabled,0.135,seniors,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Earned income credit: effect on receipts,0.415,eitc,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Earned income credit: outlays (footnote),1.695,eitc,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Veterans' disability compensation,1.05,veterans_income,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,Veterans' pensions,0.05,veterans_income,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1980,GI bill and readjustment benefits,0.16,veterans_education,JCS-8-80,10-12,https://www.jct.gov/publications/1980/jcs-8-80/
+1981,Scholarship and fellowship income,0.41,college_students,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Parental exemption for students 19 and over,1.045,college_students,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Child and dependent care credit,1.025,children,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Work incentive or welfare-to-work credit,0.06,workers,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Targeted jobs or work opportunity credit,0.275,workers,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Employer health insurance,14.165,private_insurance,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Untaxed Social Security: disability insurance,0.815,social_security,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Untaxed Social Security: retired workers,9.02,social_security,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Untaxed Social Security: dependents and survivors,1.25,social_security,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Untaxed railroad retirement,0.38,social_security,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Workers' compensation,2.675,workers,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Unemployment benefits,5.275,workers,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Employer pension plans,23.605,seniors,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Self-employed (Keogh) plans,2.105,seniors,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,"Extra exemption or deduction, age 65 and over",2.26,seniors,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Credit for the elderly and disabled,0.125,seniors,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Earned income credit: effect on receipts,0.635,eitc,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Earned income credit: outlays (footnote),1.205,eitc,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Veterans' disability compensation,1.3,veterans_income,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,Veterans' pensions,0.085,veterans_income,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1981,GI bill and readjustment benefits,0.18,veterans_education,JCS-7-81,12-15,https://www.jct.gov/publications/1981/jcs-7-81/
+1982,Scholarship and fellowship income,0.465,college_students,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Parental exemption for students 19 and over,0.995,college_students,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Child and dependent care credit,1.35,children,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Targeted jobs or work opportunity credit,0.235,workers,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Adoption,0.01,children,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Employer health insurance,15.33,private_insurance,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Untaxed Social Security: disability insurance,0.915,social_security,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Untaxed Social Security: retired workers,9.98,social_security,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Untaxed Social Security: dependents and survivors,1.915,social_security,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Untaxed railroad retirement,0.38,social_security,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Workers' compensation,3.1,workers,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Unemployment benefits,2.06,workers,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Employer pension plans,25.765,seniors,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Self-employed (Keogh) plans,1.005,seniors,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Traditional or all IRAs,1.555,seniors,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,"Extra exemption or deduction, age 65 and over",2.355,seniors,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Credit for the elderly and disabled,0.135,seniors,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Earned income credit: effect on receipts,0.555,eitc,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Earned income credit: outlays (footnote),1.255,eitc,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Veterans' disability compensation,1.36,veterans_income,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,Veterans' pensions,0.085,veterans_income,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1982,GI bill and readjustment benefits,0.175,veterans_education,JCS-4-82,14-17,https://www.jct.gov/publications/1982/jcs-4-82/
+1983,Scholarship and fellowship income,0.415,college_students,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Parental exemption for students 19 and over,0.995,college_students,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Employer-provided child care,0.01,children,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Child and dependent care credit,1.52,children,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Targeted jobs or work opportunity credit,0.29,workers,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Adoption,0.01,children,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Employer health insurance,18.645,private_insurance,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Untaxed Social Security: disability insurance,1.69,social_security,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Untaxed Social Security: retired workers,15.685,social_security,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Untaxed Social Security: dependents and survivors,3.765,social_security,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Untaxed railroad retirement,0.78,social_security,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Workers' compensation,1.87,workers,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Unemployment benefits,3.26,workers,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Employer pension plans,49.7,seniors,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Self-employed (Keogh) plans,1.065,seniors,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Traditional or all IRAs,2.695,seniors,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,"Extra exemption or deduction, age 65 and over",2.365,seniors,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Credit for the elderly and disabled,0.135,seniors,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Earned income credit: effect on receipts,0.385,eitc,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Earned income credit: outlays (footnote),1.197,eitc,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Veterans' disability compensation,1.82,veterans_income,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,Veterans' pensions,0.31,veterans_income,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1983,GI bill and readjustment benefits,0.13,veterans_education,JCS-4-83,14-17,https://www.jct.gov/publications/1983/jcs-4-83/
+1984,Scholarship and fellowship income,0.565,college_students,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Parental exemption for students 19 and over,0.98,college_students,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Employer-provided child care,0.04,children,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Child and dependent care credit,1.695,children,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Targeted jobs or work opportunity credit,0.55,workers,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Adoption,0.01,children,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Cafeteria plans (not in the health line before 1995),0.025,private_insurance,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Employer health insurance,17.625,private_insurance,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Untaxed Social Security: disability insurance,1.225,social_security,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Untaxed Social Security: retired workers,13.895,social_security,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Untaxed Social Security: dependents and survivors,3.755,social_security,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Untaxed railroad retirement,0.615,social_security,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Workers' compensation,2.02,workers,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Unemployment benefits,2.305,workers,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Employer pension plans,47.245,seniors,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Self-employed (Keogh) plans,1.475,seniors,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Traditional or all IRAs,9.19,seniors,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,"Extra exemption or deduction, age 65 and over",2.325,seniors,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Credit for the elderly and disabled,0.145,seniors,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Earned income credit: effect on receipts,0.315,eitc,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Earned income credit: outlays (footnote),1.07,eitc,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Veterans' disability compensation,1.81,veterans_income,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,Veterans' pensions,0.335,veterans_income,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1984,GI bill and readjustment benefits,0.13,veterans_education,JCS-39-84,12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Scholarship and fellowship income,0.57,college_students,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Parental exemption for students 19 and over,1.02,college_students,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Employer-provided child care,0.07,children,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Child and dependent care credit,1.905,children,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Targeted jobs or work opportunity credit,0.505,workers,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Adoption,0.01,children,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Cafeteria plans (not in the health line before 1995),0.075,private_insurance,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Employer health insurance,20.165,private_insurance,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Untaxed Social Security: disability insurance,1.105,social_security,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Untaxed Social Security: retired workers,12.975,social_security,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Untaxed Social Security: dependents and survivors,3.765,social_security,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Untaxed railroad retirement,0.45,social_security,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Workers' compensation,2.215,workers,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Unemployment benefits,1.8,workers,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Employer pension plans,52.67,seniors,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Self-employed (Keogh) plans,1.53,seniors,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Traditional or all IRAs,9.84,seniors,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,"Extra exemption or deduction, age 65 and over",2.45,seniors,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Credit for the elderly and disabled,0.21,seniors,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Earned income credit: effect on receipts,0.285,eitc,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Earned income credit: outlays (footnote),0.99,eitc,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Veterans' disability compensation,1.855,veterans_income,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,Veterans' pensions,0.34,veterans_income,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1985,GI bill and readjustment benefits,0.115,veterans_education,JCS-39-84 (second year),12-15,https://www.jct.gov/publications/1984/jcs-39-84/
+1986,Scholarship and fellowship income,0.6,college_students,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Parental exemption for students 19 and over,1.1,college_students,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Targeted jobs or work opportunity credit,0.3,workers,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Cafeteria plans (not in the health line before 1995),0.3,private_insurance,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Child and dependent care credit,2.2,children,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Employer-provided child care,0.1,children,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Employer health insurance,23.7,private_insurance,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Untaxed Social Security: disability insurance,1.2,social_security,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Untaxed Social Security: retired workers,13.4,social_security,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Untaxed Social Security: dependents and survivors,4.0,social_security,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Untaxed railroad retirement,0.5,social_security,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Workers' compensation,2.4,workers,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Unemployment benefits,1.0,workers,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Employer pension plans,55.1,seniors,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Self-employed (Keogh) plans,1.7,seniors,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Traditional or all IRAs,13.4,seniors,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,"Extra exemption or deduction, age 65 and over",2.8,seniors,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Credit for the elderly and disabled,0.2,seniors,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Earned income credit: effect on receipts,0.4,eitc,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Earned income credit: outlays (footnote),1.4,eitc,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Veterans' disability compensation,1.7,veterans_income,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,Veterans' pensions,0.2,veterans_income,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1986,GI bill and readjustment benefits,0.1,veterans_education,JCS-8-85,16-21,https://www.jct.gov/publications/1985/jcs-8-85/
+1987,Scholarship and fellowship income,0.9,college_students,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Parental exemption for students 19 and over,1.2,college_students,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Targeted jobs or work opportunity credit,0.1,workers,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Cafeteria plans (not in the health line before 1995),1.0,private_insurance,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Child and dependent care credit,2.7,children,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Employer health insurance,26.3,private_insurance,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Untaxed Social Security: disability insurance,1.1,social_security,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Untaxed Social Security: retired workers,15.9,social_security,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Untaxed Social Security: dependents and survivors,1.5,social_security,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Untaxed railroad retirement,0.5,social_security,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Workers' compensation,2.4,workers,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Unemployment benefits,0.9,workers,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Employer pension plans,58.9,seniors,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Self-employed (Keogh) plans,2.4,seniors,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Traditional or all IRAs,14.5,seniors,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,"Extra exemption or deduction, age 65 and over",3.3,seniors,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Credit for the elderly and disabled,0.2,seniors,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Earned income credit: effect on receipts,0.3,eitc,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Earned income credit: outlays (footnote),1.6,eitc,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Veterans' disability compensation,1.8,veterans_income,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Veterans' pensions,0.2,veterans_income,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,GI bill and readjustment benefits,0.1,veterans_education,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Untaxed Medicare benefits: Part A,4.5,left_out,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1987,Untaxed Medicare benefits: Part B,1.9,left_out,JCS-7-86; IRAs from JCS-8-85 because the line is cut off in the scan,13-15,https://www.jct.gov/publications/1986/jcs-7-86/
+1988,Scholarship and fellowship income,0.7,college_students,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Parental exemption for students 19 and over,0.2,college_students,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Targeted jobs or work opportunity credit,0.3,workers,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Cafeteria plans (not in the health line before 1995),1.4,private_insurance,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Child and dependent care credit,3.3,children,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Employer health insurance,24.2,private_insurance,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Untaxed Social Security: disability insurance,1.5,social_security,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Untaxed Social Security: retired workers,12.5,social_security,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Untaxed Social Security: dependents and survivors,4.5,social_security,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Untaxed railroad retirement,0.4,social_security,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Workers' compensation,2.7,workers,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Employer pension plans,49.3,seniors,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Traditional or all IRAs,8.5,seniors,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,"Extra exemption or deduction, age 65 and over",1.4,seniors,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Credit for the elderly and disabled,0.2,seniors,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Earned income credit: effect on receipts,0.8,eitc,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Earned income credit: outlays (footnote),3.3,eitc,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Veterans' disability compensation,1.3,veterans_income,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Veterans' pensions,0.1,veterans_income,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,GI bill and readjustment benefits,0.1,veterans_education,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Untaxed Medicare benefits: Part A,3.8,left_out,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1988,Untaxed Medicare benefits: Part B,1.9,left_out,JCS-3-87,14-16,https://www.jct.gov/publications/1987/jcs-3-87/
+1989,Scholarship and fellowship income,0.4,college_students,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Parental exemption for students 19 and over,0.3,college_students,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Targeted jobs or work opportunity credit,0.2,workers,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Cafeteria plans (not in the health line before 1995),1.1,private_insurance,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Child and dependent care credit,4.0,children,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Employer-provided child care,0.2,children,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Employer health insurance,27.6,private_insurance,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Untaxed Social Security: disability insurance,1.4,social_security,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Untaxed Social Security: retired workers,12.6,social_security,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Untaxed Social Security: dependents and survivors,4.0,social_security,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Untaxed railroad retirement,0.4,social_security,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Workers' compensation,2.9,workers,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Employer pension plans,45.6,seniors,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Traditional or all IRAs,8.0,seniors,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Self-employed (Keogh) plans,2.2,seniors,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,"Extra exemption or deduction, age 65 and over",1.1,seniors,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Credit for the elderly and disabled,0.2,seniors,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Earned income credit: effect on receipts,1.2,eitc,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Earned income credit: outlays (footnote),5.0,eitc,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Veterans' disability compensation,1.3,veterans_income,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Veterans' pensions,0.1,veterans_income,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,GI bill and readjustment benefits,0.1,veterans_education,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Untaxed Medicare benefits: Part A,4.3,left_out,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1989,Untaxed Medicare benefits: Part B,2.2,left_out,JCS-3-88,14-16,https://www.jct.gov/publications/1988/jcs-3-88/
+1990,Scholarship and fellowship income,0.5,college_students,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Parental exemption for students 19 and over,0.3,college_students,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Targeted jobs or work opportunity credit,0.4,workers,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Cafeteria plans (not in the health line before 1995),2.0,private_insurance,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Child and dependent care credit,3.9,children,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Employer-provided child care,0.3,children,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Employer health insurance,32.6,private_insurance,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Untaxed Social Security,21.0,social_security,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Untaxed railroad retirement,0.4,social_security,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Workers' compensation,2.2,workers,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Employer pension plans,48.5,seniors,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Traditional or all IRAs,9.1,seniors,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Self-employed (Keogh) plans,2.2,seniors,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,"Extra exemption or deduction, age 65 and over",1.5,seniors,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Credit for the elderly and disabled,0.1,seniors,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Earned income credit: effect on receipts,1.1,eitc,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Earned income credit: outlays (footnote),4.4,eitc,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Veterans' disability compensation,1.3,veterans_income,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Veterans' pensions,0.1,veterans_income,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,GI bill and readjustment benefits,0.1,veterans_education,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Untaxed Medicare benefits: Part A,5.8,left_out,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1990,Untaxed Medicare benefits: Part B,3.2,left_out,JCS-4-89,15-18,https://www.jct.gov/publications/1989/jcs-4-89/
+1991,Scholarship and fellowship income,0.5,college_students,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Parental exemption for students 19 and over,0.3,college_students,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Targeted jobs or work opportunity credit,0.2,workers,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Cafeteria plans (not in the health line before 1995),2.4,private_insurance,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Child and dependent care credit,4.1,children,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Employer-provided child care,0.3,children,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Employer health insurance,33.3,private_insurance,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Untaxed Social Security,22.6,social_security,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Untaxed railroad retirement,0.4,social_security,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Workers' compensation,2.4,workers,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Employer pension plans,52.2,seniors,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Traditional or all IRAs,6.4,seniors,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Self-employed (Keogh) plans,2.7,seniors,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,"Extra exemption or deduction, age 65 and over",1.7,seniors,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Credit for the elderly and disabled,0.1,seniors,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Earned income credit: effect on receipts,1.2,eitc,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Earned income credit: outlays (footnote),4.9,eitc,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Veterans' disability compensation,1.4,veterans_income,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Veterans' pensions,0.1,veterans_income,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,GI bill and readjustment benefits,0.1,veterans_education,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Untaxed Medicare benefits: Part A,5.6,left_out,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1991,Untaxed Medicare benefits: Part B,3.2,left_out,JCS-7-90,14-16,https://www.jct.gov/publications/1990/jcs-7-90/
+1992,Scholarship and fellowship income,0.6,college_students,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Parental exemption for students 19 and over,0.3,college_students,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Targeted jobs or work opportunity credit,0.2,workers,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Cafeteria plans (not in the health line before 1995),2.6,private_insurance,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Child and dependent care credit,3.1,children,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Employer-provided child care,0.3,children,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Employer health insurance,37.7,private_insurance,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Health insurance for the self-employed,0.1,private_insurance,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,"Health insurance and young child parts of the earned income credit, with outlays",0.6,eitc,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Untaxed Social Security,25.6,social_security,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Workers' compensation,2.9,workers,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Employer pension plans,54.0,seniors,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Traditional or all IRAs,6.2,seniors,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Self-employed (Keogh) plans,2.9,seniors,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,"Extra exemption or deduction, age 65 and over",1.7,seniors,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Credit for the elderly and disabled,0.1,seniors,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Earned income credit: effect on receipts,0.9,eitc,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Earned income credit: outlays (footnote),7.8,eitc,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Veterans' disability compensation,1.4,veterans_income,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Veterans' pensions,0.1,veterans_income,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,GI bill and readjustment benefits,0.1,veterans_education,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Untaxed Medicare benefits: Part A,7.1,left_out,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1992,Untaxed Medicare benefits: Part B,4.0,left_out,JCS-4-91,14-17,https://www.jct.gov/publications/1991/jcs-4-91/
+1993,Scholarship and fellowship income,0.5,college_students,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Parental exemption for students 19 and over,0.6,college_students,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Cafeteria plans (not in the health line before 1995),2.9,private_insurance,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Child and dependent care credit,2.8,children,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Employer-provided child care,0.4,children,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Employer health insurance,46.4,private_insurance,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,"Health insurance and young child parts of the earned income credit, with outlays",0.9,eitc,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Untaxed Social Security,24.5,social_security,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Workers' compensation,3.2,workers,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Employer pension plans,56.5,seniors,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Traditional or all IRAs,7.1,seniors,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Self-employed (Keogh) plans,2.7,seniors,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,"Extra exemption or deduction, age 65 and over",1.8,seniors,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Credit for the elderly and disabled,0.1,seniors,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Earned income credit: effect on receipts,1.2,eitc,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Earned income credit: outlays (footnote),9.7,eitc,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Veterans' disability compensation,1.5,veterans_income,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Veterans' pensions,0.1,veterans_income,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,GI bill and readjustment benefits,0.1,veterans_education,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Untaxed Medicare benefits: Part A,7.6,left_out,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1993,Untaxed Medicare benefits: Part B,4.4,left_out,JCS-8-92,15-18,https://www.jct.gov/publications/1992/jcs-8-92/
+1994,Scholarship and fellowship income,0.7,college_students,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Parental exemption for students 19 and over,0.8,college_students,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Cafeteria plans (not in the health line before 1995),5.4,private_insurance,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Child and dependent care credit,2.8,children,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Employer-provided child care,0.6,children,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Employer health insurance,36.7,private_insurance,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,"Health insurance and young child parts of the earned income credit, with outlays",1.1,eitc,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Untaxed Social Security,28.0,social_security,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Workers' compensation,4.1,workers,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Employer pension plans,55.3,seniors,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Traditional or all IRAs,6.2,seniors,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Self-employed (Keogh) plans,3.0,seniors,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,"Extra exemption or deduction, age 65 and over",1.6,seniors,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Credit for the elderly and disabled,0.1,seniors,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Earned income credit: effect on receipts,1.3,eitc,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Earned income credit: outlays (footnote),10.9,eitc,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Veterans' disability compensation,1.6,veterans_income,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Veterans' pensions,0.1,veterans_income,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,GI bill and readjustment benefits,0.1,veterans_education,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Untaxed Medicare benefits: Part A,8.2,left_out,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1994,Untaxed Medicare benefits: Part B,4.9,left_out,JCS-6-93,15-18,https://www.jct.gov/publications/1993/jcs-6-93/
+1995,Scholarship and fellowship income,0.7,college_students,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Parental exemption for students 19 and over,0.9,college_students,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Targeted jobs or work opportunity credit,0.2,workers,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Child and dependent care credit,2.7,children,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Employer-provided child care,0.6,children,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Employer health insurance,45.8,private_insurance,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Untaxed Social Security,23.1,social_security,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Workers' compensation,3.9,workers,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Employer pension plans,69.4,seniors,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Traditional or all IRAs,8.4,seniors,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Self-employed (Keogh) plans,3.1,seniors,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,"Extra exemption or deduction, age 65 and over",1.9,seniors,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Earned income credit: effect on receipts,3.5,eitc,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Earned income credit: outlays (footnote),18.6,eitc,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Veterans' disability compensation,1.6,veterans_income,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Veterans' pensions,0.1,veterans_income,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,GI bill and readjustment benefits,0.1,veterans_education,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Untaxed Medicare benefits: Part A,8.0,left_out,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1995,Untaxed Medicare benefits: Part B,5.1,left_out,JCS-6-94,16-19,https://www.jct.gov/publications/1994/jcs-6-94/
+1996,Scholarship and fellowship income,0.8,college_students,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Parental exemption for students 19 and over,0.8,college_students,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Targeted jobs or work opportunity credit,0.1,workers,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Child and dependent care credit,2.7,children,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Employer-provided child care,0.7,children,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Employer health insurance,48.4,private_insurance,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Health insurance for the self-employed,0.5,private_insurance,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Untaxed Social Security,23.1,social_security,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Workers' compensation,3.9,workers,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Employer pension plans,69.6,seniors,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Traditional or all IRAs,8.8,seniors,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Self-employed (Keogh) plans,3.5,seniors,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,"Extra exemption or deduction, age 65 and over",1.7,seniors,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Earned income credit: effect on receipts,3.6,eitc,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Earned income credit: outlays (footnote),19.9,eitc,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Veterans' disability compensation,1.7,veterans_income,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Veterans' pensions,0.1,veterans_income,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,GI bill and readjustment benefits,0.1,veterans_education,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Untaxed Medicare benefits: Part A,9.0,left_out,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1996,Untaxed Medicare benefits: Part B,4.2,left_out,JCS-21-95,16-19,https://www.jct.gov/publications/1995/jcs-21-95/
+1997,Scholarship and fellowship income,0.8,college_students,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Parental exemption for students 19 and over,0.8,college_students,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Qualified tuition programs,0.1,college_students,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Targeted jobs or work opportunity credit,0.1,workers,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Child and dependent care credit,2.8,children,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Employer-provided child care,0.8,children,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Adoption,0.4,children,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Employer health insurance,51.5,private_insurance,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Health insurance for the self-employed,0.7,private_insurance,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Health or medical savings accounts,0.1,private_insurance,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Untaxed Social Security,25.3,social_security,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Workers' compensation,3.8,workers,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Employer pension plans,70.5,seniors,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Traditional or all IRAs,9.3,seniors,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Self-employed (Keogh) plans,3.7,seniors,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,"Extra exemption or deduction, age 65 and over",1.9,seniors,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Earned income credit: effect on receipts,3.5,eitc,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Earned income credit: outlays (footnote),21.6,eitc,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Veterans' disability compensation,1.8,veterans_income,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Veterans' pensions,0.1,veterans_income,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,GI bill and readjustment benefits,0.1,veterans_education,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Untaxed Medicare benefits: Part A,12.2,left_out,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1997,Untaxed Medicare benefits: Part B,5.5,left_out,JCS-11-96,20-23,https://www.jct.gov/publications/1996/jcs-11-96/
+1998,Tuition credits,6.2,college_students,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Education IRAs (Coverdell),0.2,children,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Scholarship and fellowship income,0.8,college_students,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Parental exemption for students 19 and over,0.8,college_students,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Targeted jobs or work opportunity credit,0.1,workers,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Child tax credit,11.6,children,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Child tax credit: outlays (footnote),0.6,children,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Child and dependent care credit,2.8,children,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Employer-provided child care,0.9,children,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Adoption,0.4,children,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Employer health insurance,51.4,private_insurance,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Health insurance for the self-employed,0.8,private_insurance,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Untaxed Social Security,27.0,social_security,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Workers' compensation,3.8,workers,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Employer pension plans,73.5,seniors,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Traditional or all IRAs,9.9,seniors,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Self-employed (Keogh) plans,3.9,seniors,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Earned income credit: effect on receipts,5.2,eitc,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Earned income credit: outlays (footnote),21.7,eitc,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Veterans' disability compensation,1.9,veterans_income,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Veterans' pensions,0.1,veterans_income,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,GI bill and readjustment benefits,0.1,veterans_education,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Untaxed Medicare benefits: Part A,13.4,left_out,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1998,Untaxed Medicare benefits: Part B,5.8,left_out,JCS-22-97,23-27,https://www.jct.gov/publications/1997/jcs-22-97/
+1999,Tuition credits,5.6,college_students,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Student loan interest,0.1,workers,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Education IRAs (Coverdell),0.3,children,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Qualified tuition programs,0.2,college_students,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Scholarship and fellowship income,0.9,college_students,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Parental exemption for students 19 and over,0.8,college_students,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Targeted jobs or work opportunity credit,0.4,workers,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Child tax credit,19.1,children,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Child tax credit: outlays (footnote),0.9,children,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Child and dependent care credit,2.5,children,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Employer-provided child care,0.4,children,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Adoption,0.4,children,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Employer health insurance,57.9,private_insurance,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Health insurance for the self-employed,1.0,private_insurance,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Untaxed Social Security,25.4,social_security,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Workers' compensation: medical,4.3,workers,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Workers' compensation: disability and survivors,3.7,workers,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Employer pension plans,76.1,seniors,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Traditional or all IRAs,11.4,seniors,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Self-employed (Keogh) plans,4.8,seniors,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Earned income credit: effect on receipts,4.2,eitc,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Earned income credit: outlays (footnote),25.6,eitc,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Veterans' disability compensation,2.0,veterans_income,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Veterans' pensions,0.1,veterans_income,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,GI bill and readjustment benefits,0.1,veterans_education,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Untaxed Medicare benefits: Part A,14.7,left_out,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+1999,Untaxed Medicare benefits: Part B,7.2,left_out,JCS-7-98,Table 1,https://www.jct.gov/publications/1998/jcs-7-98/
+2000,Tuition credits,5.4,college_students,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Student loan interest,0.3,workers,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Qualified tuition programs,0.1,college_students,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Scholarship and fellowship income,1.1,college_students,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Parental exemption for students 19 and over,0.7,college_students,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Targeted jobs or work opportunity credit,0.5,workers,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Work incentive or welfare-to-work credit,0.1,workers,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Child tax credit,17.1,children,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Child tax credit: outlays (footnote),0.8,children,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Child and dependent care credit,2.2,children,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Employer-provided child care,0.4,children,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Foster care payments,0.5,children,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Adoption,0.2,children,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Employer health insurance,58.0,private_insurance,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Health insurance for the self-employed,1.2,private_insurance,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Untaxed Social Security,24.4,social_security,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Workers' compensation: medical,4.5,workers,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Workers' compensation: disability and survivors,5.0,workers,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Employer pension plans,76.0,seniors,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Traditional or all IRAs,12.2,seniors,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Self-employed (Keogh) plans,5.0,seniors,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Earned income credit: effect on receipts,4.0,eitc,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Earned income credit: outlays (footnote),25.8,eitc,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Veterans' disability compensation,2.1,veterans_income,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Veterans' pensions,0.1,veterans_income,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,GI bill and readjustment benefits,0.1,veterans_education,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Untaxed Medicare benefits: Part A,16.1,left_out,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2000,Untaxed Medicare benefits: Part B,8.8,left_out,JCS-13-99,20-23,https://www.jct.gov/publications/1999/jcs-13-99/
+2001,Tuition credits,4.2,college_students,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Student loan interest,0.4,workers,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Qualified tuition programs,0.1,college_students,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Scholarship and fellowship income,1.2,college_students,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Parental exemption for students 19 and over,0.8,college_students,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Targeted jobs or work opportunity credit,0.5,workers,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Child tax credit,19.1,children,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Child tax credit: outlays (footnote),0.8,children,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Child and dependent care credit,2.4,children,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Employer-provided child care,0.5,children,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Foster care payments,0.5,children,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Adoption,0.2,children,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Employer health insurance,66.2,private_insurance,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Health insurance for the self-employed,1.4,private_insurance,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Untaxed Social Security,24.9,social_security,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Workers' compensation: medical,4.7,workers,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Workers' compensation: disability and survivors,5.2,workers,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Employer pension plans,85.0,seniors,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Traditional or all IRAs,13.3,seniors,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Self-employed (Keogh) plans,5.5,seniors,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,"Extra exemption or deduction, age 65 and over",2.1,seniors,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Earned income credit: effect on receipts,4.2,eitc,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Earned income credit: outlays (footnote),25.8,eitc,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Veterans' disability compensation,2.2,veterans_income,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Veterans' pensions,0.1,veterans_income,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,GI bill and readjustment benefits,0.1,veterans_education,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Untaxed Medicare benefits: Part A,16.1,left_out,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2001,Untaxed Medicare benefits: Part B,9.1,left_out,JCS-1-01,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT68209
+2002,Tuition credits,4.3,college_students,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Student loan interest,0.6,workers,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Deduction for higher education expenses,1.5,college_students,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Education IRAs (Coverdell),0.3,children,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Qualified tuition programs,0.1,college_students,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Scholarship and fellowship income,1.3,college_students,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Parental exemption for students 19 and over,1.0,college_students,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Targeted jobs or work opportunity credit,0.4,workers,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Work incentive or welfare-to-work credit,0.1,workers,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Child tax credit,26.9,children,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Child and dependent care credit,3.1,children,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Employer-provided child care,0.6,children,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Foster care payments,0.5,children,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Adoption,0.2,children,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Employer health insurance,69.1,private_insurance,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Health insurance for the self-employed,1.6,private_insurance,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Untaxed Social Security,22.6,social_security,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Workers' compensation: medical,3.5,workers,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Workers' compensation: disability and survivors,5.4,workers,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Employer pension plans,87.9,seniors,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Traditional or all IRAs,14.0,seniors,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Self-employed (Keogh) plans,5.6,seniors,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Earned income credit: effect on receipts,33.7,eitc,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Veterans' disability compensation,2.3,veterans_income,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Veterans' pensions,0.1,veterans_income,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,GI bill and readjustment benefits,0.1,veterans_education,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Untaxed Medicare benefits: Part A,16.9,left_out,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2002,Untaxed Medicare benefits: Part B,9.8,left_out,JCS-1-02,Table 1,https://www.jct.gov/publications/2002/jcs-1-02/
+2003,Tuition credits,4.3,college_students,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Student loan interest,0.6,workers,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Deduction for higher education expenses,2.1,college_students,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Education IRAs (Coverdell),0.4,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Qualified tuition programs,0.2,college_students,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Scholarship and fellowship income,1.4,college_students,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Parental exemption for students 19 and over,1.5,college_students,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Targeted jobs or work opportunity credit,0.4,workers,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Work incentive or welfare-to-work credit,0.1,workers,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Child tax credit,27.1,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Child and dependent care credit,3.2,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Employer-provided child care,0.8,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Credit for employer-provided dependent care,0.1,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Foster care payments,0.6,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Adoption,0.2,children,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Employer health insurance,79.6,private_insurance,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Health insurance for the self-employed,2.5,private_insurance,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Untaxed Social Security,21.6,social_security,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Workers' compensation: medical,3.8,workers,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Workers' compensation: disability and survivors,4.7,workers,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Employer pension plans,83.5,seniors,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Traditional or all IRAs,10.4,seniors,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Self-employed (Keogh) plans,5.7,seniors,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Saver's credit,1.6,seniors,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Earned income credit: effect on receipts,34.1,eitc,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Veterans' disability compensation,2.6,veterans_income,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Veterans' pensions,0.1,veterans_income,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,GI bill and readjustment benefits,0.1,veterans_education,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Untaxed Medicare benefits: Part A,13.9,left_out,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2003,Untaxed Medicare benefits: Part B,9.1,left_out,JCS-5-02,Table 1,https://www.govinfo.gov/app/details/CPRT-107JPRT83132
+2004,Tuition credits,4.3,college_students,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Student loan interest,0.7,workers,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Deduction for higher education expenses,2.7,college_students,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Education IRAs (Coverdell),0.3,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Qualified tuition programs,0.5,college_students,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Scholarship and fellowship income,1.5,college_students,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Parental exemption for students 19 and over,1.5,college_students,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Targeted jobs or work opportunity credit,0.2,workers,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Work incentive or welfare-to-work credit,0.1,workers,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Child tax credit,44.1,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Child and dependent care credit,3.1,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Employer-provided child care,0.8,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Credit for employer-provided dependent care,0.1,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Foster care payments,0.6,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Adoption,0.1,children,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Employer health insurance,96.0,private_insurance,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Health insurance for the self-employed,3.3,private_insurance,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Health or medical savings accounts,0.3,private_insurance,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Untaxed Social Security,20.0,social_security,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Workers' compensation: medical,3.7,workers,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Workers' compensation: disability and survivors,4.8,workers,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Employer pension plans,94.6,seniors,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Traditional or all IRAs,13.0,seniors,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Self-employed (Keogh) plans,6.2,seniors,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Saver's credit,2.5,seniors,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Earned income credit: effect on receipts,34.1,eitc,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Veterans' disability compensation,3.1,veterans_income,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Veterans' pensions,0.1,veterans_income,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,GI bill and readjustment benefits,0.2,veterans_education,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Untaxed Medicare benefits: Part A,16.8,left_out,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2004,Untaxed Medicare benefits: Part B,11.0,left_out,JCS-8-03,25-29,https://www.jct.gov/publications/2003/jcs-8-03/
+2005,Tuition credits,5.2,college_students,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Student loan interest,0.8,workers,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Deduction for higher education expenses,2.8,college_students,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Education IRAs (Coverdell),0.1,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Qualified tuition programs,0.5,college_students,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Scholarship and fellowship income,1.4,college_students,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Parental exemption for students 19 and over,1.1,college_students,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Targeted jobs or work opportunity credit,0.2,workers,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Child tax credit,46.6,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Child and dependent care credit,3.0,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Employer-provided child care,1.0,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Credit for employer-provided dependent care,0.1,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Foster care payments,0.6,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Adoption,0.2,children,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Employer health insurance,78.6,private_insurance,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Health insurance for the self-employed,3.2,private_insurance,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Health or medical savings accounts,0.4,private_insurance,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Untaxed Social Security,22.3,social_security,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Workers' compensation: medical,5.2,workers,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Workers' compensation: disability and survivors,3.9,workers,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Employer pension plans,102.8,seniors,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Traditional or all IRAs,11.6,seniors,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Self-employed (Keogh) plans,8.3,seniors,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Saver's credit,1.7,seniors,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,"Extra exemption or deduction, age 65 and over",1.8,seniors,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Earned income credit: effect on receipts,39.0,eitc,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Veterans' disability compensation,3.4,veterans_income,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Veterans' pensions,0.1,veterans_income,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,GI bill and readjustment benefits,0.2,veterans_education,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Untaxed Medicare benefits: Part A,16.4,left_out,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2005,Untaxed Medicare benefits: Part B,10.9,left_out,JCS-1-05,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT97434
+2006,Tuition credits,4.9,college_students,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Student loan interest,0.8,workers,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Education IRAs (Coverdell),0.1,children,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Qualified tuition programs,0.7,college_students,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Scholarship and fellowship income,1.5,college_students,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Parental exemption for students 19 and over,0.5,college_students,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Targeted jobs or work opportunity credit,0.2,workers,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Child tax credit,46.0,children,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Child and dependent care credit,3.1,children,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Foster care payments,0.6,children,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Adoption,0.4,children,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Employer health insurance,90.6,private_insurance,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Health insurance for the self-employed,3.8,private_insurance,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Health or medical savings accounts,0.1,private_insurance,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Untaxed Social Security,23.1,social_security,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Workers' compensation: medical,6.5,workers,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Workers' compensation: disability and survivors,2.5,workers,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Employer pension plans,104.1,seniors,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Traditional or all IRAs,11.2,seniors,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Self-employed (Keogh) plans,9.4,seniors,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Saver's credit,0.9,seniors,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,"Extra exemption or deduction, age 65 and over",1.6,seniors,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Earned income credit: effect on receipts,42.1,eitc,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Veterans' disability compensation,3.6,veterans_income,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Veterans' pensions,0.1,veterans_income,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,GI bill and readjustment benefits,0.2,veterans_education,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Untaxed Medicare benefits: Part A,18.5,left_out,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Untaxed Medicare benefits: Part B,12.5,left_out,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2006,Untaxed Medicare benefits: Part D,3.4,left_out,JCS-2-06,Table 1,https://www.govinfo.gov/app/details/CPRT-109JPRT26853
+2007,Tuition credits,3.1,college_students,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Student loan interest,0.9,workers,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Deduction for higher education expenses,2.2,college_students,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Education IRAs (Coverdell),0.1,children,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Qualified tuition programs,0.6,college_students,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Scholarship and fellowship income,1.6,college_students,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Parental exemption for students 19 and over,0.4,college_students,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Targeted jobs or work opportunity credit,0.5,workers,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Child tax credit,45.0,children,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Child and dependent care credit,3.0,children,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Foster care payments,0.6,children,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Adoption,0.7,children,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Employer health insurance,105.7,private_insurance,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,"Military retiree health benefits, enrolled in Medicare",0.8,seniors,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Health insurance for the self-employed,3.8,private_insurance,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Health or medical savings accounts,0.3,private_insurance,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Untaxed Social Security,22.4,social_security,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Workers' compensation: medical,7.5,workers,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Workers' compensation: disability and survivors,2.6,workers,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Employer pension plans,108.6,seniors,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Traditional or all IRAs,15.5,seniors,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Self-employed (Keogh) plans,8.8,seniors,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Saver's credit,0.9,seniors,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,"Extra exemption or deduction, age 65 and over",1.7,seniors,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Earned income credit: effect on receipts,44.7,eitc,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Veterans' disability compensation,3.1,veterans_income,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Veterans' pensions,0.1,veterans_income,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,GI bill and readjustment benefits,0.3,veterans_education,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Untaxed Medicare benefits: Part A,20.1,left_out,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Untaxed Medicare benefits: Part B,14.5,left_out,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2007,Untaxed Medicare benefits: Part D,5.3,left_out,JCS-3-07,Table 1,https://www.govinfo.gov/app/details/CPRT-110JPRT37755
+2008,Tuition credits,4.6,college_students,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Student loan interest,0.8,workers,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Deduction for higher education expenses,1.2,college_students,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Education IRAs (Coverdell),0.1,children,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Qualified tuition programs,0.6,college_students,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Scholarship and fellowship income,1.8,college_students,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Parental exemption for students 19 and over,1.3,college_students,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Targeted jobs or work opportunity credit,0.6,workers,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Child tax credit,47.6,children,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Child and dependent care credit,3.1,children,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Foster care payments,0.7,children,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Adoption,0.4,children,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Employer health insurance,116.8,private_insurance,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,"Military retiree health benefits, enrolled in Medicare",1.2,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Health insurance for the self-employed,4.4,private_insurance,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Health or medical savings accounts,0.5,private_insurance,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Untaxed Social Security,24.2,social_security,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Workers' compensation: medical,8.1,workers,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Workers' compensation: disability and survivors,2.7,workers,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Self-employed (Keogh) plans,9.7,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Defined benefit plans,42.4,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Defined contribution plans,51.2,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Traditional or all IRAs,13.8,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Roth IRAs,2.5,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Saver's credit,0.8,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,"Extra exemption or deduction, age 65 and over",2.0,seniors,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Earned income credit: effect on receipts,48.6,eitc,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Veterans' disability compensation,3.6,veterans_income,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Veterans' pensions,0.1,veterans_income,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,GI bill and readjustment benefits,0.4,veterans_education,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Untaxed Medicare benefits: Part A,21.9,left_out,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Untaxed Medicare benefits: Part B,14.6,left_out,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2008,Untaxed Medicare benefits: Part D,4.5,left_out,JCS-2-08,Tables 1-3,https://www.govinfo.gov/app/details/CPRT-110JPRT45156
+2009,Tuition credits,8.6,college_students,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Student loan interest,0.8,workers,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Deduction for higher education expenses,0.7,college_students,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Education IRAs (Coverdell),0.1,children,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Qualified tuition programs,0.3,college_students,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Scholarship and fellowship income,1.8,college_students,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Parental exemption for students 19 and over,1.2,college_students,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Targeted jobs or work opportunity credit,0.6,workers,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Child tax credit,52.6,children,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Child and dependent care credit,4.3,children,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Foster care payments,0.7,children,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Adoption,0.4,children,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Employer health insurance,94.4,private_insurance,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,"Military retiree health benefits, enrolled in Medicare",1.3,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Health insurance for the self-employed,4.3,private_insurance,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Health or medical savings accounts,0.7,private_insurance,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Untaxed Social Security,24.0,social_security,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Workers' compensation: medical,2.8,workers,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Workers' compensation: disability and survivors,2.7,workers,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Unemployment benefits,3.6,workers,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Self-employed (Keogh) plans,9.2,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Defined benefit plans,38.4,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Defined contribution plans,32.6,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Traditional or all IRAs,-28.0,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Roth IRAs,0.1,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Saver's credit,0.9,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,"Extra exemption or deduction, age 65 and over",1.7,seniors,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Earned income credit: effect on receipts,52.8,eitc,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Veterans' disability compensation,4.1,veterans_income,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Veterans' pensions,0.1,veterans_income,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,GI bill and readjustment benefits,0.4,veterans_education,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Untaxed Medicare benefits: Part A,26.5,left_out,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Untaxed Medicare benefits: Part B,20.0,left_out,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2009,Untaxed Medicare benefits: Part D,4.7,left_out,JCS-1-10,Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Tuition credits,11.7,college_students,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Student loan interest,0.9,workers,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Deduction for higher education expenses,0.2,college_students,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Education IRAs (Coverdell),0.1,children,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Qualified tuition programs,0.5,college_students,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Scholarship and fellowship income,1.9,college_students,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Parental exemption for students 19 and over,0.4,college_students,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Targeted jobs or work opportunity credit,0.6,workers,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Child tax credit,54.4,children,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Child and dependent care credit,3.1,children,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Foster care payments,0.8,children,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Adoption,0.4,children,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Employer health insurance,106.6,private_insurance,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,"Military retiree health benefits, enrolled in Medicare",1.4,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Health insurance for the self-employed,4.6,private_insurance,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Health or medical savings accounts,0.9,private_insurance,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Untaxed Social Security,25.8,social_security,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Workers' compensation: medical,3.0,workers,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Workers' compensation: disability and survivors,2.7,workers,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Unemployment benefits,1.2,workers,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Self-employed (Keogh) plans,12.9,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Defined benefit plans,37.5,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Defined contribution plans,29.6,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Traditional or all IRAs,21.5,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Roth IRAs,3.6,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Saver's credit,0.9,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,"Extra exemption or deduction, age 65 and over",1.6,seniors,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Earned income credit: effect on receipts,55.1,eitc,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Veterans' disability compensation,4.2,veterans_income,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Veterans' pensions,0.1,veterans_income,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,GI bill and readjustment benefits,0.8,veterans_education,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Untaxed Medicare benefits: Part A,28.6,left_out,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Untaxed Medicare benefits: Part B,20.5,left_out,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2010,Untaxed Medicare benefits: Part D,5.2,left_out,JCS-1-10 (second year),Table 1,https://www.govinfo.gov/app/details/CPRT-111JPRT54136
+2011,Tuition credits,9.0,college_students,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Student loan interest,1.1,workers,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Deduction for higher education expenses,0.8,college_students,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Education IRAs (Coverdell),0.1,children,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Qualified tuition programs,0.5,college_students,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Scholarship and fellowship income,2.2,college_students,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Employer tuition reduction,0.2,college_students,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Parental exemption for students 19 and over,4.4,college_students,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Targeted jobs or work opportunity credit,0.7,workers,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Child tax credit,56.4,children,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Child and dependent care credit,4.6,children,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Foster care payments,0.4,children,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Adoption,1.0,children,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Employer health insurance,109.3,private_insurance,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,"Military retiree health benefits, enrolled in Medicare",1.5,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Health insurance for the self-employed,4.1,private_insurance,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Health or medical savings accounts,1.2,private_insurance,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Untaxed Social Security,31.0,social_security,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Workers' compensation: medical,6.0,workers,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Workers' compensation: disability and survivors,3.7,workers,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Self-employed (Keogh) plans,14.2,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Defined benefit plans,42.7,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Defined contribution plans,48.4,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Traditional or all IRAs,7.3,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Roth IRAs,3.2,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Saver's credit,1.0,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,"Extra exemption or deduction, age 65 and over",2.7,seniors,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Earned income credit: effect on receipts,59.5,eitc,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Veterans' disability compensation,5.5,veterans_income,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Veterans' pensions,0.1,veterans_income,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,GI bill and readjustment benefits,1.1,veterans_education,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Untaxed Medicare benefits: Part A,30.3,left_out,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Untaxed Medicare benefits: Part B,21.2,left_out,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2011,Untaxed Medicare benefits: Part D,6.1,left_out,JCS-1-12,40-44,https://www.govinfo.gov/app/details/CPRT-112JPRT72182
+2012,Tuition credits,20.3,college_students,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Student loan interest,1.3,workers,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Deduction for higher education expenses,0.8,college_students,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Qualified tuition programs,0.7,college_students,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Scholarship and fellowship income,2.4,college_students,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Employer tuition reduction,0.2,college_students,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Parental exemption for students 19 and over,4.8,college_students,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Targeted jobs or work opportunity credit,0.9,workers,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Child tax credit,56.8,children,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Child and dependent care credit,3.3,children,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Foster care payments,0.4,children,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Adoption,0.5,children,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Employer health insurance,117.3,private_insurance,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,"Military retiree health benefits, enrolled in Medicare",1.5,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Health insurance for the self-employed,4.6,private_insurance,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Health or medical savings accounts,1.5,private_insurance,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Untaxed Social Security,31.5,social_security,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Workers' compensation: medical,5.4,workers,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Workers' compensation: disability and survivors,3.9,workers,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Self-employed (Keogh) plans,10.6,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Defined benefit plans,40.9,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Defined contribution plans,49.6,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Traditional or all IRAs,6.7,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Roth IRAs,3.4,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Saver's credit,1.0,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,"Extra exemption or deduction, age 65 and over",2.7,seniors,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Earned income credit: effect on receipts,59.0,eitc,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Veterans' disability compensation,5.2,veterans_income,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Veterans' pensions,0.1,veterans_income,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,GI bill and readjustment benefits,1.3,veterans_education,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Untaxed Medicare benefits: Part A,29.1,left_out,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Untaxed Medicare benefits: Part B,28.9,left_out,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2012,Untaxed Medicare benefits: Part D,6.0,left_out,JCS-1-13,36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Tuition credits,20.1,college_students,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Student loan interest,1.3,workers,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Deduction for higher education expenses,0.7,college_students,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Education IRAs (Coverdell),0.1,children,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Qualified tuition programs,0.8,college_students,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Scholarship and fellowship income,2.5,college_students,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Employer tuition reduction,0.2,college_students,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Parental exemption for students 19 and over,4.8,college_students,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Targeted jobs or work opportunity credit,1.1,workers,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Child tax credit,57.3,children,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Child and dependent care credit,3.3,children,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Foster care payments,0.4,children,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Adoption,0.5,children,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Employer health insurance,131.7,private_insurance,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,"Military retiree health benefits, enrolled in Medicare",1.8,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Health insurance for the self-employed,5.2,private_insurance,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Health or medical savings accounts,1.8,private_insurance,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Untaxed Social Security,33.0,social_security,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Workers' compensation: medical,5.7,workers,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Workers' compensation: disability and survivors,4.1,workers,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Self-employed (Keogh) plans,11.3,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Defined benefit plans,32.9,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Defined contribution plans,57.0,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Traditional or all IRAs,11.1,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Roth IRAs,3.8,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Saver's credit,1.1,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,"Extra exemption or deduction, age 65 and over",2.9,seniors,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Earned income credit: effect on receipts,60.9,eitc,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Veterans' disability compensation,5.9,veterans_income,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Veterans' pensions,0.2,veterans_income,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,GI bill and readjustment benefits,1.5,veterans_education,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Untaxed Medicare benefits: Part A,34.0,left_out,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Untaxed Medicare benefits: Part B,26.4,left_out,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2013,Untaxed Medicare benefits: Part D,6.6,left_out,JCS-1-13 (second year),36-40,https://www.govinfo.gov/app/details/CPRT-113JPRT78317
+2014,Tuition credits,23.0,college_students,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Student loan interest,1.7,workers,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Education IRAs (Coverdell),0.1,children,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Qualified tuition programs,0.7,college_students,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Scholarship and fellowship income,2.6,college_students,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Employer tuition reduction,0.3,college_students,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Parental exemption for students 19 and over,4.7,college_students,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Targeted jobs or work opportunity credit,0.9,workers,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Child tax credit,57.3,children,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Child and dependent care credit,4.6,children,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Foster care payments,0.4,children,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Adoption,0.4,children,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Employer health insurance,143.0,private_insurance,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,"Military retiree health benefits, enrolled in Medicare",0.7,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Health insurance for the self-employed,5.4,private_insurance,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Health or medical savings accounts,1.6,private_insurance,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,"Premium tax credit, part not paid as an outlay",2.1,aca_credits,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Untaxed Social Security,37.4,social_security,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Workers' compensation: medical,4.8,workers,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Workers' compensation: disability and survivors,2.6,workers,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Self-employed (Keogh) plans,5.8,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Defined benefit plans,26.0,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Defined contribution plans,44.9,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Traditional or all IRAs,11.8,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Roth IRAs,4.9,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Saver's credit,1.2,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,"Extra exemption or deduction, age 65 and over",2.7,seniors,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Earned income credit: effect on receipts,69.2,eitc,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Veterans' disability compensation,6.5,veterans_income,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Veterans' pensions,0.2,veterans_income,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,GI bill and readjustment benefits,1.6,veterans_education,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Untaxed Medicare benefits: Part A,31.8,left_out,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Untaxed Medicare benefits: Part B,22.7,left_out,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2014,Untaxed Medicare benefits: Part D,6.5,left_out,JCX-97-14,Table 1,https://www.jct.gov/publications/2014/jcx-97-14/
+2015,Tuition credits,19.7,college_students,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Student loan interest,2.0,workers,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Education IRAs (Coverdell),0.1,children,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Qualified tuition programs,0.7,college_students,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Scholarship and fellowship income,2.7,college_students,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Employer tuition reduction,0.3,college_students,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Parental exemption for students 19 and over,4.5,college_students,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Targeted jobs or work opportunity credit,0.5,workers,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Child tax credit,57.1,children,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Child and dependent care credit,4.7,children,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Foster care payments,0.4,children,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Adoption,0.4,children,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Employer health insurance,145.5,private_insurance,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,"Military retiree health benefits, enrolled in Medicare",0.9,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Health insurance for the self-employed,5.2,private_insurance,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Health or medical savings accounts,1.8,private_insurance,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,"Premium tax credit, part not paid as an outlay",3.8,aca_credits,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Untaxed Social Security,37.6,social_security,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Workers' compensation: medical,4.9,workers,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Workers' compensation: disability and survivors,2.7,workers,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Self-employed (Keogh) plans,8.0,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Defined benefit plans,48.6,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Defined contribution plans,72.8,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Traditional or all IRAs,20.9,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Roth IRAs,7.1,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Saver's credit,1.2,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,"Extra exemption or deduction, age 65 and over",2.7,seniors,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Earned income credit: effect on receipts,72.7,eitc,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Veterans' disability compensation,6.8,veterans_income,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,Veterans' pensions,0.2,veterans_income,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2015,GI bill and readjustment benefits,1.6,veterans_education,JCX-141R-15,Table 1,https://www.jct.gov/publications/2015/jcx-141r-15/
+2016,Tuition credits,18.4,college_students,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Student loan interest,2.2,workers,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Deduction for higher education expenses,0.4,college_students,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Education IRAs (Coverdell),0.1,children,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Qualified tuition programs,0.7,college_students,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Scholarship and fellowship income,3.5,college_students,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Employer tuition reduction,0.3,college_students,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Parental exemption for students 19 and over,4.3,college_students,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Targeted jobs or work opportunity credit,1.5,workers,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Child tax credit,55.0,children,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Child and dependent care credit,4.2,children,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Foster care payments,0.4,children,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Adoption,0.3,children,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Employer health insurance,155.3,private_insurance,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,"Military retiree health benefits, enrolled in Medicare",0.9,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Health insurance for the self-employed,5.7,private_insurance,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Health or medical savings accounts,2.2,private_insurance,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,"Premium tax credit, part not paid as an outlay",5.1,aca_credits,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Untaxed Social Security,38.4,social_security,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Workers' compensation: medical,5.0,workers,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Workers' compensation: disability and survivors,2.9,workers,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Self-employed (Keogh) plans,7.1,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Defined benefit plans,58.6,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Defined contribution plans,90.4,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Traditional or all IRAs,15.1,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Roth IRAs,7.3,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Saver's credit,1.4,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,"Extra exemption or deduction, age 65 and over",3.4,seniors,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Earned income credit: effect on receipts,73.0,eitc,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Veterans' disability compensation,8.3,veterans_income,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,Veterans' pensions,0.2,veterans_income,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2016,GI bill and readjustment benefits,1.7,veterans_education,JCX-3-17; premium credit outlay share interpolated from 2015 and 2017,Table 1,https://www.jct.gov/publications/2017/jcx-3-17/
+2017,Tuition credits,19.4,college_students,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Student loan interest,2.3,workers,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Deduction for higher education expenses,0.4,college_students,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Education IRAs (Coverdell),0.1,children,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Qualified tuition programs,0.6,college_students,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Scholarship and fellowship income,2.8,college_students,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Employer tuition reduction,0.3,college_students,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Parental exemption for students 19 and over,3.3,college_students,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Targeted jobs or work opportunity credit,2.0,workers,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Child tax credit,54.1,children,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Child and dependent care credit,4.6,children,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Foster care payments,0.4,children,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Adoption,0.4,children,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Employer health insurance,150.6,private_insurance,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,"Military retiree health benefits, enrolled in Medicare",1.3,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Health insurance for the self-employed,5.9,private_insurance,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Health or medical savings accounts,4.0,private_insurance,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,"Premium tax credit, part not paid as an outlay",4.5,aca_credits,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Untaxed Social Security,39.8,social_security,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Workers' compensation: medical,5.2,workers,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Workers' compensation: disability and survivors,3.1,workers,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Self-employed (Keogh) plans,7.7,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Defined benefit plans,77.4,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Defined contribution plans,117.0,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Traditional or all IRAs,18.0,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Roth IRAs,7.5,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Saver's credit,1.4,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,"Extra exemption or deduction, age 65 and over",3.2,seniors,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Earned income credit: effect on receipts,70.6,eitc,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Veterans' disability compensation,8.9,veterans_income,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,Veterans' pensions,0.2,veterans_income,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2017,GI bill and readjustment benefits,1.7,veterans_education,JCX-34-18,Table 1,https://www.jct.gov/publications/2018/jcx-34-18/
+2018,Tuition credits,18.9,college_students,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Student loan interest,2.2,workers,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Education IRAs (Coverdell),0.1,children,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Qualified tuition programs,1.0,college_students,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Scholarship and fellowship income,3.0,college_students,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Employer tuition reduction,0.3,college_students,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Parental exemption for students 19 and over,1.1,college_students,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Targeted jobs or work opportunity credit,3.4,workers,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Child tax credit,103.8,children,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Child and dependent care credit,4.6,children,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Foster care payments,0.4,children,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Adoption,0.4,children,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Employer health insurance,146.1,private_insurance,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,"Military retiree health benefits, enrolled in Medicare",0.4,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Health insurance for the self-employed,6.4,private_insurance,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Health or medical savings accounts,5.3,private_insurance,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,"Premium tax credit, part not paid as an outlay",6.5,aca_credits,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Untaxed Social Security,37.9,social_security,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Workers' compensation: medical,4.6,workers,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Workers' compensation: disability and survivors,2.8,workers,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Self-employed (Keogh) plans,11.7,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Defined benefit plans,87.9,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Defined contribution plans,125.5,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Traditional or all IRAs,17.8,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Roth IRAs,7.9,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Saver's credit,1.2,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,"Extra exemption or deduction, age 65 and over",4.5,seniors,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Earned income credit: effect on receipts,70.1,eitc,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Veterans' disability compensation,8.1,veterans_income,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,Veterans' pensions,0.1,veterans_income,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2018,GI bill and readjustment benefits,1.6,veterans_education,JCX-81-18,Table 1,https://www.jct.gov/publications/2018/jcx-81-18/
+2019,Tuition credits,18.3,college_students,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Student loan interest,2.2,workers,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Education IRAs (Coverdell),0.1,children,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Qualified tuition programs,1.3,college_students,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Scholarship and fellowship income,3.5,college_students,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Employer tuition reduction,0.3,college_students,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Targeted jobs or work opportunity credit,0.6,workers,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Child tax credit,117.7,children,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Child and dependent care credit,4.6,children,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Foster care payments,0.5,children,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Adoption,0.3,children,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Employer health insurance,152.5,private_insurance,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,"Military retiree health benefits, enrolled in Medicare",0.6,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Health insurance for the self-employed,6.4,private_insurance,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Health or medical savings accounts,6.9,private_insurance,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,"Premium tax credit, part not paid as an outlay",9.5,aca_credits,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Untaxed Social Security,36.7,social_security,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Workers' compensation: medical,4.0,workers,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Workers' compensation: disability and survivors,2.7,workers,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Self-employed (Keogh) plans,14.4,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Defined benefit plans,84.8,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Defined contribution plans,125.0,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Traditional or all IRAs,18.2,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Roth IRAs,7.7,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Saver's credit,1.2,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,"Extra exemption or deduction, age 65 and over",5.3,seniors,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Earned income credit: effect on receipts,70.0,eitc,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Veterans' disability compensation,10.0,veterans_income,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,Veterans' pensions,0.1,veterans_income,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2019,GI bill and readjustment benefits,1.5,veterans_education,JCX-55-19,Table 1,https://www.jct.gov/publications/2019/jcx-55-19/
+2020,Tuition credits,14.5,college_students,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Student loan interest,1.4,workers,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Deduction for higher education expenses,0.3,college_students,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Education IRAs (Coverdell),0.1,children,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Qualified tuition programs,1.3,college_students,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Scholarship and fellowship income,3.8,college_students,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Employer tuition reduction,0.3,college_students,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Targeted jobs or work opportunity credit,2.9,workers,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Child tax credit,117.6,children,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Child and dependent care credit,4.7,children,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Foster care payments,0.5,children,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Adoption,0.4,children,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Employer health insurance,169.6,private_insurance,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,"Military retiree health benefits, enrolled in Medicare",1.1,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Health insurance for the self-employed,7.4,private_insurance,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Health or medical savings accounts,11.9,private_insurance,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,"Premium tax credit, part not paid as an outlay",9.4,aca_credits,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Untaxed Social Security,38.0,social_security,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Workers' compensation: medical,6.0,workers,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Workers' compensation: disability and survivors,2.1,workers,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Self-employed (Keogh) plans,12.7,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Defined benefit plans,102.3,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Defined contribution plans,153.6,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Traditional or all IRAs,15.8,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Roth IRAs,8.0,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Saver's credit,1.3,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,"Extra exemption or deduction, age 65 and over",5.1,seniors,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Earned income credit: effect on receipts,68.3,eitc,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Veterans' disability compensation,10.3,veterans_income,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,Veterans' pensions,0.1,veterans_income,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2020,GI bill and readjustment benefits,1.3,veterans_education,JCX-23-20,Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Tuition credits,15.3,college_students,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Student loan interest,1.9,workers,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Deduction for higher education expenses,0.1,college_students,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Education IRAs (Coverdell),0.1,children,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Qualified tuition programs,1.1,college_students,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Scholarship and fellowship income,3.9,college_students,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Employer tuition reduction,0.3,college_students,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Targeted jobs or work opportunity credit,1.7,workers,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Child tax credit,115.4,children,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Child and dependent care credit,4.7,children,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Foster care payments,0.5,children,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Adoption,0.4,children,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Employer health insurance,179.2,private_insurance,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,"Military retiree health benefits, enrolled in Medicare",1.2,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Health insurance for the self-employed,7.6,private_insurance,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Health or medical savings accounts,12.2,private_insurance,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,"Premium tax credit, part not paid as an outlay",9.9,aca_credits,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Untaxed Social Security,39.3,social_security,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Workers' compensation: medical,6.0,workers,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Workers' compensation: disability and survivors,2.1,workers,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Self-employed (Keogh) plans,13.4,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Defined benefit plans,115.7,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Defined contribution plans,174.3,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Traditional or all IRAs,16.5,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Roth IRAs,8.8,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Saver's credit,1.4,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,"Extra exemption or deduction, age 65 and over",5.2,seniors,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Earned income credit: effect on receipts,70.2,eitc,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Veterans' disability compensation,10.3,veterans_income,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,Veterans' pensions,0.1,veterans_income,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2021,GI bill and readjustment benefits,1.1,veterans_education,"JCX-23-20 (second year, before the 2021 law)",Table 1,https://www.jct.gov/publications/2020/jcx-23-20/
+2022,Tuition credits,14.7,college_students,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Student loan interest,0.4,workers,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Education IRAs (Coverdell),0.2,children,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Qualified tuition programs,2.9,college_students,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Scholarship and fellowship income,4.5,college_students,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Employer tuition reduction,0.3,college_students,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Targeted jobs or work opportunity credit,1.6,workers,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Child tax credit,184.7,children,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Child and dependent care credit,7.2,children,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Foster care payments,0.4,children,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Adoption,0.4,children,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Employer health insurance,187.4,private_insurance,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,"Military retiree health benefits, enrolled in Medicare",1.1,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Health insurance for the self-employed,6.7,private_insurance,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Health or medical savings accounts,10.6,private_insurance,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,"Premium tax credit, part not paid as an outlay",5.8,aca_credits,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Untaxed Social Security,45.3,social_security,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Workers' compensation: medical,5.0,workers,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Workers' compensation: disability and survivors,2.9,workers,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Self-employed (Keogh) plans,12.1,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Defined benefit plans,94.7,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Defined contribution plans,193.4,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Traditional or all IRAs,15.7,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Roth IRAs,9.1,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Saver's credit,1.4,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,"Extra exemption or deduction, age 65 and over",6.2,seniors,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Earned income credit: effect on receipts,68.9,eitc,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Veterans' disability compensation,12.0,veterans_income,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,Veterans' pensions,0.1,veterans_income,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2022,GI bill and readjustment benefits,1.4,veterans_education,JCX-22-22,Table 1,https://www.jct.gov/publications/2022/jcx-22-22/
+2023,Tuition credits,14.2,college_students,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Student loan interest,0.2,workers,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Education IRAs (Coverdell),0.3,children,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Qualified tuition programs,4.6,college_students,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Scholarship and fellowship income,4.7,college_students,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Employer tuition reduction,0.3,college_students,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Targeted jobs or work opportunity credit,2.1,workers,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Child tax credit,122.2,children,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Child and dependent care credit,5.1,children,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Foster care payments,0.5,children,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Adoption,0.4,children,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Employer health insurance,202.1,private_insurance,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,"Military retiree health benefits, enrolled in Medicare",2.9,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Health insurance for the self-employed,7.0,private_insurance,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Health or medical savings accounts,11.5,private_insurance,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,"Premium tax credit, part not paid as an outlay",11.1,aca_credits,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Untaxed Social Security,45.3,social_security,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Workers' compensation: medical,4.2,workers,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Workers' compensation: disability and survivors,2.9,workers,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Self-employed (Keogh) plans,14.4,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Defined benefit plans,102.2,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Defined contribution plans,224.5,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Traditional or all IRAs,17.0,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Roth IRAs,10.9,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Saver's credit,1.5,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,"Extra exemption or deduction, age 65 and over",7.2,seniors,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Earned income credit: effect on receipts,71.2,eitc,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Veterans' disability compensation,14.1,veterans_income,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,Veterans' pensions,0.1,veterans_income,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2023,GI bill and readjustment benefits,1.3,veterans_education,JCX-59-23,Table 1,https://www.jct.gov/publications/2023/jcx-59-23/
+2024,Tuition credits,14.8,college_students,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Student loan interest,2.4,workers,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Education IRAs (Coverdell),0.3,children,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Qualified tuition programs,5.7,college_students,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Scholarship and fellowship income,5.4,college_students,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Employer tuition reduction,0.3,college_students,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Targeted jobs or work opportunity credit,1.5,workers,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Child tax credit,127.1,children,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Child and dependent care credit,5.6,children,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Foster care payments,0.5,children,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Adoption,0.5,children,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Employer health insurance,218.1,private_insurance,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,"Military retiree health benefits, enrolled in Medicare",2.2,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Health insurance for the self-employed,8.4,private_insurance,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Health or medical savings accounts,12.2,private_insurance,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,"Premium tax credit, part not paid as an outlay",15.8,aca_credits,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Untaxed Social Security,51.2,social_security,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Workers' compensation: medical,4.3,workers,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Workers' compensation: disability and survivors,5.3,workers,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Self-employed (Keogh) plans,16.6,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Defined benefit plans,135.9,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Defined contribution plans,212.0,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Traditional or all IRAs,16.0,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Roth IRAs,14.9,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Saver's credit,1.7,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,"Extra exemption or deduction, age 65 and over",8.0,seniors,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Earned income credit: effect on receipts,66.9,eitc,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Veterans' disability compensation,17.6,veterans_income,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,Veterans' pensions,0.1,veterans_income,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2024,GI bill and readjustment benefits,1.3,veterans_education,JCX-48-24,Table 1,https://www.jct.gov/publications/2024/jcx-48-24/
+2025,Trump accounts,0.7,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Tuition credits,13.9,college_students,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Scholarship and fellowship income,5.2,college_students,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Employer tuition reduction,0.3,college_students,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Student loan interest,2.6,workers,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Prepaid tuition programs,0.2,college_students,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Tuition savings account programs,5.3,college_students,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Education IRAs (Coverdell),0.3,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Targeted jobs or work opportunity credit,1.3,workers,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Credit for employer-provided dependent care,0.0,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Child and dependent care credit,5.0,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Adoption,0.6,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Child tax credit,128.4,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Foster care payments,0.5,children,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,"Premium tax credit, part not paid as an outlay ($135.1 less $115.8)",19.3,aca_credits,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Workers' compensation: medical,4.4,workers,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Employer health insurance,226.2,private_insurance,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,"Military retiree health benefits, enrolled in Medicare",2.3,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Health insurance for the self-employed,9.5,private_insurance,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Health or medical savings accounts,13.1,private_insurance,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Saver's credit,1.5,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Earned income credit,66.9,eitc,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,"Extra exemption or deduction, age 65 and over",7.3,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Enhanced deduction for seniors,16.8,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Workers' compensation: disability and survivors,5.7,workers,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Self-employed (Keogh) plans,16.2,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Defined benefit plans,134.7,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Defined contribution plans,197.3,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Traditional or all IRAs,19.1,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Roth IRAs,15.5,seniors,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Untaxed Social Security,44.9,social_security,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Veterans' disability compensation,19.2,veterans_income,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,Veterans' pensions,0.1,veterans_income,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/
+2025,GI bill and readjustment benefits,1.5,veterans_education,JCX-45-25,Table 1,https://www.jct.gov/publications/2025/jcx-45-25/

@@ -1,51 +1,59 @@
 # Government Spending By Age
 
-How much does government spend per person on the young, working-age adults and retirees, counting federal, state and local budgets and tax expenditures, every year since 1977?
+How much does government spend per person on people under 26, people 26 to 64, and people 65 and older, every year since 1977? By Christopher Clarke.
 
-This project extends the Penn Wharton Budget Model brief [How Federal Spending is Distributed by Age](https://budgetmodel.wharton.upenn.edu/p/2026-04-01-how-federal-spending-is-distributed-by-age-group-in-fy2025/) (April 1, 2026) and keeps its method and age groups: under 26, 26 to 64, and 65 and older.
+This extends the Penn Wharton Budget Model's [How Federal Spending is Distributed by Age](https://budgetmodel.wharton.upenn.edu/p/2026-04-01-how-federal-spending-is-distributed-by-age-group-in-fy2025/) (April 1, 2026), using its method and age groups.
 
-**Status: all three measures are built. Checks and charts are still to come.**
+## Results
 
-| Part | Status |
-|---|---|
-| Replicate Wharton Table 1 | Done, matches exactly |
-| Rerun Wharton's age shares on actual FY2025 outlays | Done |
-| Population by age group, 1977-2025 | Done |
-| Federal outlays and grants by program, 1977-2025 | Done |
-| State and local spending by function, 1977-2024 | Done |
-| Age shares for each federal program, 1977-2025 | Done |
-| Federal spending per person by age, 1977-2025, without student loans | Done |
-| Federal, state and local spending per person by age, 1977-2024 | Done |
-| Federal spending plus tax expenditures per person by age, 1977-2025 | Done |
+Dollars per person, not adjusted for inflation. Every year is in [`results/per_person.csv`](results/per_person.csv). Every program's amount and age shares are in [`results/by_program.csv`](results/by_program.csv).
 
-## Rules
+**Federal spending**
 
-1. Every number stays in its own year. Nothing is rescaled from one year to another.
-2. A dollar is counted once. Federal grants stay in the federal total and are subtracted from state and local spending.
-3. Amounts are in nominal dollars.
+| Year | Under 26 | 26 to 64 | 65 and older | 65+ to under 26 |
+|---|---|---|---|---|
+| 1977 | $317 | $766 | $4,021 | 12.7 |
+| 1990 | $736 | $1,288 | $11,041 | 15.0 |
+| 2000 | $1,405 | $1,973 | $17,103 | 12.2 |
+| 2010 | $3,198 | $4,638 | $27,034 | 8.4 |
+| 2024 | $5,011 | $6,706 | $38,625 | 7.7 |
+| 2025 | $4,961 | $7,338 | $41,560 | 8.4 |
 
-[METHODS.md](METHODS.md) covers sources, definitions and known problems. [DECISIONS.md](DECISIONS.md) logs each judgment call and who made it.
+**Federal spending plus tax breaks**
+
+| Year | Under 26 | 26 to 64 | 65 and older | 65+ to under 26 |
+|---|---|---|---|---|
+| 1977 | $368 | $850 | $4,685 | 12.8 |
+| 1990 | $952 | $1,513 | $13,721 | 14.4 |
+| 2000 | $2,090 | $2,358 | $20,632 | 9.9 |
+| 2010 | $4,554 | $5,236 | $30,629 | 6.7 |
+| 2024 | $7,449 | $7,949 | $46,542 | 6.2 |
+| 2025 | $7,438 | $8,634 | $49,267 | 6.6 |
+
+**Federal, state and local spending** (through 2024)
+
+| Year | Under 26 | 26 to 64 | 65 and older | 65+ to under 26 |
+|---|---|---|---|---|
+| 1977 | $1,131 | $876 | $4,385 | 3.9 |
+| 1990 | $3,119 | $1,616 | $12,133 | 3.9 |
+| 2000 | $5,373 | $2,616 | $19,380 | 3.6 |
+| 2010 | $8,662 | $5,682 | $30,755 | 3.5 |
+| 2024 | $14,722 | $8,552 | $44,743 | 3.0 |
+
+Only programs with a clear age group are counted. Defense, roads, police and similar spending benefit all ages and are left out, as in Wharton.
 
 ## Run it
 
 ```
 pip install -r requirements.txt
-sh scripts/download_wharton.sh
-python3 scripts/01_population.py
-python3 scripts/02_state_local.py
-python3 scripts/03_federal.py
-python3 scripts/08_ssa_age_shares.py
-python3 scripts/09_health_age_shares.py
-python3 scripts/10_snap_tanf_age_shares.py
-python3 scripts/11_veterans_income_age_shares.py
-python3 scripts/12_federal_retirement_va_health_age_shares.py
-python3 scripts/13_housing_age_shares.py
-python3 scripts/14_aca_college_veterans_education_wic_age_shares.py
-python3 scripts/00_replicate_wharton.py
-python3 scripts/04_state_local_k12.py
-python3 scripts/05_higher_ed.py
-python3 scripts/06_tax_expenditures_fy2025.py
-python3 scripts/07_federal_per_person_by_age.py
-python3 scripts/15_state_local_per_person_by_age.py
-python3 scripts/16_tax_expenditures_by_age.py
+python3 build.py
 ```
+
+It takes about 10 seconds, rebuilds both results files, and stops with an error if Wharton's published table or its age shares no longer match.
+
+| File | What it does |
+|---|---|
+| `build.py` | Everything: reads `data/`, computes age shares, writes `results/` |
+| `survey.py` | Optional. Rebuilds `data/cps.csv` and `data/snap_records.csv` from public survey records |
+| `data/` | Official downloads, and tables copied from published reports with the source on each row |
+| [`METHODS.md`](METHODS.md) | Each choice, its source and its limits |

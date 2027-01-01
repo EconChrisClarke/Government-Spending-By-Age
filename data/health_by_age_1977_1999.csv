@@ -1,0 +1,12 @@
+year,payer,0-18,19-44,45-64,65+,source
+1977,medicaid,3.0,4.5448,2.2552,7.0,"Waldo et al. 1989, Health Care Financing Review 10(4), Table 2 (corrected table, PMC4193016); ages 19-64 divided at 45 as in 1987"
+1987,medicaid,7555.0,13639.0,6768.0,19757.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1987"
+1996,medicaid,31065.0,42730.0,23611.0,47104.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1996"
+1999,medicaid,39180.0,46456.0,32346.0,53358.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1999"
+1977,medicare,0.0,0.7201,1.8799,19.1,"Waldo et al. 1989, Health Care Financing Review 10(4), Table 2 (corrected table, PMC4193016); ages 19-64 divided at 45 as in 1987"
+1987,medicare,65.0,2472.0,6454.0,71490.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1987"
+1996,medicare,1088.0,9529.0,18504.0,164451.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1996"
+1999,medicare,64.0,7757.0,20404.0,177834.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1999"
+1987,private_insurance,24148.0,50757.0,41920.0,18396.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1987, PHI column"
+1996,private_insurance,49789.0,104388.0,101637.0,46364.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1996, PHI column"
+1999,private_insurance,58346.0,124541.0,132264.0,56632.0,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1999, PHI column"

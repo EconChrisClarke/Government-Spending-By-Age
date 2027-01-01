@@ -1,9 +1,0 @@
-year,program,age0_18,age19_44,age19_64,age65plus,unit,source
-1977,medicare,0.0,,2.6,19.1,billions,"Waldo et al. 1989, Health Care Financing Review 10(4), Table 2 (corrected table, PMC4193016)"
-1977,medicaid,3.0,,6.8,7.0,billions,"Waldo et al. 1989, Health Care Financing Review 10(4), Table 2 (corrected table, PMC4193016)"
-1987,medicare,65,2472,8926,71490,millions,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1987"
-1987,medicaid,7555,13639,20407,19757,millions,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1987"
-1996,medicare,1088,9529,28033,164451,millions,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1996"
-1996,medicaid,31065,42730,66341,47104,millions,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1996"
-1999,medicare,64,7757,28161,177834,millions,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1999"
-1999,medicaid,39180,46456,78802,53358,millions,"CMS 2004 Age Tables, Personal Health Care Spending by Age Group and Source of Payment, Calendar Year 1999"

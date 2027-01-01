@@ -1,0 +1,24 @@
+program,omb_table,omb_row_starts_with,age_rule,wharton_row_with_the_same_shares
+K-12 education,3.2,501,children,Education 501
+"College aid, without student loans",3.2,502,college_aid,
+Job training,3.2,504,workers,Education 504
+Labor services,3.2,505,workers,Education 505
+Medicaid,11.3,Medicaid,medicaid,
+CHIP,11.3,Children's health,chip,Health 551: CHIP
+ACA premium credits,11.3,Refundable Premium,aca_credits,
+Medicare,3.2,571,medicare,
+Federal retirement,3.2,602,federal_retirement,
+Unemployment benefits,3.2,603,workers,Income Security 603
+Housing assistance,3.2,604,housing,
+SNAP,11.3,SNAP,snap,
+School meals,11.3,Child nutrition,children,Income Security 605 proxy: Child
+WIC and food boxes,11.3,Supplemental feeding,wic,
+SSI,11.3,Supplemental security,ssi,Income Security 609: SSI
+TANF and AFDC,11.3,Family support,tanf,
+Child care,11.3,Child care assistance,children,Income Security 609: Child
+Foster care and adoption,11.3,Payments to States--Foster,children,Income Security 609: Foster
+Aging services,11.3,Aging services,seniors,Income Security 609: Aging
+Social Security,3.2,651,social_security,
+Veterans' income benefits,3.2,701,veterans_income,
+Veterans' education,3.2,702,veterans_education,
+Veterans' health care,3.2,703,va_health,
