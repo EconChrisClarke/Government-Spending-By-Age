@@ -1,0 +1,50 @@
+year,0-17,18-25,26-59,60-64,65+,source
+1977,65463138,33000529,88295852,9588061,23891845,https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/pe-11-1977.csv
+1978,64774199,33562323,90059123,9686849,24502051,https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/pe-11-1978.csv
+1979,64105446,34104175,91845957,9866165,25133744,https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/pe-11-1979.csv
+1980,63683453,34236044,93455060,10142668,25707456,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8081rqi.zip
+1981,63211605,34447068,95226852,10359392,26220797,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8182rqi.zip
+1982,62812521,34523036,96974104,10567316,26787481,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8283rqi.zip
+1983,62565913,34299334,98911139,10654935,27360673,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8384rqi.zip
+1984,62482585,33829223,100832961,10802626,27877507,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8485rqi.zip
+1985,62623691,33256559,102720897,10906469,28416179,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8586rqi.zip
+1986,62865429,32646112,104754916,10858833,29007597,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8687rqi.zip
+1987,63056169,32028521,106795482,10782580,29626166,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8788rqi.zip
+1988,63246910,31623870,108713316,10791279,30123607,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8889rqi.zip
+1989,63456204,31363142,110610875,10707253,30681756,https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/e8990rqi.zip
+1990,64215494,30922842,112613717,10623482,31247279,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1990)
+1991,65307843,30320130,114938272,10603072,31811624,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1991)
+1992,66501754,29958688,117220630,10477158,32355994,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1992)
+1993,67585622,29758974,119379963,10292218,32901811,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1993)
+1994,68631532,29582992,121430323,10150171,33330803,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1994)
+1995,69464022,29519066,123388277,10137724,33769304,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1995)
+1996,70225449,29362735,125553765,10109286,34143049,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1996)
+1997,70916437,29335075,127799628,10194224,34401561,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1997)
+1998,71428507,29747526,129637404,10421508,34619159,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1998)
+1999,71946360,30337351,131265411,10693205,34797841,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/ (1999)
+2000,72376189,31063012,132790513,10863129,35069568,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2001,72671175,31652371,134218798,11136320,35290291,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2002,72936457,32259877,135346387,11560265,35522207,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2003,73100758,32759214,136190044,12194388,35863529,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2004,73297735,33283698,137322418,12698128,36203319,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2005,73523669,33647642,138557213,13138277,36649798,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2006,73757714,33857482,140067356,13533253,37164107,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2007,74019405,34053597,140658832,14673662,37825711,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2008,74104602,34440484,141428764,15342495,38777621,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2009,74134167,34734948,142154242,16124997,39623175,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-alldata.csv
+2010,74127749,35079438,142681734,17001395,40487911,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2011,73942251,35486531,143137489,17873527,41399663,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2012,73758789,35894566,143545190,17920409,43220145,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2013,73657902,36219601,143822278,18267094,44759407,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2014,73679757,36389627,144124662,18736435,46327079,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2015,73760537,36431822,144490440,19271154,47861168,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2016,73826548,36251226,145063757,19758880,49452929,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2017,73779903,36009492,145493141,20285000,51041073,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2018,73553429,35862410,145727265,20709335,52677138,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2019,73276947,35749714,145785757,21015484,54398325,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/nc-est2020int-agesex-res.csv
+2020,73659947,35567640,145167891,21234619,55948007,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv
+2021,73020991,35590728,144668906,21371781,57447760,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv
+2022,72784697,35960105,144815642,21328460,59107400,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv
+2023,72653131,36398434,145438167,21310164,60955156,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv
+2024,72548879,36823572,146528379,21290386,62812581,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv
+2025,72021348,36843826,147225778,21076817,64617088,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv

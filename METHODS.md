@@ -11,7 +11,7 @@
 
 ## Federal spending
 
-Amounts are actual outlays from OMB Historical Tables 3.2 (by function number) and 11.3 (by program), FY2027 Budget. Each program's row and age rule is listed in `data/federal_programs.csv`.
+Amounts are actual outlays from OMB Historical Tables 3.2 (by function number) and 11.3 (by program), FY2027 Budget. Each program's row, amounts and age rule are in `data/spending.csv`.
 
 | Program | Who gets the dollars |
 |---|---|
@@ -23,7 +23,7 @@ Amounts are actual outlays from OMB Historical Tables 3.2 (by function number) a
 | Medicare (571, net of premiums), Medicaid | Spending by actual age: federal health accounts for 1977, 1987, 1996, 1999 and every second year 2002-2020, then MedPAC (Medicare) and MACPAC (Medicaid) |
 | SNAP | Benefit dollars by age, USDA. Each home's benefit is split evenly among its members. Before 1998, HHS recipient counts times 1998 benefits. USDA's groups start at 18 and 60; exact ages in its household records for 2020-2024 move the lines to 26 and 65 |
 | TANF and AFDC | Child recipients are under 26 and adults are 26 to 64 (HHS) |
-| WIC and food boxes | Infants and children are under 26; women by age (USDA, CPS). Food boxes for older people go to 65 and older |
+| WIC and food boxes | Infants and children are under 26; women by age (USDA). Food boxes for older people go to 65 and older |
 | Housing assistance (604) | Each home's benefit is split evenly among everyone living there, and every home counts equally (CPS) |
 | Federal retirement (602) | Civil service: pension dollars by age (CPS). Military: Defense Department reports from 2010, CPS before that |
 | Veterans' income benefits (701) | VA dollars by age, and SSA and VA counts of recipients 65 and older |
@@ -34,7 +34,10 @@ Amounts are actual outlays from OMB Historical Tables 3.2 (by function number) a
 
 **CPS** is the Census Bureau's Current Population Survey, March supplement. Several years are pooled because the samples are small.
 
-**Student loans are left out of every year.** The budget records revised forecasts of gains and losses, not yearly spending decisions, and they swing widely: 2022 includes $379 billion for a cancellation plan that was blocked, and $333 billion was reversed in 2023. The yearly amounts are in `by_program.csv` as "left out".
+**Two loan items are left out,** because they are financing entries and not spending decisions. Both are in `data/spending.csv` as subtractions.
+
+- **Student loans, every year.** The budget records revised forecasts of gains and losses, and they swing widely: 2022 includes $379 billion for a cancellation plan that was blocked, and $333 billion was reversed in 2023.
+- **Public housing loans, 1985.** One account jumped from $1.2 billion to $13.9 billion for a single year, which matches the administration's plan that year to pay off old construction loans. Counting it would lower the 1985 federal ratio from 15.8 to 14.6.
 
 ## Tax breaks
 
@@ -53,7 +56,7 @@ Amounts are from the Joint Committee on Taxation's (JCT) yearly reports. Each ye
 
 - **Refunds.** The child and earned income credits include the part paid as refunds. The ACA credit counts only the part not already in federal spending.
 - **Retirement is the choice that matters most.** Most of these accounts belong to people under 65, and a pre-tax contribution lowers the saver's tax bill right away. Giving the FY2025 break to current account holders would change the ratio from 6.6 to 6.0 ([earlier version of this project](https://github.com/EconChrisClarke/Government-Spending-By-Age/tree/8f258f3307dfef10774357f0c194ce37952d3ebc)).
-- **Untaxed Medicare benefits are left out of every year,** because JCT stopped counting them as a tax break in December 2015. They are in `by_program.csv` as "left out".
+- **Untaxed Medicare benefits are left out of every year,** because JCT stopped counting them as a tax break in December 2015. They are in `data/tax_expenditures.csv`, marked `left_out`.
 
 ## State and local spending
 
@@ -69,7 +72,7 @@ These cover less than half of what states and localities spend from their own mo
 
 ## Where this differs from Wharton
 
-`build.py` reproduces Wharton's published $4,317, $7,263 and $43,687 per person for FY2025 from its workbook. This project gets $4,961, $7,338 and $41,560. The main reasons:
+`build.py` reproduces Wharton's published $4,317, $7,263 and $43,687 per person for FY2025 from its workbook. This project gets $4,963, $7,337 and $41,560. The main reasons:
 
 - **Actual amounts.** Wharton scaled FY2024 education spending to FY2025, which put K-12 at $24 billion instead of $68 billion.
 - **Actual ages.** Wharton assigns some programs by eligibility, enrollment, or the age of the head of household. Its SNAP row treats everyone 60 and older as 65 and older.
@@ -79,7 +82,6 @@ These cover less than half of what states and localities spend from their own mo
 ## Limits
 
 - **JCT's figures are estimates made in advance.** It raised its pension estimates sharply in 1981 and 1983, which added about $800 per person 65 and older in 1983 with no change in policy. The 2009 market crash cut the retirement break by more than half for one year. The 1987 figures predate the Tax Reform Act. The 2021 and 2022 figures miss part of the expanded child credit, about $290 per person under 26 each year.
-- **Housing, 1985.** One account, public housing construction loans, jumped from $1.2 billion to $13.9 billion for a single year because the government paid off old loans. It is included. Without it the 1985 federal ratio would be 15.8 instead of 14.6.
 - **Housing, 2021-2022** includes pandemic rental and homeowner aid, split by the ages of people in public and subsidized housing.
 - **Medicare, 2020** includes advance payments to hospitals that were paid back in 2021 and 2022.
 - **Aging services** are not listed separately by OMB before the mid-1990s, which leaves out about $25 per person 65 and older.
@@ -90,14 +92,10 @@ These cover less than half of what states and localities spend from their own mo
 - **Calendar and fiscal years** are treated as the same. Most state fiscal years end in June and the federal year ends in September.
 - **SSA and some Education Department tables** were copied from web pages by hand because those sites block downloads by script.
 
-## Official files in `data/`
+## The data tables
 
-| Files | Source |
-|---|---|
-| `omb/` | [OMB Historical Tables](https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/) 3.2, 11.3, 12.3 and the [Public Budget Database](https://www.whitehouse.gov/omb/information-resources/budget/supplemental-materials/), outlays, FY2027 Budget |
-| `population/` | Census Bureau, by single year of age: [1977-1979](https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/) (includes armed forces overseas), [1980s](https://www2.census.gov/programs-surveys/popest/datasets/1980-1990/national/asrh/), [1990s](https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/national/), [2000s](https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/), [2010s](https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/national/asrh/), [2020-2025](https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/) |
-| `census/` | Census Bureau: [historical database](https://www2.census.gov/programs-surveys/gov-finances/datasets/historical/_IndFin_1967-2012.zip) 1977-2008, [Table 1](https://www.census.gov/programs-surveys/gov-finances/data/datasets.html) 2009-2022, item-code files 2022-2024, [pension survey](https://www.census.gov/programs-surveys/aspp.html) 2023-2025 |
-| `sheeo_college_support.xlsx` | [SHEEO State Higher Education Finance](https://shef.sheeo.org/data-downloads/), FY2025 |
-| `cms_health_by_age_2002_2020.csv` | [CMS National Health Expenditures by Age and Sex](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/age-and-sex) |
+Every row names its source table, and most have a link. In each table, `amount` or the yearly figure is a published number, a sum of published numbers, or a calculation described in its `note` or `source`. `times` is what it is multiplied by.
 
-The other files are tables copied from published reports. Each row names its source, except `wic_participants.csv` and `wic_by_age.csv` (USDA Food and Nutrition Service) and `aca_age_curve.csv` (45 CFR 147.102).
+- **How a rule becomes shares.** Ages under 26, 26 to 64, and 65 and older are added up. A band that crosses 26 or 65 is divided by years of age (Wharton). Where a row says `all`, ages 26 to 64 are the total less the other two.
+- **The original files** (OMB, Census, CMS and SHEEO workbooks) and the longer code that read them are in the [previous version](https://github.com/EconChrisClarke/Government-Spending-By-Age/tree/e29dbc3951b545a4edbbc71a106c206766e377e7), which gives the same results to within $2 per person, except for 1985 housing.
+- **Population** is the Census Bureau's estimate by single year of age, added up. 1977-1979 includes armed forces overseas.
