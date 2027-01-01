@@ -2,7 +2,7 @@
 
 ## Rules
 
-1. Every number stays in its own year, in that year's dollars.
+1. Every number stays in its own year, in that year's dollars. Only the columns named `2024_dollars` are adjusted for inflation.
 2. Each program's dollars are split by the share going to each age group, then divided by everyone in the group (Census population, July 1).
 3. Shares are recomputed for each year. Years between two sources are a straight line. Before the first source and after the last, the nearest one is held.
 4. Dollars are split by who receives the money or care, not by who counts as enrolled.
@@ -69,6 +69,10 @@ Amounts are from the Joint Committee on Taxation's (JCT) yearly reports. Each ye
 | Cash welfare | State money in AFDC and TANF (HHS, CRS) | Same as federal |
 
 These cover less than half of what states and localities spend from their own money. State unemployment benefits are already in the federal budget.
+
+## All three together, adjusted for inflation
+
+The `all_three` columns add federal spending, federal tax breaks, and state and local spending from their own money. They end in 2024 with the state and local data. The `2024_dollars` columns multiply each year by the 2024 PCE price index over that year's index (Bureau of Economic Analysis, yearly averages, [FRED series PCEPI](https://fred.stlouisfed.org/series/PCEPI)). Calendar-year prices are used for fiscal years. Fiscal-year prices would change no year by more than 2%.
 
 ## Where this differs from Wharton
 

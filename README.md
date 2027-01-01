@@ -9,10 +9,11 @@ This extends the Penn Wharton Budget Model's [How Federal Spending is Distribute
 | # | Chart | Live page | Files |
 |---|---|---|---|
 | 1 | Federal spending per senior is 8 times that per young person, down from 16 in 1987 | [senior-vs-young-spending-ratio.html](https://econchrisclarke.github.io/Government-Spending-By-Age/senior-vs-young-spending-ratio.html) | [config](charts/senior-vs-young-spending-ratio.json) |
+| 2 | Government spends $53,000 a year per senior and $17,000 per person under 26 | [government-spending-per-senior-and-young-person.html](https://econchrisclarke.github.io/Government-Spending-By-Age/government-spending-per-senior-and-young-person.html) | [config](charts/government-spending-per-senior-and-young-person.json) |
 
 ## Results
 
-Dollars per person, not adjusted for inflation. Every year is in [`results/per_person.csv`](results/per_person.csv). Every program's amount and age shares are in [`results/by_program.csv`](results/by_program.csv).
+Dollars per person, not adjusted for inflation except in the last table. Every year is in [`results/per_person.csv`](results/per_person.csv). Every program's amount and age shares are in [`results/by_program.csv`](results/by_program.csv).
 
 **Federal spending**
 
@@ -46,6 +47,16 @@ Dollars per person, not adjusted for inflation. Every year is in [`results/per_p
 | 2010 | $8,662 | $5,682 | $30,755 | 3.5 |
 | 2024 | $14,723 | $8,551 | $44,743 | 3.0 |
 
+**All three together, in 2024 dollars** (through 2024, adjusted with the PCE price index)
+
+| Year | Under 26 | 26 to 64 | 65 and older | 65+ to under 26 |
+|---|---|---|---|---|
+| 1977 | $4,843 | $3,933 | $20,690 | 4.3 |
+| 1990 | $6,899 | $3,809 | $30,645 | 4.4 |
+| 2000 | $10,146 | $5,027 | $38,376 | 3.8 |
+| 2010 | $13,685 | $8,580 | $46,929 | 3.4 |
+| 2024 | $17,161 | $9,794 | $52,660 | 3.1 |
+
 Only programs with a clear age group are counted. Defense, roads, police and similar spending benefit all ages and are left out, as in Wharton.
 
 ## Run it
@@ -66,6 +77,7 @@ It takes a few seconds, rebuilds both results files, and stops with an error if 
 | [`data/ages.csv`](data/ages.csv) | Ages of the people who get the money, from published tables |
 | [`data/survey.csv`](data/survey.csv) | The same, from public survey records. `survey.py` rebuilds it |
 | [`data/population.csv`](data/population.csv) | People by age, July 1 |
+| [`data/pce.csv`](data/pce.csv) | PCE price index, yearly average |
 | [`originals/`](originals) | The official OMB, Census, CMS and SHEEO files, as downloaded |
 | [`extract.py`](extract.py) | Reads `originals/` and rebuilds every number in `data/` that comes from them |
 

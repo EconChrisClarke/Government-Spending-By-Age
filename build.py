@@ -1,5 +1,5 @@
 """Government spending per person by age (under 26, 26-64, 65 and older), 1977-2025, in each year's own dollars.
-Run: python3 build.py      Reads five tables in data/, writes results/by_program.csv and results/per_person.csv. METHODS.md explains each choice.
+Run: python3 build.py      Reads six tables in data/, writes results/by_program.csv and results/per_person.csv. METHODS.md explains each choice.
 
 Each amount in spending.csv and tax_expenditures.csv has an age rule. The rule's shares come from the ages of the people who get the money, in
 ages.csv and survey.csv. Dollars times share, divided by the number of people in the group, is the answer."""
@@ -59,7 +59,7 @@ for r in SPENDING:
 for r in read("tax_expenditures.csv"):
     if r["age_rule"] != "left_out": add(int(r["fiscal_year"]), "tax break", r["provision"], r["age_rule"], float(r["billions"]))
 
-# 4. Dollars per person, and three measures: federal, federal plus tax breaks, and federal plus state and local (through 2024)
+# 4. Dollars per person: federal, federal plus tax breaks, federal plus state and local, and all three together (state and local end in 2024)
 (HERE / "results").mkdir(exist_ok=True); SUM = {}
 def write(name, head, rows):
     with open(HERE / "results" / name, "w", newline="") as f: csv.writer(f).writerows([head, *rows])
@@ -69,14 +69,16 @@ for (y, part, program, rule), pieces in sorted(DOLLARS.items()):
     SUM[y, part] = [a + b for a, b in zip(SUM.get((y, part), (0, 0, 0)), person)]
     if sum(pieces): programs.append([y, part, program, round(sum(pieces), 3), *(round(s, 4) for s in shares), *map(round, person)])
 write("by_program.csv", ["year", "part", "program", "billions", *("share_" + g for g in GROUPS), *("per_person_" + g for g in GROUPS)], programs)
-table = []
+MEASURES = {"federal": (), "federal_tax": ("tax break",), "federal_state_local": ("state and local",), "all_three": ("tax break", "state and local")}
+PRICES = {int(r["year"]): float(r["index_2017_is_100"]) for r in read("pce.csv")}; table = []
 for y in YEARS:
     table.append([y, *GROUP[y]])
-    for part in (None, "tax break", "state and local"):
-        v = [a + b for a, b in zip(SUM[y, "federal"], SUM.get((y, part), (0, 0, 0)))]
-        table[-1] += [""] * 4 if part == "state and local" and y == 2025 else [*map(round, v), round(v[2] / v[0], 2)]
-measures = ("federal", "federal_tax", "federal_state_local")
-write("per_person.csv", ["year", *("population_" + g for g in GROUPS), *(f"{m}_{g}" for m in measures for g in (*GROUPS, "ratio"))], table)
+    for parts in MEASURES.values():
+        v = [sum(x) for x in zip(SUM[y, "federal"], *(SUM.get((y, p), (0, 0, 0)) for p in parts))]; known = y < 2025 or "state and local" not in parts
+        table[-1] += [*map(round, v), round(v[2] / v[0], 2)] if known else [""] * 4
+    table[-1] += [round(x * PRICES[2024] / PRICES[y]) for x in v] if known else [""] * 3        # the last measure, all three, in 2024 dollars
+write("per_person.csv", ["year", *("population_" + g for g in GROUPS), *(f"{m}_{g}" for m in MEASURES for g in (*GROUPS, "ratio")),
+                         *("all_three_2024_dollars_" + g for g in GROUPS)], table)
 
 # 5. Check: Penn Wharton's published dollars per person, from its own workbook (copyrighted, so downloaded and not stored here)
 path = HERE / "data/wharton.xlsx"
