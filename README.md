@@ -4,6 +4,12 @@ How much does government spend per person on people under 26, people 26 to 64, a
 
 This extends the Penn Wharton Budget Model's [How Federal Spending is Distributed by Age](https://budgetmodel.wharton.upenn.edu/p/2026-04-01-how-federal-spending-is-distributed-by-age-group-in-fy2025/) (April 1, 2026), using its method and age groups.
 
+**Live pages** (GitHub Pages, `https://econchrisclarke.github.io/Government-Spending-By-Age/`):
+
+| # | Chart | Live page | Files |
+|---|---|---|---|
+| 1 | Federal spending per senior is 8 times that per young person, down from 16 in 1987 | [senior-vs-young-spending-ratio.html](https://econchrisclarke.github.io/Government-Spending-By-Age/senior-vs-young-spending-ratio.html) | [config](charts/senior-vs-young-spending-ratio.json) |
+
 ## Results
 
 Dollars per person, not adjusted for inflation. Every year is in [`results/per_person.csv`](results/per_person.csv). Every program's amount and age shares are in [`results/by_program.csv`](results/by_program.csv).
