@@ -1046,7 +1046,7 @@ let FITS = [], FITNOTE = '';
    restores what the chart was built for rather than a generic default. */
 let SHOWFIT = false, FITMODE = true;
 function fitPossible(){
-  if(CHART.type === 'column' || CHART.type === 'bar') return false;
+  if(CHART.type === 'column' || CHART.type === 'bar' || stackable()) return false;
   let n = 0;
   CHART.series.forEach(se => { n += (se.data || []).length; });
   return n >= 3;
@@ -1178,6 +1178,22 @@ function labelColour(col, hi){ return hi===false ? T.muted : col; }
    the dropdowns. Whatever is on screen is what exports, so a reader of the PNG
    sees the same axis the chart was checked on. */
 let SX = 'linear', SY = 'linear';
+/* An area chart with `stacked: true` piles its series up over time. The Stacked
+   box unpiles them into plain lines, because only the bottom band of a stack
+   sits on a flat base and can be read precisely. A log, root or index axis has
+   no meaning for a pile, so choosing one unstacks. */
+let STACKED = false;
+function stackable(){ return CHART.type === 'area' && !!CHART.stacked; }
+function stacking(){ return stackable() && STACKED && SY === 'linear'; }
+/* [{x, lo, hi, v}] for each series, bottom first. Every series has the same x
+   values (build_chart.py checks), so position i is the same year in all. */
+function stackBands(S){
+  const top = [];
+  return S.map(se => se.data.map((d,i) => {
+    const lo = top[i] || 0; top[i] = lo + (+d[1]);
+    return {x:d[0], lo:lo, hi:top[i], v:+d[1]};
+  }));
+}
 let SMOOTH = 1, SMOOTH_LABEL = '';
 
 /* How often the series is observed, read off the median gap between x values.
@@ -1364,7 +1380,7 @@ function headerLayout(ctx, W, P){
     h += T.szSub*hz*1.05 + sLines.length*sLH - (sLH - T.szSub*hz*0.30);
   }
 
-  let mode = 'none', rightPad = T.gap*s;
+  let mode = 'none', rightPad = T.gap*s, oneLine = false;
   if(isCat || CHART.type==='scatter'){
     mode = S.length>1 ? 'legend' : 'none';
   } else {
@@ -1375,7 +1391,18 @@ function headerLayout(ctx, W, P){
       const txt = S.length>1 ? se.name : fmt(last[1]);
       need = Math.max(need, ctx.measureText(txt).width + T.gap*s*1.5);
     });
-    if(S.length>4 || need > innerW*0.26) mode = S.length>1 ? 'legend' : 'float';
+    /* Bands are labelled in the order they are stacked, so more of them stay
+       readable than lines that cross. */
+    if(stacking()){
+      /* name and value on one line where there is room, so thin bands can sit
+         close together */
+      let wide = 0;
+      S.forEach(se => { ctx.font = '700 ' + (T.szLabel*s) + 'px ' + T.fBody;
+        const w = ctx.measureText(se.name + '  ').width; ctx.font = '500 ' + (T.szAxis*s) + 'px ' + T.fBody;
+        wide = Math.max(wide, w + ctx.measureText(fmt(se.data[se.data.length-1][1])).width + T.gap*s*1.5); });
+      if(wide <= innerW*0.26){ oneLine = true; need = wide; }
+    }
+    if(S.length > (stacking() ? 7 : 4) || need > innerW*(stacking() ? 0.38 : 0.26)) mode = S.length>1 ? 'legend' : 'float';
     else { mode = 'end'; rightPad = need; }
   }
 
@@ -1397,7 +1424,7 @@ function headerLayout(ctx, W, P){
   }
 
   return {L:L, R:R, innerW:innerW, hLines:hLines, hLH:hLH, sLines:sLines, sLH:sLH,
-          headerH:h, mode:mode, rightPad:rightPad, legend:legend};
+          headerH:h, mode:mode, rightPad:rightPad, legend:legend, oneLine:oneLine};
 }
 
 
@@ -1485,6 +1512,9 @@ function draw(ctx, W, H, P, opts){
       S.forEach(se=>{ const v=+se.data[i]||0; if(v>=0) pos+=v; else neg+=v; });
       vals.push(pos,neg);
     }
+  } else if(stacking()){
+    vals.push(0);
+    stackBands(S).forEach(b => b.forEach(q => vals.push(q.hi)));
   } else {
     S.forEach(se=> se.data.forEach(d => vals.push(isCat ? +d : +d[1])));
   }
@@ -1787,12 +1817,32 @@ function draw(ctx, W, H, P, opts){
     });
   } else {
     const endLabels = [];
-    S.forEach((se,si)=>{
+    const bands = stacking() ? stackBands(S) : null;
+    if(bands) S.forEach((se,si)=>{
+      const hi = isHi(se.name, si), col = emphasise(seriesColor(si,se), hi, true), b = bands[si];
+      ctx.fillStyle = col;
+      ctx.beginPath();
+      b.forEach((q,i)=> i ? ctx.lineTo(X(q.x), Y(q.hi)) : ctx.moveTo(X(q.x), Y(q.hi)));
+      for(let i=b.length-1;i>=0;i--) ctx.lineTo(X(b[i].x), Y(b[i].lo));
+      ctx.closePath(); ctx.fill();
+      /* a hairline of background between bands, so neighbours never merge */
+      ctx.strokeStyle = T.bg; ctx.lineWidth = Math.max(1, s*1.2); ctx.lineJoin = 'round';
+      ctx.beginPath();
+      b.forEach((q,i)=> i ? ctx.lineTo(X(q.x), Y(q.hi)) : ctx.moveTo(X(q.x), Y(q.hi)));
+      ctx.stroke();
+      const e = b[b.length-1], mid = Y((e.lo+e.hi)/2);
+      if(wantEndLabels) endLabels.push({x:X(e.x), y:mid, y0:mid, name:se.name, val:fmt(e.v),
+        color:labelColour(mix(col, '#111827', 0.30), hi)});       // light fills need a darker label
+      PATHS.push(b.map(q=>[X(q.x), Y(q.hi)]));
+      b.forEach(q=> HIT.push({x:X(q.x), y:Y((q.lo+q.hi)/2), v:q.v, cat:q.x, key:se.name,
+        label:se.name, color:col}));
+    });
+    else S.forEach((se,si)=>{
       const hi = isHi(se.name, si);
       const col = emphasise(seriesColor(si,se), hi, true);
       const labCol = labelColour(col, hi);
       const pts = se.data.map(d=>[X(d[0]), Y(d[1])]);
-      if(CHART.type==='area'){
+      if(CHART.type==='area' && !stackable()){
         const base = Y(Math.max(vMin,0));
         ctx.globalAlpha=.13; ctx.fillStyle=col;
         ctx.beginPath(); ctx.moveTo(pts[0][0], base);
@@ -1835,9 +1885,22 @@ function draw(ctx, W, H, P, opts){
        inside the plot, and accept a small offset from the line — a label that
        is 8px off its endpoint is fine; two labels on top of each other are not. */
     if(endLabels.length){
-      const twoLine = S.length > 1;
+      const twoLine = S.length > 1 && !HL.oneLine;
       const blockH = twoLine ? T.szLabel*s*1.10 + T.szAxis*s*1.18 : T.szLabel*s*1.15;
       endLabels.sort((a,b)=>a.y-b.y);
+      if(bands){
+        /* Crowded band labels spread up and down from their shared middle, so
+           each stays as near its own band as it can. */
+        let groups = endLabels.map(l => ({at:l.y, n:1, ls:[l]}));
+        for(let i=1;i<groups.length;){
+          const a = groups[i-1], b = groups[i];
+          if(b.at - a.at < blockH*(a.n+b.n)/2 - 1e-6){
+            a.at = (a.at*a.n + b.at*b.n)/(a.n+b.n); a.n += b.n; a.ls = a.ls.concat(b.ls);
+            groups.splice(i,1); i = Math.max(1, i-1);
+          } else i++;
+        }
+        groups.forEach(g => g.ls.forEach((l,k) => { l.y = g.at + (k-(g.n-1)/2)*blockH; }));
+      }
       for(let i=1;i<endLabels.length;i++){
         if(endLabels[i].y - endLabels[i-1].y < blockH)
           endLabels[i].y = endLabels[i-1].y + blockH;
@@ -1854,13 +1917,19 @@ function draw(ctx, W, H, P, opts){
           ctx.strokeStyle = mix(l.color, '#FFFFFF', 0.55);
           ctx.lineWidth = Math.max(1, s*0.9);
           ctx.beginPath();
-          ctx.moveTo(l.x + T.dotR*s*0.9, l.y0);
+          ctx.moveTo(l.x + (bands ? T.gap*s*0.15 : T.dotR*s*0.9), l.y0);
           ctx.lineTo(lx - T.gap*s*0.35, l.y);
           ctx.stroke();
         }
         ctx.font = '700 ' + (T.szLabel*s) + 'px ' + T.fBody;
         ctx.fillStyle = l.color;
-        ctx.fillText(twoLine ? l.name : l.val, lx, l.y + T.szLabel*s*0.36);
+        ctx.fillText(twoLine || HL.oneLine ? l.name : l.val, lx, l.y + T.szLabel*s*0.36);
+        if(HL.oneLine){
+          const nx = lx + ctx.measureText(l.name + '  ').width;
+          ctx.font = '500 ' + (T.szAxis*s) + 'px ' + T.fBody;
+          ctx.fillStyle = T.muted;
+          ctx.fillText(l.val, nx, l.y + T.szLabel*s*0.36);
+        }
         if(twoLine){
           ctx.font = '500 ' + (T.szAxis*s) + 'px ' + T.fBody;
           ctx.fillStyle = T.muted;
@@ -1932,7 +2001,9 @@ function draw(ctx, W, H, P, opts){
     return S.length===1 ? emphasise(seriesColor(0, S[0]), isHi(S[0].name, 0), true) : T.ink;
   }
 
-  (CHART.annotations||[]).map(a => isIdx ? indexNote(a) : a).filter(Boolean).forEach(a=>{
+  /* A note on a stack is placed by the height of the whole pile, so it goes when
+     the pile is taken apart or a band is switched off. */
+  (stackable() && (!stacking() || HIDDEN.size) ? [] : CHART.annotations||[]).map(a => isIdx ? indexNote(a) : a).filter(Boolean).forEach(a=>{
     const ax = isCat ? X(CHART.categories.indexOf(a.x)) : X(a.x);
     const ay = Y(a.y);
     if(!isFinite(ax) || ax < pL-2 || ax > pR+2) return;   // outside the x window
@@ -2394,7 +2465,7 @@ function tooltip(e){
     const nx = CHART.xFormat ? xfmt(best.xv) : (Math.round(best.xv*100)/100);
     lbl = (best.pt ? best.pt + '   ' : '') + nx + ', ' + fmt(best.v);
   } else {
-    lbl = xlabel(xval(best.cat), 0) + '   ' + fmt(best.v);
+    lbl = xlabel(xval(best.cat), 0) + '   ' + (best.label ? best.label + '   ' : '') + fmt(best.v);
   }
   ctx.font='600 ' + (T.szLabel*s) + 'px ' + T.fBody;
   const bw = ctx.measureText(lbl).width + 16*s, bh = T.szLabel*s*2.1;
@@ -2590,6 +2661,8 @@ function buildAxes(){
                             : '<span class="ctllab">Y scale</span>';
   parts.push('<span class="ctlpair">' + yLab
     + sel('axsy', SCALE_LABELS.concat(indexable() ? [['Index (base = 100)','index']] : []), SY) + '</span>');
+  if(stackable()) parts.push('<label class="ctlcheck"><input type="checkbox" id="axstack"'
+    + (stacking() ? ' checked' : '') + '> Stacked</label>');
   if(indexable()) parts.push('<span id="axbwrap" hidden><span class="ctllab">'
     + (CHART.xType === 'year' ? 'Base year' : 'Base') + '</span> <select id="axbase"></select></span>');
   if(fitPossible())
@@ -2609,10 +2682,18 @@ function buildAxes(){
     try { render(); }
     catch(err){ undo(); render(); warn.textContent = String(err.message || err); }
   }
-  const sy = document.getElementById('axsy');
+  const sy = document.getElementById('axsy'), st = document.getElementById('axstack');
   if(sy) sy.addEventListener('change', function(){
-    const prev = SY;
-    attempt(()=>{ SY = sy.value; }, ()=>{ SY = prev; sy.value = prev; });
+    const prev = SY, was = STACKED;
+    attempt(()=>{ SY = sy.value; if(SY !== 'linear') STACKED = false; },
+            ()=>{ SY = prev; STACKED = was; sy.value = prev; });
+    if(st) st.checked = stacking();
+  });
+  if(st) st.addEventListener('change', function(){
+    STACKED = st.checked;
+    if(STACKED){ SY = 'linear'; sy.value = 'linear'; }
+    warn.textContent = '';
+    render();
   });
   const ab = document.getElementById('axbase');
   if(ab) ab.addEventListener('change', function(){ INDEX_BASE = ab.value; render(); });
@@ -2813,6 +2894,7 @@ function boot(){
   cv.style.cursor = 'pointer';
   SX = CHART.xScale || 'linear';
   SY = CHART.yScale || 'linear';
+  STACKED = stackable();
   INDEX_BASE = CHART.indexBase === undefined ? null : CHART.indexBase;
   SHOWFIT = !!CHART.fit;
   FITMODE = CHART.fit === 'series' ? 'series' : true;

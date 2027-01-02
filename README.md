@@ -10,6 +10,8 @@ This extends the Penn Wharton Budget Model's [How Federal Spending is Distribute
 |---|---|---|---|
 | 1 | Federal spending per senior is 8 times that per young person, down from 16 in 1987 | [senior-vs-young-spending-ratio.html](https://econchrisclarke.github.io/Government-Spending-By-Age/senior-vs-young-spending-ratio.html) | [config](charts/senior-vs-young-spending-ratio.json) |
 | 2 | Government spends $53,000 a year per senior and $17,000 per person under 26 | [government-spending-per-senior-and-young-person.html](https://econchrisclarke.github.io/Government-Spending-By-Age/government-spending-per-senior-and-young-person.html) | [config](charts/government-spending-per-senior-and-young-person.json) |
+| 3 | Schools drove nearly half the growth in spending on young people since 1977 | [spending-on-young-people-by-program.html](https://econchrisclarke.github.io/Government-Spending-By-Age/spending-on-young-people-by-program.html) | [config](charts/spending-on-young-people-by-program.json) |
+| 4 | Social Security and Medicare drove over half the growth in spending on seniors | [spending-on-seniors-by-program.html](https://econchrisclarke.github.io/Government-Spending-By-Age/spending-on-seniors-by-program.html) | [config](charts/spending-on-seniors-by-program.json) |
 
 ## Results
 
@@ -80,6 +82,7 @@ It takes a few seconds, rebuilds both results files, and stops with an error if 
 | [`data/pce.csv`](data/pce.csv) | PCE price index, yearly average |
 | [`originals/`](originals) | The official OMB, Census, CMS and SHEEO files, as downloaded |
 | [`extract.py`](extract.py) | Reads `originals/` and rebuilds every number in `data/` that comes from them |
+| [`charts/make.py`](charts/make.py) | Writes the numbers and settings for each chart from `results/`, including which programs go in each group |
 
 To rebuild the data tables from the official files first:
 
