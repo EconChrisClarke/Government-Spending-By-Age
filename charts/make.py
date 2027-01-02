@@ -24,8 +24,8 @@ def programs(group, rules):                                          # dollars p
     for r in PROGRAMS:
         if r["year"] != "2025":
             name = next((n for n, (_, words) in rules.items() if any(w in r["program"] for w in words)), list(rules)[-1])
-            out[name][int(r["year"])] += int(r["per_person_" + group]) * PRICES["2024"] / PRICES[r["year"]]
-    return [{"name": n, "color": rules[n][0], "data": [[y, round(v)] for y, v in d.items()]} for n, d in out.items()]
+            out[name][int(r["year"])] += float(r["per_person_" + group]) * PRICES["2024"] / PRICES[r["year"]]
+    return [{"name": n, "color": rules[n][0], "data": [[y, round(v, 2)] for y, v in d.items()]} for n, d in out.items()]
 
 chart("senior-vs-young-spending-ratio", "line", "Federal spending per senior is 8 times that per young person, down from 16 in 1987",
       "Spending per person 65 and older, divided by spending per person under 26",
@@ -36,7 +36,7 @@ chart("government-spending-per-senior-and-young-person", "line", "Government spe
       f"Adjusted for inflation with the PCE price index. {LEFT_OUT} Retirement tax breaks count as going to seniors. {METHOD}",
       [total("65 and older", "all_three_2024_dollars_65_plus"), total("Under 26", "all_three_2024_dollars_under_26")])
 chart("spending-on-young-people-by-program", "area", "Schools drove nearly half the growth in spending on young people since 1977", f"{PARTS}, per person under 26, 2024 dollars",
-      f"Adjusted for inflation with the PCE price index. Child credit and EITC include refunds, but miss part of the 2021-22 child credit expansion. Stimulus checks are left out. {METHOD}",
+      f"Adjusted for inflation with the PCE price index. Child credit and EITC include refunds. Stimulus checks are left out. {METHOD}",
       programs("under_26", {"K-12 schools": ("#1B3A5C", ["K-12"]), "Medicaid and CHIP": ("#2E8B7A", ["Medicaid", "CHIP"]),
                             "Child credit, EITC": ("#C71E1D", ["Child tax credit", "arned income"]), "College": ("#E8A33D", ["College", "Tuition credits", "cholarship"]),
                             "Food aid": ("#7C4A8D", ["SNAP", "School meals", "WIC"]), "Everything else": ("#9AA1AC", [])}), stacked=True)

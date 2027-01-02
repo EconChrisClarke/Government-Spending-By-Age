@@ -41,7 +41,7 @@ Amounts are actual outlays from OMB Historical Tables 3.2 (by function number) a
 
 ## Tax breaks
 
-Amounts are from the Joint Committee on Taxation's (JCT) yearly reports. Each year uses the report whose first year is that fiscal year. There is none for 1985, 2010, 2013 and 2021, so those use the second year of the report before. Every line, with its report and link, is in `data/tax_expenditures.csv`.
+Amounts are from the Joint Committee on Taxation's (JCT) yearly reports. Each year uses the report whose first year is that fiscal year. There is none for 1985, 2010, 2013 and 2021, so those use the second year of the report before. The child credit in 2021 also adds what Treasury paid (see below). Every line, with its report and link, is in `data/tax_expenditures.csv`.
 
 | Tax break | Who gets it |
 |---|---|
@@ -57,6 +57,14 @@ Amounts are from the Joint Committee on Taxation's (JCT) yearly reports. Each ye
 - **Refunds.** The child and earned income credits include the part paid as refunds. The ACA credit counts only the part not already in federal spending.
 - **Retirement is the choice that matters most.** Most of these accounts belong to people under 65, and a pre-tax contribution lowers the saver's tax bill right away. Giving the FY2025 break to current account holders would change the ratio from 6.6 to 6.0 ([earlier version of this project](https://github.com/EconChrisClarke/Government-Spending-By-Age/tree/8f258f3307dfef10774357f0c194ce37952d3ebc)).
 - **Untaxed Medicare benefits are left out of every year,** because JCT stopped counting them as a tax break in December 2015. They are in `data/tax_expenditures.csv`, marked `left_out`.
+
+### The 2021 child credit: Treasury's payments added to JCT's estimate
+
+**This is the one tax break that does not come from JCT alone.** The American Rescue Plan Act, signed on March 11, 2021, raised the child credit for 2021 and paid half of it in advance, as monthly checks from July to December 2021.
+
+- **Fiscal year 2021 is $160.9 billion: JCT's $115.4 billion plus $45.5 billion that Treasury paid from July to September 2021.** JCT published no estimate for 2021. The $115.4 billion is a forecast from [JCX-23-20](https://www.jct.gov/publications/2020/jcx-23-20/), which covers laws enacted through September 30, 2020 (page 1), so the checks are not in it. The payments are from [Treasury's October 2021 table](https://home.treasury.gov/system/files/131/Advance-CTC-Payments-Disbursed-October-2021-by-State-10142021.pdf): $61.019 billion through October, less $15.489 billion paid in October. They are on their own row in `data/tax_expenditures.csv`.
+- **Fiscal year 2022 is JCT's $184.7 billion, unchanged.** [JCX-22-22](https://www.jct.gov/publications/2022/jcx-22-22/) covers laws through August 16, 2022 (page 1), so it includes the expansion. It is a forecast, but actual returns come close: $124.6 billion claimed on 2021 returns ([IRS Statistics of Income, Table 3.3, 2021](https://www.irs.gov/pub/irs-soi/21in33ar.xls), nonrefundable $8.7 billion plus refundable $115.9 billion), plus $48.1 billion in checks from October to December 2021, is $172.7 billion. The checks total $93.6 billion ([IRS, Table 1](https://www.irs.gov/pub/irs-soi/21in01actc.xls)), less the $45.5 billion above.
+- **Why not use the budget's refund line for both years?** The budget (OMB, "Payment Where Child Tax Credit Exceeds Liability for Tax") shows $79.0 billion in 2021 and $131.4 billion in 2022, against JCT's $45.9 billion and $105.3 billion. The two are not measured the same way, and they differ in every year: in 2019 the budget shows $28.9 billion and JCT $46.2 billion. Swapping one for the other would mix definitions. The budget figures also appear to count whole checks, including the part that replaced a tax cut, which JCT's other line already holds.
 
 ## State and local spending
 
@@ -86,14 +94,6 @@ The `all_three` columns add federal spending, federal tax breaks, and state and 
 ## Limits
 
 - **JCT's figures are estimates made in advance.** It raised its pension estimates sharply in 1981 and 1983, which added about $800 per person 65 and older in 1983 with no change in policy. The 2009 market crash cut the retirement break by more than half for one year. The 1987 figures predate the Tax Reform Act.
-- **The expanded child credit of 2021 is undercounted in 2021 and 2022.** JCT published no estimates for 2021. The 2021 figure is a forecast in [JCX-23-20](https://www.jct.gov/publications/2020/jcx-23-20/), which covers laws enacted through September 30, 2020 (page 1), and the expansion became law on March 11, 2021. The 2022 figure is from [JCX-22-22](https://www.jct.gov/publications/2022/jcx-22-22/), which does include the expansion but rests on a March 2022 forecast (page 1). Its footnote 5 says it gives estimates only for 2022 to 2026. The refunds paid can be checked against the budget's record of outlays (OMB Public Budget Database, "Payment Where Child Tax Credit Exceeds Liability for Tax"):
-
-  | Fiscal year | JCT refunds, Table 1 footnote 4 | Refunds paid, OMB | Missing per person under 26 |
-  |---|---|---|---|
-  | 2021 | $45.9 billion (JCX-23-20, page 35) | $79.0 billion | $304 |
-  | 2022 | $105.3 billion (JCX-22-22, page 43) | $131.4 billion | $240 |
-
-  JCT's figures are still used in both years.
 - **Housing, 2021-2022** includes pandemic rental and homeowner aid, split by the ages of people in public and subsidized housing.
 - **Medicare, 2020** includes advance payments to hospitals that were paid back in 2021 and 2022.
 - **Aging services** are not listed separately by OMB before the mid-1990s, which leaves out about $25 per person 65 and older.

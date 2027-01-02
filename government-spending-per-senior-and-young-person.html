@@ -494,7 +494,7 @@ const CHART = {
         ],
         [
           2021,
-          16321.0
+          16797.0
         ],
         [
           2022,
@@ -986,6 +986,11 @@ function stackable(){ return CHART.type === 'area' && !!CHART.stacked; }
 function stacking(){ return stackable() && STACKED && SY === 'linear'; }
 /* [{x, lo, hi, v}] for each series, bottom first. Every series has the same x
    values (build_chart.py checks), so position i is the same year in all. */
+function stackTotal(S){                                   // [{x, v}]: the top of the pile
+  const b = stackBands(S);
+  return b.length ? b[b.length-1].map(q => ({x:q.x, v:q.hi})) : [];
+}
+function totalName(){ return HIDDEN.size ? 'Total shown' : 'Total'; }
 function stackBands(S){
   const top = [];
   return S.map(se => se.data.map((d,i) => {
@@ -1348,6 +1353,7 @@ function draw(ctx, W, H, P, opts){
   } else if(stacking()){
     vals.push(0);
     stackBands(S).forEach(b => b.forEach(q => vals.push(q.hi)));
+    if(HL.mode === 'legend') vals.push(Math.max.apply(null, vals)*1.04);      // room for the total above its line
   } else {
     S.forEach(se=> se.data.forEach(d => vals.push(isCat ? +d : +d[1])));
   }
@@ -1668,9 +1674,24 @@ function draw(ctx, W, H, P, opts){
         color:labelColour(mix(col, '#111827', 0.30), hi)});       // light fills need a darker label
       PATHS.push(b.map(q=>[X(q.x), Y(q.hi)]));
       b.forEach(q=> HIT.push({x:X(q.x), y:Y((q.lo+q.hi)/2), v:q.v, cat:q.x, key:se.name,
-        label:se.name, color:col}));
+        label:se.name, total:true, color:col}));
     });
-    else S.forEach((se,si)=>{
+    if(bands && S.length > 1){
+      /* The total: a solid line along the top, with its own label and hover. */
+      const tot = stackTotal(S), e = tot[tot.length-1];
+      ctx.strokeStyle = T.ink; ctx.lineWidth = T.lineW*s*0.85; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      ctx.beginPath();
+      tot.forEach((q,i)=> i ? ctx.lineTo(X(q.x), Y(q.v)) : ctx.moveTo(X(q.x), Y(q.v)));
+      ctx.stroke();
+      if(wantEndLabels) endLabels.push({x:X(e.x), y:Y(e.v), y0:Y(e.v), name:totalName(), val:fmt(e.v), color:T.ink});
+      else {
+        ctx.font = '700 ' + (T.szLabel*s) + 'px ' + T.fBody; ctx.fillStyle = T.ink; ctx.textAlign = 'right';
+        const top = Math.min.apply(null, tot.slice(-Math.ceil(tot.length*0.4)).map(q => Y(q.v)));
+        ctx.fillText(totalName() + '  ' + fmt(e.v), pR, top - T.gap*s*0.9); ctx.textAlign = 'left';
+      }
+      tot.forEach(q => HIT.push({x:X(q.x), y:Y(q.v), v:q.v, cat:q.x, label:totalName(), color:T.ink}));
+    }
+    if(!bands) S.forEach((se,si)=>{
       const hi = isHi(se.name, si);
       const col = emphasise(seriesColor(si,se), hi, true);
       const labCol = labelColour(col, hi);
@@ -2302,13 +2323,20 @@ function tooltip(e){
     lbl = xlabel(xval(best.cat), 0) + '   ' + (best.label ? best.label + '   ' : '') + fmt(best.v);
   }
   ctx.font='600 ' + (T.szLabel*s) + 'px ' + T.fBody;
-  const bw = ctx.measureText(lbl).width + 16*s, bh = T.szLabel*s*2.1;
+  let lbl2 = '';                                           // over a band of a stack, the year's total as well
+  if(best.total){
+    const q = stackTotal(activeSeries()).filter(q => String(q.x) === String(best.cat))[0];
+    if(q) lbl2 = totalName() + '   ' + fmt(q.v);
+  }
+  const bw = Math.max(ctx.measureText(lbl).width, ctx.measureText(lbl2).width) + 16*s;
+  const bh = T.szLabel*s*(lbl2 ? 3.5 : 2.1);
   const bx = Math.min(Math.max(best.x-bw/2, geom.pL), geom.pR-bw);
   let by = best.y - bh - 12*s; if(by < geom.pT) by = best.y + 12*s;
   ctx.fillStyle='rgba(17,24,39,.93)';
   ctx.beginPath(); ctx.roundRect(bx,by,bw,bh,5*s); ctx.fill();
   ctx.fillStyle='#fff'; ctx.textAlign='left';
-  ctx.fillText(lbl, bx+8*s, by+bh*0.65);
+  ctx.fillText(lbl, bx+8*s, by + T.szLabel*s*1.365);
+  if(lbl2) ctx.fillText(lbl2, bx+8*s, by + T.szLabel*s*2.765);
   ctx.restore();
 }
 
@@ -2646,7 +2674,10 @@ function chartData(){
         rows.push([d[0], d[1], (d.length>2?d[2]:''), se.name||''].join('\t'))));
     } else {
       const unit = indexed() ? ' (index, ' + xlabel(xval(indexBase()), 0) + ' = 100)' : '';
-      rows.push([xlab].concat(S.map(s=>(s.name||'Value') + unit)).join('\t'));
+      const totals = {};
+      if(stacking() && S.length > 1) stackTotal(S).forEach(q => { totals[String(q.x)] = q.v; });
+      const hasTot = Object.keys(totals).length > 0;
+      rows.push([xlab].concat(S.map(s=>(s.name||'Value') + unit), hasTot ? [totalName()] : []).join('\t'));
       const keys = [];
       S.forEach(se=>se.data.forEach(d=>{ if(keys.indexOf(String(d[0]))<0) keys.push(String(d[0])); }));
       keys.sort((a,b)=>xval(a)-xval(b));
@@ -2655,7 +2686,7 @@ function chartData(){
           const hit = se.data.filter(d=>String(d[0])===k)[0];
           return !hit ? '' : unit ? Math.round(hit[1]*100)/100 : hit[1];
         });
-        rows.push([k].concat(cells).join('\t'));
+        rows.push([k].concat(cells, hasTot ? [totals[k]] : []).join('\t'));
       });
     }
   }

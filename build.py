@@ -67,7 +67,7 @@ programs = []
 for (y, part, program, rule), pieces in sorted(DOLLARS.items()):
     shares = AGE[rule][y]; person = [sum(pieces) * 1e9 * s / n for s, n in zip(shares, GROUP[y])]
     SUM[y, part] = [a + b for a, b in zip(SUM.get((y, part), (0, 0, 0)), person)]
-    if sum(pieces): programs.append([y, part, program, round(sum(pieces), 3), *(round(s, 4) for s in shares), *map(round, person)])
+    if sum(pieces): programs.append([y, part, program, round(sum(pieces), 3), *(round(s, 4) for s in shares), *(round(x, 2) for x in person)])
 write("by_program.csv", ["year", "part", "program", "billions", *("share_" + g for g in GROUPS), *("per_person_" + g for g in GROUPS)], programs)
 MEASURES = {"federal": (), "federal_tax": ("tax break",), "federal_state_local": ("state and local",), "all_three": ("tax break", "state and local")}
 PRICES = {int(r["year"]): float(r["index_2017_is_100"]) for r in read("pce.csv")}; table = []
