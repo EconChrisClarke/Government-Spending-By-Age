@@ -56,7 +56,8 @@
   .ctlcheck[hidden]{display:none}
   #axbwrap{display:inline-flex;align-items:center;gap:7px;margin-left:16px}
   .ctlpair{display:inline-flex;align-items:center;gap:7px}      /* label and menu wrap together */
-  #axbwrap[hidden]{display:none}
+  #axdwrap{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap}
+  #axbwrap[hidden],#axdwrap[hidden]{display:none}
   #axbwrap .ctllab{flex:0 0 auto}
   body.embed #controls{display:none}
   /* On a wrapper, not the table: a table ignores width:1px, and the overflow made
@@ -1598,8 +1599,11 @@ function fmt(v){
     else if(a>=1e6){ n=v/1e6; suf='M'; } else if(a>=1e3){ n=v/1e3; suf='K'; }
     if(suf) return (F.prefix||'') + (Math.round(n*10)/10) + suf + (F.suffix||'');
   }
-  return (F.prefix||'') + v.toLocaleString('en-US',
-    {minimumFractionDigits:d, maximumFractionDigits:d}) + (F.suffix||'');
+  /* 8% minus 5% is 3 percentage points, not 3%. And a gap can go negative, where
+     the sign belongs before the dollar sign. */
+  const gap = differing(), suffix = gap && (F.suffix||'').trim() === '%' ? ' pp' : (F.suffix||'');
+  return (gap && v < 0 ? '−' : '') + (F.prefix||'') + (gap ? Math.abs(v) : v).toLocaleString('en-US',
+    {minimumFractionDigits:d, maximumFractionDigits:d}) + suffix;
 }
 
 function xval(x){
@@ -1943,7 +1947,7 @@ function lighten(c,t){ return mix(c,'#FFFFFF',t); }
    highlighting is in play, so the plain palette is used untouched. */
 let HILITE = null;   // runtime state; seeded from CHART.highlight, toggled by clicks
 function isHi(key, idx){
-  if(!HILITE || !HILITE.length) return null;
+  if(!HILITE || !HILITE.length || differing()) return null;
   return HILITE.some(v => v===key || v===idx);
 }
 function emphasise(col, hi, isLine){
@@ -2053,6 +2057,7 @@ function subheadText(){
   const tags = [];
   if(SMOOTH > 1 && SMOOTH_LABEL) tags.push(SMOOTH_LABEL.replace(' moving average', '') + ' trailing average');
   if(indexed()) tags.push('Index, ' + xlabel(xval(indexBase()), 0) + ' = 100');
+  if(differing()) tags.push((F.suffix||'').trim() === '%' ? 'Percentage points, ' + diffName() : 'Difference: ' + diffName());
   return [base].concat(tags).filter(Boolean).join('  ·  ');
 }
 
@@ -2094,6 +2099,31 @@ function indexNote(a){
   return at ? Object.assign({}, a, {y: 100 * a.y / at[1]}) : null;
 }
 
+/* Difference scale: one line, series A minus series B, in the chart's own units.
+   DIFF holds the two names. Taken after smoothing and before the Range filter,
+   and only for periods both series have. It reads the series from the config and
+   not from the Series checkboxes, which are hidden while it is on. */
+let DIFF = null;
+function diffable(){ return indexable() && CHART.series.length > 1; }
+function diffData(names){
+  const [a, b] = names.map(n => smoothData(CHART.series.filter(se => se.name === n)[0].data));
+  const other = {};
+  b.forEach(d => { other[String(d[0])] = +d[1]; });
+  return a.filter(d => String(d[0]) in other).map(d => [d[0], +d[1] - other[String(d[0])]]);
+}
+function diffPair(){
+  if(DIFF) return DIFF;
+  const two = CHART.series.slice(0,2).map(se => se.name), d = diffData(two);
+  return DIFF = d.length && d[d.length-1][1] < 0 ? two.reverse() : two;
+}
+function differing(){ return SY === 'difference' && diffable() && diffData(diffPair()).length > 1; }
+function diffName(){ return diffPair().join(' minus '); }
+/* A color neither of the two series uses, so the line is not taken for one. */
+function diffColor(){
+  const used = CHART.series.map((se,i) => seriesColor(i,se).toUpperCase());
+  return T.palette.filter(c => used.indexOf(c.toUpperCase()) < 0 && c !== '#E8A33D')[0] || T.ink;
+}
+
 let VIEW = null;
 /* What the Range control filters on. For a line it is the x value. For a
    scatter, x is a measurement — filtering unemployment rates between 4 and 6
@@ -2122,6 +2152,14 @@ function shownSeries(){
 }
 function activeSeries(){
   if(CHART.type==='column' || CHART.type==='bar') return CHART.series;
+  if(differing()){
+    let data = diffData(diffPair());
+    if(VIEW){
+      const seen = data.filter(d => xval(d[0]) >= VIEW[0]-1e-9 && xval(d[0]) <= VIEW[1]+1e-9);
+      if(seen.length) data = seen;
+    }
+    return [{name: diffName(), color: diffColor(), data: data}];
+  }
   const base = shownSeries();
   const from = indexed() ? indexBase() : null;
   if(!VIEW && SMOOTH <= 1 && from === null) return base;
@@ -2307,8 +2345,8 @@ function draw(ctx, W, H, P, opts){
     S.forEach(se=> se.data.forEach(d => vals.push(isCat ? +d : +d[1])));
   }
   vals = vals.filter(v=>!isNaN(v));
-  const isIdx = indexed();
-  const ySc = isCat || SY === 'index' ? 'linear' : SY;
+  const isIdx = indexed(), isDiff = differing(), derived = isIdx || isDiff;
+  const ySc = isCat || SY === 'index' || SY === 'difference' ? 'linear' : SY;
   const xSc = isCat ? 'linear' : SX;
   const yLog = ySc === 'log', ySqrt = ySc === 'sqrt';
   const xLog = xSc === 'log', xSqrt = xSc === 'sqrt';
@@ -2321,8 +2359,8 @@ function draw(ctx, W, H, P, opts){
      rejects bad DATA; this rejects a bad CONFIG BOUND under the scale that is
      actually active, so a pinned min silently steps aside instead of handing
      the tick generator an infinite axis to fill. */
-  const hasMin = !isIdx && CHART.yMin!==null && CHART.yMin!==undefined && !(yLog && CHART.yMin<=0);
-  const hasMax = !isIdx && CHART.yMax!==null && CHART.yMax!==undefined && !(yLog && CHART.yMax<=0);
+  const hasMin = !derived && CHART.yMin!==null && CHART.yMin!==undefined && !(yLog && CHART.yMin<=0);
+  const hasMax = !derived && CHART.yMax!==null && CHART.yMax!==undefined && !(yLog && CHART.yMax<=0);
   let vMin = hasMin ? CHART.yMin : Math.min.apply(null,vals);
   let vMax = hasMax ? CHART.yMax : Math.max.apply(null,vals);
   if(yLog){
@@ -2342,7 +2380,7 @@ function draw(ctx, W, H, P, opts){
     if(fromZero){ vMin = Math.min(vMin,0); vMax = Math.max(vMax,0); }
     if(vMin===vMax){ vMin-=1; vMax+=1; }
     const padv = (vMax-vMin)*0.08;
-    if(!hasMin && !fromZero) vMin -= padv;
+    if(!hasMin && (!fromZero || (isDiff && vMin < 0))) vMin -= padv;
     if(!hasMax) vMax += padv;
   }
   /* Forward transforms. Hit-testing is done in screen space, so no inverse
@@ -2424,7 +2462,7 @@ function draw(ctx, W, H, P, opts){
   /* shaded regions — bounded on both axes. Drawn under the gridlines so the
      grid still reads through them. */
   if(!isCat && CHART.regions) CHART.regions.forEach(g=>{
-    if(isIdx && (g.y0!=null || g.y1!=null)) return;      // bounds are in the chart's own units
+    if(derived && (g.y0!=null || g.y1!=null)) return;      // bounds are in the chart's own units
     const x0 = Math.max(pL, g.x0==null ? pL : X(g.x0));
     const x1 = Math.min(pR, g.x1==null ? pR : X(g.x1));
     const yA = g.y1==null ? pT : Y(g.y1);
@@ -2502,7 +2540,7 @@ function draw(ctx, W, H, P, opts){
 
   /* reference lines */
   if(!isCat && CHART.rules) CHART.rules.forEach(r=>{
-    if(isIdx && r.axis === 'y') return;                   // drawn in the chart's own units
+    if(derived && r.axis === 'y') return;                   // drawn in the chart's own units
     const vertical = (r.axis||'x') === 'x';
     const p = vertical ? X(r.at) : Y(r.at);
     if(vertical ? (p<pL-0.5 || p>pR+0.5) : (p<pT-0.5 || p>pB+0.5)) return;
@@ -2536,7 +2574,7 @@ function draw(ctx, W, H, P, opts){
   if(CHART.yLabel){
     ctx.font = '600 ' + (T.szAxis*s) + 'px ' + T.fBody;
     ctx.fillStyle = T.muted; ctx.textAlign = 'left';
-    ctx.fillText(isIdx ? 'Index' : CHART.yLabel, L, pT - T.szAxis*s*0.85);
+    ctx.fillText(isIdx ? 'Index' : isDiff ? 'Difference' : CHART.yLabel, L, pT - T.szAxis*s*0.85);
   }
   if(CHART.xLabel){
     ctx.font = '600 ' + (T.szAxis*s) + 'px ' + T.fBody;
@@ -2791,7 +2829,7 @@ function draw(ctx, W, H, P, opts){
 
   /* A note on a stack is placed by the height of the whole pile, so it goes when
      the pile is taken apart or a band is switched off. */
-  (stackable() && (!stacking() || HIDDEN.size) ? [] : CHART.annotations||[]).map(a => isIdx ? indexNote(a) : a).filter(Boolean).forEach(a=>{
+  (isDiff || (stackable() && (!stacking() || HIDDEN.size)) ? [] : CHART.annotations||[]).map(a => isIdx ? indexNote(a) : a).filter(Boolean).forEach(a=>{
     const ax = isCat ? X(CHART.categories.indexOf(a.x)) : X(a.x);
     const ay = Y(a.y);
     if(!isFinite(ax) || ax < pL-2 || ax > pR+2) return;   // outside the x window
@@ -3198,6 +3236,7 @@ function displayScale(P){
 }
 
 function render(){
+  syncDiff();
   syncIndexBase();
   const P = PRESETS[MODE];
   const k = displayScale(P);
@@ -3404,6 +3443,19 @@ const SCALE_LABELS = [['Linear','linear'], ['Log (base 10)','log'], ['Square roo
 
 /* The Base menu shows only on the index scale. Its choices depend on which
    series are on and how they are smoothed, so it is refilled at every render. */
+function syncDiff(){
+  const on = differing(), warn = document.getElementById('axwarn'), sy = document.getElementById('axsy');
+  if(SY === 'difference' && !on){
+    SY = 'linear'; DIFF = null;
+    if(sy) sy.value = 'linear';
+    if(warn) warn.textContent = 'These two lines have no years in common, so there is no difference to draw.';
+  }
+  const wrapEl = document.getElementById('axdwrap'), row = document.getElementById('serrow');
+  if(row) row.style.display = on ? 'none' : '';
+  if(!wrapEl) return;
+  wrapEl.hidden = !on;
+  if(on) ['axda','axdb'].forEach((id,i) => { document.getElementById(id).value = diffPair()[i]; });
+}
 function syncIndexBase(){
   const wrapEl = document.getElementById('axbwrap'), box = document.getElementById('axbase');
   if(SY === 'index' && !indexed()){                       // no period that every series shares
@@ -3448,11 +3500,17 @@ function buildAxes(){
   const yLab = parts.length ? '<span class="ctllab inline">Y scale</span>'
                             : '<span class="ctllab">Y scale</span>';
   parts.push('<span class="ctlpair">' + yLab
-    + sel('axsy', SCALE_LABELS.concat(indexable() ? [['Index (base = 100)','index']] : []), SY) + '</span>');
+    + sel('axsy', SCALE_LABELS.concat(indexable() ? [['Index (base = 100)','index']] : [],
+                                   diffable() ? [['Difference (A − B)','difference']] : []), SY) + '</span>');
   if(stackable()) parts.push('<label class="ctlcheck"><input type="checkbox" id="axstack"'
     + (stacking() ? ' checked' : '') + '> Stacked</label>');
   if(indexable()) parts.push('<span id="axbwrap" hidden><span class="ctllab">'
     + (CHART.xType === 'year' ? 'Base year' : 'Base') + '</span> <select id="axbase"></select></span>');
+  if(diffable()){
+    const esc = x => String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+    const names = CHART.series.map(se => [esc(se.name), esc(se.name)]);
+    parts.push('<span id="axdwrap" hidden>' + sel('axda', names, '') + '<span class="to">minus</span>' + sel('axdb', names, '') + '</span>');
+  }
   if(fitPossible())
     parts.push('<label class="ctlcheck"><input type="checkbox" id="axfit"'
       + (SHOWFIT ? ' checked' : '') + '> Line of best fit</label>');
@@ -3482,6 +3540,16 @@ function buildAxes(){
     if(STACKED){ SY = 'linear'; sy.value = 'linear'; }
     warn.textContent = '';
     render();
+  });
+  /* Picking the line that is already on the other side swaps the two. */
+  [['axda',0],['axdb',1]].forEach(([id,i]) => {
+    const el = document.getElementById(id);
+    if(el) el.addEventListener('change', function(){
+      const was = diffPair().slice(), now = was.slice();
+      now[i] = el.value;
+      if(now[1-i] === el.value) now[1-i] = was[i];
+      DIFF = now; warn.textContent = ''; render();
+    });
   });
   const ab = document.getElementById('axbase');
   if(ab) ab.addEventListener('change', function(){ INDEX_BASE = ab.value; render(); });
@@ -3647,6 +3715,7 @@ function toggleHi(e){
    it, so there is always a way back to the neutral chart without a reset
    button to explain. */
 function toggleKey(key){
+  if(differing()) return;                                 // one line: nothing to single out
   if(!HILITE) HILITE = [];
   const i = HILITE.indexOf(key);
   if(i >= 0) HILITE.splice(i,1); else HILITE.push(key);
@@ -3683,6 +3752,7 @@ function boot(){
   SX = CHART.xScale || 'linear';
   SY = CHART.yScale || 'linear';
   STACKED = stackable();
+  DIFF = CHART.differenceOf ? CHART.differenceOf.slice() : null;
   INDEX_BASE = CHART.indexBase === undefined ? null : CHART.indexBase;
   SHOWFIT = !!CHART.fit;
   FITMODE = CHART.fit === 'series' ? 'series' : true;

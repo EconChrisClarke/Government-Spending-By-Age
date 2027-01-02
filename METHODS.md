@@ -85,7 +85,15 @@ The `all_three` columns add federal spending, federal tax breaks, and state and 
 
 ## Limits
 
-- **JCT's figures are estimates made in advance.** It raised its pension estimates sharply in 1981 and 1983, which added about $800 per person 65 and older in 1983 with no change in policy. The 2009 market crash cut the retirement break by more than half for one year. The 1987 figures predate the Tax Reform Act. The 2021 and 2022 figures miss part of the expanded child credit, about $290 per person under 26 each year.
+- **JCT's figures are estimates made in advance.** It raised its pension estimates sharply in 1981 and 1983, which added about $800 per person 65 and older in 1983 with no change in policy. The 2009 market crash cut the retirement break by more than half for one year. The 1987 figures predate the Tax Reform Act.
+- **The expanded child credit of 2021 is undercounted in 2021 and 2022.** JCT published no estimates for 2021. The 2021 figure is a forecast in [JCX-23-20](https://www.jct.gov/publications/2020/jcx-23-20/), which covers laws enacted through September 30, 2020 (page 1), and the expansion became law on March 11, 2021. The 2022 figure is from [JCX-22-22](https://www.jct.gov/publications/2022/jcx-22-22/), which does include the expansion but rests on a March 2022 forecast (page 1). Its footnote 5 says it gives estimates only for 2022 to 2026. The refunds paid can be checked against the budget's record of outlays (OMB Public Budget Database, "Payment Where Child Tax Credit Exceeds Liability for Tax"):
+
+  | Fiscal year | JCT refunds, Table 1 footnote 4 | Refunds paid, OMB | Missing per person under 26 |
+  |---|---|---|---|
+  | 2021 | $45.9 billion (JCX-23-20, page 35) | $79.0 billion | $304 |
+  | 2022 | $105.3 billion (JCX-22-22, page 43) | $131.4 billion | $240 |
+
+  JCT's figures are still used in both years.
 - **Housing, 2021-2022** includes pandemic rental and homeowner aid, split by the ages of people in public and subsidized housing.
 - **Medicare, 2020** includes advance payments to hospitals that were paid back in 2021 and 2022.
 - **Aging services** are not listed separately by OMB before the mid-1990s, which leaves out about $25 per person 65 and older.
