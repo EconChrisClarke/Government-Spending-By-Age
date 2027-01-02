@@ -1,0 +1,251 @@
+{
+ "type": "line",
+ "headline": "Seniors' incomes are up 66% to 95% since 1989. Middle-aged incomes are up 6% to 12%",
+ "subhead": "Median household income before taxes by age, 2025 dollars",
+ "note": "Income is for the year before each survey. Ages are of one adult in the household. Adjusted for inflation by the Federal Reserve. The survey is done every three years.",
+ "source": "Federal Reserve, Survey of Consumer Finances, 2025 historical tables (public data), Table 1",
+ "sourceUrl": "https://www.federalreserve.gov/econres/scfindex.htm",
+ "handle": "@EconChrisClarke",
+ "xType": "year",
+ "yZero": true,
+ "format": {
+  "prefix": "$",
+  "suffix": "k",
+  "decimals": 0,
+  "compact": false
+ },
+ "series": [
+  {
+   "name": "Ages 35 to 44",
+   "color": "#5B7DB1",
+   "data": [
+    [
+     1989,
+     92.1
+    ],
+    [
+     1992,
+     81.3
+    ],
+    [
+     1995,
+     80.3
+    ],
+    [
+     1998,
+     84.9
+    ],
+    [
+     2001,
+     94.2
+    ],
+    [
+     2004,
+     86.5
+    ],
+    [
+     2007,
+     88.6
+    ],
+    [
+     2010,
+     80.5
+    ],
+    [
+     2013,
+     84.8
+    ],
+    [
+     2016,
+     88.9
+    ],
+    [
+     2019,
+     93.0
+    ],
+    [
+     2022,
+     94.6
+    ],
+    [
+     2025,
+     97.6
+    ]
+   ]
+  },
+  {
+   "name": "Ages 45 to 54",
+   "color": "#1B3A5C",
+   "data": [
+    [
+     1989,
+     97.4
+    ],
+    [
+     1992,
+     95.3
+    ],
+    [
+     1995,
+     84.6
+    ],
+    [
+     1998,
+     101.1
+    ],
+    [
+     2001,
+     99.9
+    ],
+    [
+     2004,
+     105.9
+    ],
+    [
+     2007,
+     99.9
+    ],
+    [
+     2010,
+     91.1
+    ],
+    [
+     2013,
+     84.8
+    ],
+    [
+     2016,
+     94.3
+    ],
+    [
+     2019,
+     99.5
+    ],
+    [
+     2022,
+     100.5
+    ],
+    [
+     2025,
+     108.9
+    ]
+   ]
+  },
+  {
+   "name": "Ages 65 to 74",
+   "color": "#E07A6E",
+   "data": [
+    [
+     1989,
+     42.1
+    ],
+    [
+     1992,
+     39.5
+    ],
+    [
+     1995,
+     41.2
+    ],
+    [
+     1998,
+     48.5
+    ],
+    [
+     2001,
+     50.9
+    ],
+    [
+     2004,
+     57.4
+    ],
+    [
+     2007,
+     61.2
+    ],
+    [
+     2010,
+     63.8
+    ],
+    [
+     2013,
+     63.6
+    ],
+    [
+     2016,
+     68.0
+    ],
+    [
+     2019,
+     63.3
+    ],
+    [
+     2022,
+     66.2
+    ],
+    [
+     2025,
+     69.8
+    ]
+   ]
+  },
+  {
+   "name": "75 and older",
+   "color": "#C71E1D",
+   "data": [
+    [
+     1989,
+     34.2
+    ],
+    [
+     1992,
+     30.2
+    ],
+    [
+     1995,
+     34.7
+    ],
+    [
+     1998,
+     32.4
+    ],
+    [
+     2001,
+     41.5
+    ],
+    [
+     2004,
+     40.6
+    ],
+    [
+     2007,
+     35.6
+    ],
+    [
+     2010,
+     42.5
+    ],
+    [
+     2013,
+     39.6
+    ],
+    [
+     2016,
+     53.3
+    ],
+    [
+     2019,
+     55.5
+    ],
+    [
+     2022,
+     53.7
+    ],
+    [
+     2025,
+     66.8
+    ]
+   ]
+  }
+ ]
+}

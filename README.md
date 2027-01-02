@@ -12,6 +12,8 @@ This extends the Penn Wharton Budget Model's [How Federal Spending is Distribute
 | 2 | Government spends $53,000 a year per senior and $17,000 per person under 26 | [government-spending-per-senior-and-young-person.html](https://econchrisclarke.github.io/Government-Spending-By-Age/government-spending-per-senior-and-young-person.html) | [config](charts/government-spending-per-senior-and-young-person.json) |
 | 3 | Schools drove nearly half the growth in spending on young people since 1977 | [spending-on-young-people-by-program.html](https://econchrisclarke.github.io/Government-Spending-By-Age/spending-on-young-people-by-program.html) | [config](charts/spending-on-young-people-by-program.json) |
 | 4 | Social Security and Medicare drove over half the growth in spending on seniors | [spending-on-seniors-by-program.html](https://econchrisclarke.github.io/Government-Spending-By-Age/spending-on-seniors-by-program.html) | [config](charts/spending-on-seniors-by-program.json) |
+| 5 | Middle-aged wealth is about where it was in 1989. Seniors' has more than doubled | [median-wealth-middle-age-vs-seniors.html](https://econchrisclarke.github.io/Government-Spending-By-Age/median-wealth-middle-age-vs-seniors.html) | [config](charts/median-wealth-middle-age-vs-seniors.json) |
+| 6 | Seniors' incomes are up 66% to 95% since 1989. Middle-aged incomes are up 6% to 12% | [median-income-middle-age-vs-seniors.html](https://econchrisclarke.github.io/Government-Spending-By-Age/median-income-middle-age-vs-seniors.html) | [config](charts/median-income-middle-age-vs-seniors.json) |
 
 ## Results
 

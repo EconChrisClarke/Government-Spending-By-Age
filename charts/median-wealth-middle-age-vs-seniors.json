@@ -1,0 +1,251 @@
+{
+ "type": "line",
+ "headline": "Middle-aged wealth is about where it was in 1989. Seniors' has more than doubled",
+ "subhead": "Median household net worth by age, 2025 dollars",
+ "note": "Net worth leaves out Social Security and traditional pensions. Ages are of one adult in the household. Adjusted for inflation by the Federal Reserve. The survey is done every three years.",
+ "source": "Federal Reserve, Survey of Consumer Finances, 2025 historical tables (public data), Table 4",
+ "sourceUrl": "https://www.federalreserve.gov/econres/scfindex.htm",
+ "handle": "@EconChrisClarke",
+ "xType": "year",
+ "yZero": true,
+ "format": {
+  "prefix": "$",
+  "suffix": "k",
+  "decimals": 0,
+  "compact": false
+ },
+ "series": [
+  {
+   "name": "Ages 35 to 44",
+   "color": "#5B7DB1",
+   "data": [
+    [
+     1989,
+     142.7
+    ],
+    [
+     1992,
+     101.4
+    ],
+    [
+     1995,
+     110.3
+    ],
+    [
+     1998,
+     126.7
+    ],
+    [
+     2001,
+     143.8
+    ],
+    [
+     2004,
+     119.4
+    ],
+    [
+     2007,
+     138.8
+    ],
+    [
+     2010,
+     63.3
+    ],
+    [
+     2013,
+     65.5
+    ],
+    [
+     2016,
+     80.6
+    ],
+    [
+     2019,
+     115.6
+    ],
+    [
+     2022,
+     148.1
+    ],
+    [
+     2025,
+     156
+    ]
+   ]
+  },
+  {
+   "name": "Ages 45 to 54",
+   "color": "#1B3A5C",
+   "data": [
+    [
+     1989,
+     247.5
+    ],
+    [
+     1992,
+     177.6
+    ],
+    [
+     1995,
+     196.3
+    ],
+    [
+     1998,
+     210.8
+    ],
+    [
+     2001,
+     246.1
+    ],
+    [
+     2004,
+     249.5
+    ],
+    [
+     2007,
+     289.7
+    ],
+    [
+     2010,
+     175.1
+    ],
+    [
+     2013,
+     146.8
+    ],
+    [
+     2016,
+     167.4
+    ],
+    [
+     2019,
+     214.1
+    ],
+    [
+     2022,
+     270.0
+    ],
+    [
+     2025,
+     254.7
+    ]
+   ]
+  },
+  {
+   "name": "Ages 65 to 74",
+   "color": "#E07A6E",
+   "data": [
+    [
+     1989,
+     195.8
+    ],
+    [
+     1992,
+     223.8
+    ],
+    [
+     1995,
+     235.0
+    ],
+    [
+     1998,
+     292.3
+    ],
+    [
+     2001,
+     326.1
+    ],
+    [
+     2004,
+     327.1
+    ],
+    [
+     2007,
+     374.9
+    ],
+    [
+     2010,
+     308.9
+    ],
+    [
+     2013,
+     323.3
+    ],
+    [
+     2016,
+     302.4
+    ],
+    [
+     2019,
+     337.5
+    ],
+    [
+     2022,
+     448.7
+    ],
+    [
+     2025,
+     431.9
+    ]
+   ]
+  },
+  {
+   "name": "75 and older",
+   "color": "#C71E1D",
+   "data": [
+    [
+     1989,
+     183.1
+    ],
+    [
+     1992,
+     197.1
+    ],
+    [
+     1995,
+     197.0
+    ],
+    [
+     1998,
+     251.0
+    ],
+    [
+     2001,
+     286.4
+    ],
+    [
+     2004,
+     280.5
+    ],
+    [
+     2007,
+     333.9
+    ],
+    [
+     2010,
+     324.2
+    ],
+    [
+     2013,
+     271.6
+    ],
+    [
+     2016,
+     357.4
+    ],
+    [
+     2019,
+     323.4
+    ],
+    [
+     2022,
+     366.3
+    ],
+    [
+     2025,
+     504.6
+    ]
+   ]
+  }
+ ]
+}

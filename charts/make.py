@@ -1,7 +1,9 @@
 """Writes the chart settings in this folder from results/. Run after build.py: python3 charts/make.py
 Each .json becomes a page with the same name in the main folder, drawn by the house chart template."""
-import csv, json
+import csv, json, warnings
 from pathlib import Path
+import openpyxl
+warnings.filterwarnings("ignore", module="openpyxl")
 HERE = Path(__file__).parent
 def read(name): return list(csv.DictReader(open(HERE.parent / name, encoding="utf-8")))
 TOTALS, PROGRAMS = read("results/per_person.csv"), read("results/by_program.csv")
@@ -45,3 +47,21 @@ chart("spending-on-seniors-by-program", "area", "Social Security and Medicare dr
       programs("65_plus", {"Social Security": ("#C71E1D", ["Social Security"]), "Medicare": ("#1B3A5C", ["Medicare"]), "Government pensions": ("#E8A33D", ["Pensions", "Federal retirement"]),
                            "Retirement tax breaks": ("#2E8B7A", ["pension plans", "contribution plans", "benefit plans", "IRAs", "Keogh", "aver's", "aver’s"]),
                            "Medicaid": ("#7C4A8D", ["Medicaid"]), "Veterans": ("#5B7DB1", ["Veterans"]), "Everything else": ("#9AA1AC", [])}), stacked=True)
+
+# Wealth and income by age: medians from the Federal Reserve's Survey of Consumer Finances, in thousands of 2025 dollars
+SCF = openpyxl.load_workbook(HERE.parent / "originals/scf/scf2025_tables_public_real_historical.xlsx", data_only=True)
+AGES = {"35–44": ("Ages 35 to 44", "#5B7DB1"), "45–54": ("Ages 45 to 54", "#1B3A5C"), "65–74": ("Ages 65 to 74", "#E07A6E"), "75 or more": ("75 and older", "#C71E1D")}
+def medians(*tabs):                                                  # a survey year heads each group of columns, and the median comes first
+    out = {age: [] for age in AGES}
+    for rows in (list(SCF[tab].iter_rows(values_only=True)) for tab in tabs):
+        for row in rows:
+            if str(row[0]).strip() in AGES: out[str(row[0]).strip()] += [[year, round(row[c], 1)] for c, year in enumerate(rows[2]) if isinstance(year, int)]
+    return [{"name": AGES[age][0], "color": AGES[age][1], "data": d} for age, d in out.items()]
+def survey_chart(name, headline, subhead, note, table, series):
+    chart(name, "line", headline, subhead, note + " Ages are of one adult in the household. Adjusted for inflation by the Federal Reserve. The survey is done every three years.", series,
+          {"prefix": "$", "suffix": "k", "decimals": 0, "compact": False}, f"Federal Reserve, Survey of Consumer Finances, 2025 historical tables (public data), {table}",
+          sourceUrl="https://www.federalreserve.gov/econres/scfindex.htm")
+survey_chart("median-wealth-middle-age-vs-seniors", "Middle-aged wealth is about where it was in 1989. Seniors' has more than doubled",
+             "Median household net worth by age, 2025 dollars", "Net worth leaves out Social Security and traditional pensions.", "Table 4", medians("Table 4"))
+survey_chart("median-income-middle-age-vs-seniors", "Seniors' incomes are up 66% to 95% since 1989. Middle-aged incomes are up 6% to 12%",
+             "Median household income before taxes by age, 2025 dollars", "Income is for the year before each survey.", "Table 1", medians("Table 1 89-98", "Table 1 01-25"))

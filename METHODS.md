@@ -91,6 +91,10 @@ The `all_three` columns add federal spending, federal tax breaks, and state and 
 - **Student loans** are left out here.
 - **Population.** Wharton uses 104, 168 and 62 million people. Census counts 109, 168 and 65 million.
 
+## Wealth and income by age (charts 5 and 6)
+
+Medians are copied unchanged from the Federal Reserve's [Survey of Consumer Finances](https://www.federalreserve.gov/econres/scfindex.htm), 2025 historical tables, public data version: Table 4 for net worth and Table 1 for income before taxes. They are in 2025 dollars, adjusted by the Federal Reserve with the consumer price index (CPI-U-RS), not the PCE index used elsewhere here. Net worth leaves out Social Security and defined-benefit pensions. Income is for the year before the survey. `charts/make.py` reads the numbers from `originals/scf/`. Ages under 35 and 55 to 64 are in the same tables and are not charted.
+
 ## Limits
 
 - **JCT's figures are estimates made in advance.** It raised its pension estimates sharply in 1981 and 1983, which added about $800 per person 65 and older in 1983 with no change in policy. The 2009 market crash cut the retirement break by more than half for one year. The 1987 figures predate the Tax Reform Act.
@@ -127,3 +131,4 @@ Every row names its source table, and most have a link. In each table, `amount` 
 | `cms/age and Sex.csv` | CMS [health spending by age and sex](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/age-and-sex), 2002-2020 |
 | `cms/cms_2004_age_tables.pdf` | CMS health spending by age, 1987, 1996 and 1999 |
 | `sheeo/` | [SHEEO State Higher Education Finance](https://shef.sheeo.org/data-downloads/), FY2025 report data |
+| `scf/` | Federal Reserve, [Survey of Consumer Finances](https://www.federalreserve.gov/econres/scfindex.htm), 2025 historical tables, public data, real dollars |
